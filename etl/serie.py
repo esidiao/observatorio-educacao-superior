@@ -18,6 +18,12 @@ concluiu. Evasão exige acompanhamento de coorte (os indicadores de fluxo do INE
 publicados à parte). Aqui não se calcula evasão — o que existe é variação de
 estoque, rotulada como tal.
 
+Semipresencial (Censo 2025 em diante, ver etl/modalidade.py): campos próprios,
+vagas_semipresencial e matriculas_semipresencial, só nos anos que têm a
+categoria; vagas_total soma as três modalidades. A definição de modalidade
+mudou em 2025, então vagas_ead e vagas_presencial de 2024 e 2025 não são
+estritamente comparáveis — parte do que era uma coisa virou semipresencial.
+
 Rótulos CINE podem mudar entre edições. Um curso que não existe num ano fica
 ausente daquele ponto da série, nunca zerado: zero significaria "existia e não
 tinha vaga", e a diferença importa.
@@ -32,7 +38,11 @@ try:
 except ImportError:
     sys.exit("Instale as dependências: pip install -r requirements.txt")
 
+from leitura import ler_censo
+
 from referencias import MUN_TOTAL_UF
+import modalidade
+from modalidade import MOD_EAD, MOD_PRESENCIAL, MOD_SEMI
 
 REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
@@ -42,7 +52,6 @@ COLUNAS = [
     "TP_MODALIDADE_ENSINO", "TP_REDE", "QT_VG_TOTAL", "QT_CURSO",
     "QT_ING", "QT_MAT", "QT_CONC",
 ]
-MOD_PRESENCIAL, MOD_EAD = "1", "2"
 REDE_PUBLICA = "1"
 
 # O que vale a pena acompanhar no tempo. Deliberadamente curto: série longa de
@@ -51,16 +60,22 @@ REDE_PUBLICA = "1"
 CAMPOS = ["vagas_total", "vagas_presencial", "vagas_ead", "matriculas",
           "matriculas_ead", "ingressos", "concluintes", "n_ies",
           "municipios_oferta", "vagas_publicas"]
+# Só nos anos em que a categoria existe (ausente antes, nunca zero).
+CAMPOS_SEMI = ["vagas_semipresencial", "matriculas_semipresencial"]
 
 
-def agregar(presencial, ead_sede, ead_polo):
+def agregar(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
+    com_semi = semi_sede is not None
+    if not com_semi:
+        semi_sede = semi_polo = presencial.iloc[0:0]
     vagas_presencial = int(presencial["QT_VG_TOTAL"].sum())
     vagas_ead = int(ead_sede["QT_VG_TOTAL"].sum())
-    capacidade = pd.concat([presencial, ead_sede])
+    vagas_semi = int(semi_sede["QT_VG_TOTAL"].sum())
+    capacidade = pd.concat([presencial, ead_sede, semi_sede])
     ies = {str(i) for i, sub in capacidade.groupby("CO_IES")
            if int(sub["QT_VG_TOTAL"].sum()) > 0}
-    return {
-        "vagas_total": vagas_presencial + vagas_ead,
+    dados = {
+        "vagas_total": vagas_presencial + vagas_ead + vagas_semi,
         "vagas_presencial": vagas_presencial,
         "vagas_ead": vagas_ead,
         "matriculas": int(presencial["QT_MAT"].sum()),
@@ -72,6 +87,16 @@ def agregar(presencial, ead_sede, ead_polo):
         "vagas_publicas": int(
             capacidade[capacidade["TP_REDE"] == REDE_PUBLICA]["QT_VG_TOTAL"].sum()),
     }
+    if com_semi:
+        dados["vagas_semipresencial"] = vagas_semi
+        dados["matriculas_semipresencial"] = int(semi_polo["QT_MAT"].sum())
+    return dados
+
+
+def sede_e_polo(linhas, uf_da_ies):
+    sede = linhas[linhas["SG_UF"].isna()].copy()
+    sede["UF_SEDE"] = sede["CO_IES"].map(uf_da_ies)
+    return sede, linhas[linhas["SG_UF"].notna()]
 
 
 def main():
@@ -90,14 +115,16 @@ def main():
     uf_da_ies = dict(zip(ies["CO_IES"], ies["SG_UF_IES"]))
 
     print(f"[INFO] Lendo {args.censo} ...")
-    df = pd.read_csv(args.censo, sep=";", encoding="latin-1", dtype=str,
-                     low_memory=False, usecols=COLUNAS)
+    df = ler_censo(args.censo, COLUNAS)
     for col in COLUNAS:
         if col.startswith("QT_"):
             df[col] = pd.to_numeric(df[col], errors="coerce").fillna(0).astype(int)
 
     ano = str(df["NU_ANO_CENSO"].iloc[0])
     print(f"[INFO] {len(df)} linhas · Censo {ano}")
+    modalidade.conferir(df, ano)
+    com_semi = modalidade.tem_semipresencial(ano)
+    campos = CAMPOS + (CAMPOS_SEMI if com_semi else [])
 
     grupos = dict(list(df.groupby("NO_CINE_ROTULO")))
     escritos = ausentes = 0
@@ -118,28 +145,32 @@ def main():
             ausentes += 1
         else:
             presencial = sub[sub["TP_MODALIDADE_ENSINO"] == MOD_PRESENCIAL]
-            ead = sub[sub["TP_MODALIDADE_ENSINO"] == MOD_EAD]
-            ead_sede = ead[ead["SG_UF"].isna()].copy()
-            ead_sede["UF_SEDE"] = ead_sede["CO_IES"].map(uf_da_ies)
-            ead_polo = ead[ead["SG_UF"].notna()]
+            ead_sede, ead_polo = sede_e_polo(
+                sub[sub["TP_MODALIDADE_ENSINO"] == MOD_EAD], uf_da_ies)
+            semi_sede, semi_polo = sede_e_polo(
+                sub[sub["TP_MODALIDADE_ENSINO"] == MOD_SEMI], uf_da_ies)
 
             por_uf = {}
             for uf in sorted(MUN_TOTAL_UF):
                 p = presencial[presencial["SG_UF"] == uf]
                 s = ead_sede[ead_sede["UF_SEDE"] == uf]
                 pl = ead_polo[ead_polo["SG_UF"] == uf]
-                if p.empty and s.empty and pl.empty:
+                ss = semi_sede[semi_sede["UF_SEDE"] == uf]
+                sp = semi_polo[semi_polo["SG_UF"] == uf]
+                if p.empty and s.empty and pl.empty and ss.empty and sp.empty:
                     continue
-                por_uf[uf] = agregar(p, s, pl)
+                por_uf[uf] = (agregar(p, s, pl, ss, sp) if com_semi
+                              else agregar(p, s, pl))
 
             if not por_uf:
                 serie.pop(ano, None)
                 ausentes += 1
             else:
-                brasil = {c: sum(u[c] for u in por_uf.values()) for c in CAMPOS}
+                brasil = {c: sum(u[c] for u in por_uf.values()) for c in campos}
                 # n_ies e municipios_oferta somados por UF contam duas vezes quem
                 # atua em mais de uma; recalculados no universo inteiro.
-                brasil["n_ies"] = int(pd.concat([presencial, ead_sede])["CO_IES"].nunique())
+                brasil["n_ies"] = int(pd.concat(
+                    [presencial, ead_sede, semi_sede])["CO_IES"].nunique())
                 brasil["municipios_oferta"] = int(
                     presencial["NO_MUNICIPIO"].dropna().nunique())
                 serie[ano] = {"BR": brasil, "ufs": por_uf}
@@ -148,7 +179,11 @@ def main():
         if serie:
             destino.mkdir(parents=True, exist_ok=True)
             with open(caminho, "w", encoding="utf-8") as f:
-                json.dump({"campos": CAMPOS, "anos": dict(sorted(serie.items()))},
+                # "campos" lista os de todos os anos; os de semipresencial
+                # só aparecem nos anos que têm a categoria.
+                todos = CAMPOS + (CAMPOS_SEMI if any(
+                    "vagas_semipresencial" in a["BR"] for a in serie.values()) else [])
+                json.dump({"campos": todos, "anos": dict(sorted(serie.items()))},
                           f, ensure_ascii=False, indent=1)
 
     print(f"\n[OK] Censo {ano} acumulado: {escritos} cursos com dados · "

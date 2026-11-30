@@ -30,6 +30,12 @@ As mesmas regras do resto do projeto valem aqui, e não são detalhe:
   · Instituição sem vaga em nenhuma modalidade não entra na contagem de IES
     ativas daquele ano — cadastro existente não é oferta existente.
 
+Semipresencial (Censo 2025 em diante, ver etl/modalidade.py): mesma estrutura
+de sede e polo da EaD, campos próprios (vagas_semipresencial,
+matriculas_semipresencial) só nos anos que têm a categoria; vagas_total soma as
+três modalidades. Entre 2024 e 2025 a definição de modalidade mudou: vagas_ead
+e vagas_presencial dos dois anos não são estritamente comparáveis.
+
 Idempotente por ano: rodar de novo para 2023 substitui 2023 e preserva o resto.
 """
 import argparse
@@ -42,7 +48,11 @@ try:
 except ImportError:
     sys.exit("Instale as dependências: pip install -r requirements.txt")
 
+from leitura import ler_censo
+
 from referencias import MUN_TOTAL_UF
+import modalidade
+from modalidade import MOD_EAD, MOD_PRESENCIAL, MOD_SEMI
 
 REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
@@ -53,7 +63,6 @@ COLUNAS = [
     "TP_MODALIDADE_ENSINO", "TP_REDE", "QT_VG_TOTAL", "QT_CURSO",
     "QT_ING", "QT_MAT", "QT_CONC",
 ]
-MOD_PRESENCIAL, MOD_EAD = "1", "2"
 REDE_PUBLICA = "1"
 
 CAMPOS_UF = ["vagas_total", "vagas_presencial", "vagas_ead", "matriculas",
@@ -65,14 +74,24 @@ def _int(serie):
     return int(serie.sum()) if len(serie) else 0
 
 
-def agregar_territorio(presencial, ead_sede, ead_polo):
+def _semi(dados, semi_sede, semi_polo):
+    """Acrescenta os campos de semipresencial (só em edições que os têm)."""
+    if semi_sede is not None:
+        dados["vagas_semipresencial"] = _int(semi_sede["QT_VG_TOTAL"])
+        dados["matriculas_semipresencial"] = _int(semi_polo["QT_MAT"])
+        dados["vagas_total"] += dados["vagas_semipresencial"]
+    return dados
+
+
+def agregar_territorio(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
     """Um recorte territorial: tudo o que se oferta ali, somado."""
-    capacidade = pd.concat([presencial, ead_sede])
+    capacidade = pd.concat([presencial, ead_sede]
+                           + ([semi_sede] if semi_sede is not None else []))
     ies_com_oferta = {
         str(i) for i, sub in capacidade.groupby("CO_IES")
         if _int(sub["QT_VG_TOTAL"]) > 0
     }
-    return {
+    return _semi({
         "vagas_total": _int(presencial["QT_VG_TOTAL"]) + _int(ead_sede["QT_VG_TOTAL"]),
         "vagas_presencial": _int(presencial["QT_VG_TOTAL"]),
         "vagas_ead": _int(ead_sede["QT_VG_TOTAL"]),
@@ -88,13 +107,14 @@ def agregar_territorio(presencial, ead_sede, ead_polo):
         "municipios_oferta": int(presencial["NO_MUNICIPIO"].dropna().nunique()),
         "vagas_publicas": _int(
             capacidade[capacidade["TP_REDE"] == REDE_PUBLICA]["QT_VG_TOTAL"]),
-    }
+    }, semi_sede, semi_polo)
 
 
-def agregar_instituicao(presencial, ead_sede, ead_polo):
+def agregar_instituicao(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
     """Uma instituição: capacidade e alunos, sem as contagens de rede."""
-    capacidade = pd.concat([presencial, ead_sede])
-    return {
+    capacidade = pd.concat([presencial, ead_sede]
+                           + ([semi_sede] if semi_sede is not None else []))
+    return _semi({
         "vagas_total": _int(presencial["QT_VG_TOTAL"]) + _int(ead_sede["QT_VG_TOTAL"]),
         "vagas_presencial": _int(presencial["QT_VG_TOTAL"]),
         "vagas_ead": _int(ead_sede["QT_VG_TOTAL"]),
@@ -104,7 +124,7 @@ def agregar_instituicao(presencial, ead_sede, ead_polo):
         "concluintes": _int(presencial["QT_CONC"]),
         "n_cursos": int(capacidade["NO_CINE_ROTULO"].nunique()),
         "municipios_oferta": int(presencial["NO_MUNICIPIO"].dropna().nunique()),
-    }
+    }, semi_sede, semi_polo)
 
 
 def ler(caminho_censo, caminho_ies):
@@ -114,21 +134,30 @@ def ler(caminho_censo, caminho_ies):
     uf_da_ies = dict(zip(ies["CO_IES"], ies["SG_UF_IES"]))
 
     print(f"[INFO] Lendo {caminho_censo} ...")
-    df = pd.read_csv(caminho_censo, sep=";", encoding="latin-1", dtype=str,
-                     low_memory=False, usecols=COLUNAS)
+    df = ler_censo(caminho_censo, COLUNAS)
     for col in COLUNAS:
         if col.startswith("QT_"):
             df[col] = pd.to_numeric(df[col], errors="coerce").fillna(0).astype(int)
     return df, uf_da_ies
 
 
+def _sede_polo(linhas, uf_da_ies):
+    sede = linhas[linhas["SG_UF"].isna()].copy()
+    sede["UF_SEDE"] = sede["CO_IES"].map(uf_da_ies)
+    return sede, linhas[linhas["SG_UF"].notna()]
+
+
 def separar(df, uf_da_ies):
     presencial = df[df["TP_MODALIDADE_ENSINO"] == MOD_PRESENCIAL]
-    ead = df[df["TP_MODALIDADE_ENSINO"] == MOD_EAD]
-    ead_sede = ead[ead["SG_UF"].isna()].copy()
-    ead_sede["UF_SEDE"] = ead_sede["CO_IES"].map(uf_da_ies)
-    ead_polo = ead[ead["SG_UF"].notna()]
+    ead_sede, ead_polo = _sede_polo(df[df["TP_MODALIDADE_ENSINO"] == MOD_EAD], uf_da_ies)
     return presencial, ead_sede, ead_polo
+
+
+def separar_semi(df, uf_da_ies):
+    """(sede, polo) do semipresencial; (None, None) antes de a categoria existir."""
+    if not modalidade.tem_semipresencial(df["NU_ANO_CENSO"].iloc[0]):
+        return None, None
+    return _sede_polo(df[df["TP_MODALIDADE_ENSINO"] == MOD_SEMI], uf_da_ies)
 
 
 def acumular(caminho, ano, novos, rotulo):
@@ -167,7 +196,10 @@ def main():
     ano = str(df["NU_ANO_CENSO"].iloc[0])
     print(f"[INFO] {len(df)} linhas · Censo {ano}")
 
+    modalidade.conferir(df, ano)
     presencial, ead_sede, ead_polo = separar(df, uf_da_ies)
+    semi_sede, semi_polo = separar_semi(df, uf_da_ies)
+    com_semi = semi_sede is not None
 
     # ── Unidades federativas ─────────────────────────────────────────────────
     por_uf = {}
@@ -175,14 +207,16 @@ def main():
         p = presencial[presencial["SG_UF"] == uf]
         s = ead_sede[ead_sede["UF_SEDE"] == uf]
         pl = ead_polo[ead_polo["SG_UF"] == uf]
-        if p.empty and s.empty and pl.empty:
+        semi = ((semi_sede[semi_sede["UF_SEDE"] == uf], semi_polo[semi_polo["SG_UF"] == uf])
+                if com_semi else (None, None))
+        if p.empty and s.empty and pl.empty and all(x is None or x.empty for x in semi):
             continue
-        por_uf[uf] = agregar_territorio(p, s, pl)
+        por_uf[uf] = agregar_territorio(p, s, pl, *semi)
 
     # O Brasil é calculado sobre as linhas, não somando as UFs: `n_ies`,
     # `n_cursos` e `municipios_oferta` são contagens de distintos, e somá-las
     # contaria a mesma universidade uma vez por estado em que ela atua.
-    por_uf["BR"] = agregar_territorio(presencial, ead_sede, ead_polo)
+    por_uf["BR"] = agregar_territorio(presencial, ead_sede, ead_polo, semi_sede, semi_polo)
     acumular(DESTINO / "ufs.json", ano, por_uf, "recortes territoriais")
 
     # ── Instituições ─────────────────────────────────────────────────────────
@@ -190,14 +224,20 @@ def main():
     grupos_p = dict(list(presencial.groupby("CO_IES")))
     grupos_s = dict(list(ead_sede.groupby("CO_IES")))
     grupos_pl = dict(list(ead_polo.groupby("CO_IES")))
+    grupos_ss = dict(list(semi_sede.groupby("CO_IES"))) if com_semi else {}
+    grupos_sp = dict(list(semi_polo.groupby("CO_IES"))) if com_semi else {}
     vazio = presencial.iloc[0:0]
-    for co in sorted(set(grupos_p) | set(grupos_s) | set(grupos_pl)):
+    for co in sorted(set(grupos_p) | set(grupos_s) | set(grupos_pl)
+                     | set(grupos_ss) | set(grupos_sp)):
+        semi = ((grupos_ss.get(co, vazio), grupos_sp.get(co, vazio))
+                if com_semi else (None, None))
         linha = agregar_instituicao(grupos_p.get(co, vazio),
                                     grupos_s.get(co, vazio),
-                                    grupos_pl.get(co, vazio))
+                                    grupos_pl.get(co, vazio), *semi)
         # Instituição cadastrada sem nenhuma oferta naquele ano não vira ponto:
         # a série mostraria uma queda a zero que nunca aconteceu.
-        if any(linha[c] for c in ("vagas_total", "matriculas", "matriculas_ead")):
+        if any(linha.get(c) for c in ("vagas_total", "matriculas", "matriculas_ead",
+                                      "matriculas_semipresencial")):
             por_ies[str(co)] = linha
     acumular(DESTINO / "ies.json", ano, por_ies, "instituições")
 

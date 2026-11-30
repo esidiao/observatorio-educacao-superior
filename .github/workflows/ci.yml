@@ -42,6 +42,13 @@ jobs:
       - name: "Segurança, acessibilidade e privacidade"
         run: python tests/test_seguranca.py
 
+      # Tabelas sintéticas: nada aqui depende dos 800 MB do INEP.
+      - name: "Tradução do Censo 2025 (milhar, supressão, semipresencial)"
+        run: python tests/test_censo2025_adaptador.py
+
+      - name: "Vigia do Censo reconhece os dois nomes de arquivo"
+        run: python tests/test_vigia_censo.py
+
       - name: "Gerar site estático"
         run: python site/build.py
 

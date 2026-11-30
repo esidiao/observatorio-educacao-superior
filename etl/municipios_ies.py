@@ -40,12 +40,15 @@ try:
 except ImportError:
     sys.exit("Instale as dependências: pip install -r requirements.txt")
 
+from leitura import ler_censo
+import modalidade
+from modalidade import MOD_PRESENCIAL
+
 REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
 
 COLUNAS = ["NU_ANO_CENSO", "SG_UF", "NO_MUNICIPIO", "CO_MUNICIPIO", "CO_IES",
            "NO_CINE_ROTULO", "TP_MODALIDADE_ENSINO", "QT_MAT", "QT_VG_TOTAL"]
-MOD_PRESENCIAL = "1"
 
 
 def main():
@@ -55,11 +58,13 @@ def main():
     args = parser.parse_args()
 
     print(f"[INFO] Lendo {args.censo} ...")
-    df = pd.read_csv(args.censo, sep=";", encoding="latin-1", dtype=str,
-                     low_memory=False, usecols=COLUNAS)
+    df = ler_censo(args.censo, COLUNAS)
     ano = str(df["NU_ANO_CENSO"].iloc[0])
     for col in ("QT_MAT", "QT_VG_TOTAL"):
         df[col] = pd.to_numeric(df[col], errors="coerce").fillna(0).astype(int)
+    # Só a oferta presencial conta aqui; ainda assim, modalidade desconhecida
+    # aborta — semipresencial não é presencial, e não pode entrar por engano.
+    modalidade.conferir(df, ano)
 
     presencial = df[df["TP_MODALIDADE_ENSINO"] == MOD_PRESENCIAL]
     presencial = presencial[presencial["CO_MUNICIPIO"].notna()]

@@ -113,7 +113,10 @@ def consolidar_curso(curso):
                     "orgao": "INEP/MEC",
                     "ano": curso.get("enade_ano"),
                 } if qualidade else None,
-                "populacao": {"nome": "Estimativas populacionais", "orgao": "IBGE", "ano": 2024},
+                # O ano vem da ingestão, que escolhe a estimativa do ano do Censo.
+                # bruto.json antigo não tinha o campo: era sempre 2024.
+                "populacao": {"nome": "Estimativas populacionais", "orgao": "IBGE",
+                              "ano": bruto.get("ano_populacao", 2024)},
             },
         },
         "ufs": ufs,

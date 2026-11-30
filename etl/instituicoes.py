@@ -30,6 +30,11 @@ try:
 except ImportError:
     sys.exit("Instale as dependências: pip install -r requirements.txt")
 
+from leitura import ler_censo
+
+import modalidade
+from modalidade import MOD_EAD, MOD_PRESENCIAL, MOD_SEMI
+
 REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
 
@@ -97,8 +102,9 @@ def main():
     print(f"[INFO] {len(ies)} instituições no cadastro · Censo {ano}")
 
     print(f"[INFO] Lendo {args.censo} ...")
-    cursos = pd.read_csv(args.censo, sep=";", encoding="latin-1", dtype=str,
-                         low_memory=False, usecols=COLUNAS_CURSOS)
+    cursos = ler_censo(args.censo, COLUNAS_CURSOS)
+    modalidade.conferir(cursos, ano)
+    com_semi = modalidade.tem_semipresencial(ano)
     for col in COLUNAS_CURSOS:
         if col.startswith("QT_"):
             cursos[col] = _int(cursos[col])
@@ -116,8 +122,9 @@ def main():
         if sub is None or sub.empty:
             continue  # instituição sem oferta dos cursos do catálogo
 
-        presencial = sub[sub["TP_MODALIDADE_ENSINO"] == "1"]
-        ead = sub[sub["TP_MODALIDADE_ENSINO"] == "2"]
+        presencial = sub[sub["TP_MODALIDADE_ENSINO"] == MOD_PRESENCIAL]
+        ead = sub[sub["TP_MODALIDADE_ENSINO"] == MOD_EAD]
+        semi = sub[sub["TP_MODALIDADE_ENSINO"] == MOD_SEMI]
 
         vagas = int(sub["QT_VG_TOTAL"].sum())
         matriculas = int(sub["QT_MAT"].sum())
@@ -158,6 +165,9 @@ def main():
             "vagas": vagas,
             "vagas_presencial": int(presencial["QT_VG_TOTAL"].sum()),
             "vagas_ead": int(ead["QT_VG_TOTAL"].sum()),
+            # vagas = presencial + EaD + semipresencial (a partir de 2025).
+            **({"vagas_semipresencial": int(semi["QT_VG_TOTAL"].sum())}
+               if com_semi else {}),
             "matriculas": matriculas,
             "ingressos": int(sub["QT_ING"].sum()),
             "concluintes": int(sub["QT_CONC"].sum()),

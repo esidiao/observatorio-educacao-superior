@@ -39,6 +39,12 @@ from rede import abrir
 REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
 URL = "https://download.inep.gov.br/microdados/microdados_censo_da_educacao_superior_{ano}.zip"
+# O INEP mudou o NOME do arquivo na edição 2025: sem o "da". Sondando só o nome
+# antigo, em 2026-11-26 o vigia diria "nada novo" com o Censo 2025 no ar. Um 404
+# prova a ausência de um nome, não do Censo: a edição conta como publicada se
+# QUALQUER nome conhecido responder, e só é "não publicada" se TODOS derem 404.
+URLS = (URL,
+        "https://download.inep.gov.br/microdados/microdados_censo_educacao_superior_{ano}.zip")
 # Duas tentativas, não três, e vinte segundos, não cento e vinte. Uma pergunta
 # HEAD que não volta em vinte segundos não vai voltar, e cada segundo aqui é
 # multiplicado por tentativas e por anos: com os valores antigos o pior caso
@@ -64,11 +70,33 @@ def edicao_em_uso():
 
 
 def existe(ano):
-    """(publicado?, tamanho em MB). Levanta se não conseguiu perguntar."""
+    """(publicado?, tamanho em MB), testando todos os nomes de arquivo conhecidos.
+
+    Publicado se algum nome responder; não publicado só se todos derem 404;
+    se algum não pôde ser consultado e nenhum respondeu, levanta — "não sei"
+    não pode virar "não saiu".
+    """
+    erros = []
+    for modelo in URLS:
+        try:
+            publicado, mb = _existe_url(modelo.format(ano=ano), ano)
+        except RuntimeError as e:
+            erros.append(str(e))
+            continue
+        if publicado:
+            return True, mb
+    if erros:
+        raise RuntimeError(f"{ano}: 404 em {len(URLS) - len(erros)} nome(s), "
+                           f"sem resposta em {len(erros)} — {'; '.join(erros)}")
+    return False, 0.0
+
+
+def _existe_url(url, ano):
+    """(publicado?, tamanho em MB) para UM nome de arquivo."""
     ultimo_erro = None
     for tentativa in range(1, TENTATIVAS + 1):
         try:
-            with abrir(URL.format(ano=ano), timeout=ESPERA_RESPOSTA, metodo="HEAD") as r:
+            with abrir(url, timeout=ESPERA_RESPOSTA, metodo="HEAD") as r:
                 return True, int(r.headers.get("Content-Length", 0)) / 1048576
         except urllib.error.HTTPError as e:
             if e.code == 404:

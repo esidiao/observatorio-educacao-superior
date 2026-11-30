@@ -106,6 +106,17 @@ def main():
                         help="Diretório de trabalho (padrão: temporário no repo)")
     args = parser.parse_args()
 
+    # Do Censo 2025 em diante o INEP mudou o nome do zip (sem o "da") e o layout
+    # (sete tabelas, sem MICRODADOS_CADASTRO_CURSOS). Este script só conhece o
+    # formato 2016–2024; para as edições novas o caminho é outro, e tentar daria
+    # um 404 que parece "ainda não saiu".
+    novos = [a for a in args.anos if a >= 2025]
+    if novos:
+        sys.exit(f"[ERRO] Censo {novos}: layout novo do INEP. Baixe "
+                 f"microdados_censo_educacao_superior_AAAA.zip, rode "
+                 f"etl/censo2025_adaptador.py --todos e passe os dois CSVs que ele "
+                 f"gera a etl/serie.py e etl/serie_agregada.py (ver README).")
+
     pasta = Path(args.trabalho) if args.trabalho else REPO / ".censo-tmp"
     pasta.mkdir(parents=True, exist_ok=True)
 

@@ -48,16 +48,51 @@ REGIAO_UF = {
     "PR": "Sul", "RS": "Sul", "SC": "Sul",
 }
 
-# População residente estimada por UF — IBGE, estimativas 2024
-POPULACAO_UF = {
-    "AC": 880631,    "AL": 3220104,   "AM": 4281209,   "AP": 802837,
-    "BA": 14850513,  "CE": 9233656,   "DF": 2982818,   "ES": 4102129,
-    "GO": 7350483,   "MA": 6800605,   "MG": 21322691,  "MS": 2833742,
-    "MT": 3836399,   "PA": 8664306,   "PB": 4030961,   "PE": 9539029,
-    "PI": 3375646,   "PR": 11824665,  "RJ": 17219679,  "RN": 3446071,
-    "RO": 1746227,   "RR": 716793,    "RS": 10882965,  "SC": 8058441,
-    "SE": 2291077,   "SP": 45973194,  "TO": 1607363,
+# População residente estimada por UF, por ano — IBGE, agregado 6579 (variável
+# 9324). O denominador acompanha a edição do Censo, como em
+# etl/populacao_municipal.py: dividir vagas de 2025 por habitantes de 2024 poria
+# dois momentos na mesma razão.
+#
+# 2024: como versionado desde a primeira publicação. A API do IBGE consultada em
+# 2026-11-26 devolve 2024 revisado para cinco UFs (MA, MS, PB, RS, TO); o valor
+# antigo fica aqui porque é o que os números de 2024 já publicados usaram.
+# 2025: consultado na mesma API em 2026-11-26 (soma 213.421.037).
+POPULACAO_UF_POR_ANO = {
+    2024: {
+        "AC": 880631,    "AL": 3220104,   "AM": 4281209,   "AP": 802837,
+        "BA": 14850513,  "CE": 9233656,   "DF": 2982818,   "ES": 4102129,
+        "GO": 7350483,   "MA": 6800605,   "MG": 21322691,  "MS": 2833742,
+        "MT": 3836399,   "PA": 8664306,   "PB": 4030961,   "PE": 9539029,
+        "PI": 3375646,   "PR": 11824665,  "RJ": 17219679,  "RN": 3446071,
+        "RO": 1746227,   "RR": 716793,    "RS": 10882965,  "SC": 8058441,
+        "SE": 2291077,   "SP": 45973194,  "TO": 1607363,
+    },
+    2025: {
+        "AC": 884372,    "AL": 3220848,   "AM": 4321616,   "AP": 806517,
+        "BA": 14870907,  "CE": 9268836,   "DF": 2996899,   "ES": 4126854,
+        "GO": 7423629,   "MA": 7018211,   "MG": 21393441,  "MS": 2924631,
+        "MT": 3893659,   "PA": 8711196,   "PB": 4164468,   "PE": 9562007,
+        "PI": 3384547,   "PR": 11890517,  "RJ": 17223547,  "RN": 3455236,
+        "RO": 1751950,   "RR": 738772,    "RS": 11233263,  "SC": 8187029,
+        "SE": 2299425,   "SP": 46081801,  "TO": 1586859,
+    },
 }
+# Compatibilidade: quem não sabe o ano recebe a estimativa mais recente.
+POPULACAO_UF = POPULACAO_UF_POR_ANO[max(POPULACAO_UF_POR_ANO)]
+
+
+def populacao_uf(ano):
+    """(população por UF, ano da estimativa) para a edição do Censo `ano`.
+
+    Sem estimativa para o ano exato, usa a mais próxima e AVISA: a razão
+    passa a misturar dois momentos, e quem lê o log precisa saber.
+    """
+    ano = int(ano)
+    if ano in POPULACAO_UF_POR_ANO:
+        return POPULACAO_UF_POR_ANO[ano], ano
+    proximo = min(POPULACAO_UF_POR_ANO, key=lambda a: (abs(a - ano), -a))
+    print(f"[AVISO] Sem estimativa de população por UF para {ano}; usando {proximo}.")
+    return POPULACAO_UF_POR_ANO[proximo], proximo
 
 
 def normalizar_nome(nome):
