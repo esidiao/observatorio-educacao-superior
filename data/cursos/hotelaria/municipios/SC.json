@@ -3,10 +3,10 @@
     "nome": "Florianópolis",
     "slug": "FLORIANOPOLIS",
     "cod_ibge": "4205407",
-    "vagas_total": 42,
-    "matriculas": 76,
-    "ingressos": 42,
-    "concluintes": 7,
+    "vagas_total": 64,
+    "matriculas": 70,
+    "ingressos": 40,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   }

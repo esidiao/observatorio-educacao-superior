@@ -3,10 +3,10 @@
     "nome": "Belém",
     "slug": "BELEM",
     "cod_ibge": "1501402",
-    "vagas_total": 169,
-    "matriculas": 343,
-    "ingressos": 127,
-    "concluintes": 37,
+    "vagas_total": 150,
+    "matriculas": 401,
+    "ingressos": 136,
+    "concluintes": 71,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "ALTAMIRA",
     "cod_ibge": "1500602",
     "vagas_total": 0,
-    "matriculas": 84,
+    "matriculas": 1,
     "ingressos": 0,
-    "concluintes": 20,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   }

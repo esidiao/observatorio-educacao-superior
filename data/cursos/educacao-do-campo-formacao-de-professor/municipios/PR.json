@@ -3,10 +3,21 @@
     "nome": "Curitiba",
     "slug": "CURITIBA",
     "cod_ibge": "4106902",
-    "vagas_total": 40,
-    "matriculas": 32,
-    "ingressos": 32,
+    "vagas_total": 30,
+    "matriculas": 34,
+    "ingressos": 10,
     "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Guarapuava",
+    "slug": "GUARAPUAVA",
+    "cod_ibge": "4109401",
+    "vagas_total": 0,
+    "matriculas": 3,
+    "ingressos": 0,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

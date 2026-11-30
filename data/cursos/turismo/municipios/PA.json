@@ -3,10 +3,21 @@
     "nome": "Belém",
     "slug": "BELEM",
     "cod_ibge": "1501402",
-    "vagas_total": 108,
-    "matriculas": 397,
-    "ingressos": 76,
-    "concluintes": 84,
+    "vagas_total": 90,
+    "matriculas": 361,
+    "ingressos": 81,
+    "concluintes": 45,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Bragança",
+    "slug": "BRAGANCA",
+    "cod_ibge": "1501709",
+    "vagas_total": 40,
+    "matriculas": 12,
+    "ingressos": 20,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

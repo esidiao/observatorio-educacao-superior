@@ -3,21 +3,21 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 1234,
-    "matriculas": 842,
-    "ingressos": 291,
-    "concluintes": 180,
-    "n_cursos": 10,
-    "n_ies": 8
+    "vagas_total": 978,
+    "matriculas": 823,
+    "ingressos": 272,
+    "concluintes": 164,
+    "n_cursos": 9,
+    "n_ies": 7
   },
   {
     "nome": "Niterói",
     "slug": "NITEROI",
     "cod_ibge": "3303302",
-    "vagas_total": 89,
-    "matriculas": 409,
-    "ingressos": 88,
-    "concluintes": 46,
+    "vagas_total": 82,
+    "matriculas": 433,
+    "ingressos": 76,
+    "concluintes": 77,
     "n_cursos": 1,
     "n_ies": 1
   }

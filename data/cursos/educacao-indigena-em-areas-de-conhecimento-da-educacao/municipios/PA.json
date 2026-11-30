@@ -3,9 +3,20 @@
     "nome": "Marabá",
     "slug": "MARABA",
     "cod_ibge": "1504208",
-    "vagas_total": 80,
-    "matriculas": 211,
-    "ingressos": 41,
+    "vagas_total": 40,
+    "matriculas": 219,
+    "ingressos": 39,
+    "concluintes": 30,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "São Miguel do Guamá",
+    "slug": "SAO_MIGUEL_DO_GUAMA",
+    "cod_ibge": "1507607",
+    "vagas_total": 27,
+    "matriculas": 27,
+    "ingressos": 27,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

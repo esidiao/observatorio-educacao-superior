@@ -3,10 +3,21 @@
     "nome": "Feira de Santana",
     "slug": "FEIRA_DE_SANTANA",
     "cod_ibge": "2910800",
-    "vagas_total": 62,
-    "matriculas": 59,
+    "vagas_total": 74,
+    "matriculas": 71,
     "ingressos": 32,
-    "concluintes": 3,
+    "concluintes": 7,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Alagoinhas",
+    "slug": "ALAGOINHAS",
+    "cod_ibge": "2900702",
+    "vagas_total": 30,
+    "matriculas": 9,
+    "ingressos": 9,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

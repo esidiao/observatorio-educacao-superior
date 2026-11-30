@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Sinop",
-    "slug": "SINOP",
-    "cod_ibge": "5107909",
-    "vagas_total": 227,
-    "matriculas": 119,
-    "ingressos": 28,
-    "concluintes": 24,
+    "nome": "Rondonópolis",
+    "slug": "RONDONOPOLIS",
+    "cod_ibge": "5107602",
+    "vagas_total": 129,
+    "matriculas": 229,
+    "ingressos": 70,
+    "concluintes": 33,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Rondonópolis",
-    "slug": "RONDONOPOLIS",
-    "cod_ibge": "5107602",
-    "vagas_total": 86,
-    "matriculas": 239,
-    "ingressos": 67,
-    "concluintes": 30,
+    "nome": "Sinop",
+    "slug": "SINOP",
+    "cod_ibge": "5107909",
+    "vagas_total": 121,
+    "matriculas": 93,
+    "ingressos": 26,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   }

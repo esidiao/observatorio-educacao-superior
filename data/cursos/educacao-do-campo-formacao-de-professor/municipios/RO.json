@@ -3,10 +3,10 @@
     "nome": "Rolim de Moura",
     "slug": "ROLIM_DE_MOURA",
     "cod_ibge": "1100288",
-    "vagas_total": 60,
-    "matriculas": 50,
-    "ingressos": 16,
-    "concluintes": 3,
+    "vagas_total": 245,
+    "matriculas": 44,
+    "ingressos": 7,
+    "concluintes": 13,
     "n_cursos": 1,
     "n_ies": 1
   }

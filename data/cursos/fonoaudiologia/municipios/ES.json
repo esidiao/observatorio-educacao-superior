@@ -3,10 +3,10 @@
     "nome": "Vitória",
     "slug": "VITORIA",
     "cod_ibge": "3205309",
-    "vagas_total": 56,
-    "matriculas": 231,
-    "ingressos": 56,
-    "concluintes": 35,
+    "vagas_total": 63,
+    "matriculas": 233,
+    "ingressos": 62,
+    "concluintes": 39,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "VILA_VELHA",
     "cod_ibge": "3205200",
     "vagas_total": 0,
-    "matriculas": 26,
+    "matriculas": 4,
     "ingressos": 0,
-    "concluintes": 21,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,11 +3,11 @@
     "nome": "Manaus",
     "slug": "MANAUS",
     "cod_ibge": "1302603",
-    "vagas_total": 3637,
-    "matriculas": 3834,
-    "ingressos": 1123,
-    "concluintes": 461,
-    "n_cursos": 10,
+    "vagas_total": 3357,
+    "matriculas": 3777,
+    "ingressos": 997,
+    "concluintes": 377,
+    "n_cursos": 12,
     "n_ies": 8
   },
   {
@@ -15,8 +15,8 @@
     "slug": "MANACAPURU",
     "cod_ibge": "1302504",
     "vagas_total": 200,
-    "matriculas": 16,
-    "ingressos": 2,
+    "matriculas": 24,
+    "ingressos": 6,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -25,10 +25,10 @@
     "nome": "Itacoatiara",
     "slug": "ITACOATIARA",
     "cod_ibge": "1301902",
-    "vagas_total": 50,
-    "matriculas": 177,
-    "ingressos": 26,
-    "concluintes": 35,
+    "vagas_total": 94,
+    "matriculas": 166,
+    "ingressos": 33,
+    "concluintes": 13,
     "n_cursos": 1,
     "n_ies": 1
   }

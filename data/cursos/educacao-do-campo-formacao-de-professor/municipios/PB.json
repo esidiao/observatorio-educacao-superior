@@ -3,10 +3,21 @@
     "nome": "João Pessoa",
     "slug": "JOAO_PESSOA",
     "cod_ibge": "2507507",
-    "vagas_total": 109,
-    "matriculas": 342,
-    "ingressos": 76,
-    "concluintes": 20,
+    "vagas_total": 145,
+    "matriculas": 364,
+    "ingressos": 96,
+    "concluintes": 24,
+    "n_cursos": 2,
+    "n_ies": 1
+  },
+  {
+    "nome": "Cajazeiras",
+    "slug": "CAJAZEIRAS",
+    "cod_ibge": "2503704",
+    "vagas_total": 80,
+    "matriculas": 82,
+    "ingressos": 92,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

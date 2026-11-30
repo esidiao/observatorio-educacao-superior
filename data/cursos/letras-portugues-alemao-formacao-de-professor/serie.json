@@ -9,7 +9,9 @@
   "concluintes",
   "n_ies",
   "municipios_oferta",
-  "vagas_publicas"
+  "vagas_publicas",
+  "vagas_semipresencial",
+  "matriculas_semipresencial"
  ],
  "anos": {
   "2016": {
@@ -549,6 +551,94 @@
      "n_ies": 0,
      "municipios_oferta": 1,
      "vagas_publicas": 0
+    }
+   }
+  },
+  "2025": {
+   "BR": {
+    "vagas_total": 318,
+    "vagas_presencial": 318,
+    "vagas_ead": 0,
+    "matriculas": 431,
+    "matriculas_ead": 0,
+    "ingressos": 113,
+    "concluintes": 54,
+    "n_ies": 8,
+    "municipios_oferta": 7,
+    "vagas_publicas": 208,
+    "vagas_semipresencial": 0,
+    "matriculas_semipresencial": 0
+   },
+   "ufs": {
+    "CE": {
+     "vagas_total": 25,
+     "vagas_presencial": 25,
+     "vagas_ead": 0,
+     "matriculas": 82,
+     "matriculas_ead": 0,
+     "ingressos": 24,
+     "concluintes": 8,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 25,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "PR": {
+     "vagas_total": 18,
+     "vagas_presencial": 18,
+     "vagas_ead": 0,
+     "matriculas": 44,
+     "matriculas_ead": 0,
+     "ingressos": 18,
+     "concluintes": 2,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 18,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "RJ": {
+     "vagas_total": 66,
+     "vagas_presencial": 66,
+     "vagas_ead": 0,
+     "matriculas": 133,
+     "matriculas_ead": 0,
+     "ingressos": 36,
+     "concluintes": 13,
+     "n_ies": 2,
+     "municipios_oferta": 1,
+     "vagas_publicas": 66,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "RS": {
+     "vagas_total": 209,
+     "vagas_presencial": 209,
+     "vagas_ead": 0,
+     "matriculas": 98,
+     "matriculas_ead": 0,
+     "ingressos": 35,
+     "concluintes": 13,
+     "n_ies": 2,
+     "municipios_oferta": 2,
+     "vagas_publicas": 99,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "SP": {
+     "vagas_total": 0,
+     "vagas_presencial": 0,
+     "vagas_ead": 0,
+     "matriculas": 74,
+     "matriculas_ead": 0,
+     "ingressos": 0,
+     "concluintes": 18,
+     "n_ies": 0,
+     "municipios_oferta": 2,
+     "vagas_publicas": 0,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
     }
    }
   }

@@ -3,9 +3,9 @@
     "nome": "Jaraguá do Sul",
     "slug": "JARAGUA_DO_SUL",
     "cod_ibge": "4208906",
-    "vagas_total": 44,
-    "matriculas": 177,
-    "ingressos": 42,
+    "vagas_total": 70,
+    "matriculas": 153,
+    "ingressos": 26,
     "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,9 +14,9 @@
     "nome": "Chapecó",
     "slug": "CHAPECO",
     "cod_ibge": "4204202",
-    "vagas_total": 41,
-    "matriculas": 45,
-    "ingressos": 32,
+    "vagas_total": 40,
+    "matriculas": 31,
+    "ingressos": 16,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -28,7 +28,7 @@
     "vagas_total": 0,
     "matriculas": 15,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 15,
     "n_cursos": 2,
     "n_ies": 2
   }

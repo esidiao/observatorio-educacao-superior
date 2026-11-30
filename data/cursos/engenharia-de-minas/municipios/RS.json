@@ -3,9 +3,9 @@
     "nome": "Caçapava do Sul",
     "slug": "CACAPAVA_DO_SUL",
     "cod_ibge": "4302808",
-    "vagas_total": 47,
-    "matriculas": 25,
-    "ingressos": 19,
+    "vagas_total": 75,
+    "matriculas": 29,
+    "ingressos": 14,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,10 +14,10 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 32,
-    "matriculas": 64,
-    "ingressos": 12,
-    "concluintes": 9,
+    "vagas_total": 38,
+    "matriculas": 77,
+    "ingressos": 31,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

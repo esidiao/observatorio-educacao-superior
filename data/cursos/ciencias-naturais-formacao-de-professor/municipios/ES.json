@@ -3,10 +3,10 @@
     "nome": "Guarapari",
     "slug": "GUARAPARI",
     "cod_ibge": "3202405",
-    "vagas_total": 88,
-    "matriculas": 65,
-    "ingressos": 29,
-    "concluintes": 9,
+    "vagas_total": 46,
+    "matriculas": 83,
+    "ingressos": 39,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

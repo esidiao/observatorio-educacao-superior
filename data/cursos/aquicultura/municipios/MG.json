@@ -3,10 +3,10 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 206,
-    "matriculas": 128,
-    "ingressos": 56,
-    "concluintes": 17,
+    "vagas_total": 100,
+    "matriculas": 116,
+    "ingressos": 51,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   }

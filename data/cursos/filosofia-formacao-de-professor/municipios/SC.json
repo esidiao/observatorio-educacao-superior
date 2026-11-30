@@ -4,9 +4,9 @@
     "slug": "CHAPECO",
     "cod_ibge": "4204202",
     "vagas_total": 162,
-    "matriculas": 74,
-    "ingressos": 22,
-    "concluintes": 4,
+    "matriculas": 65,
+    "ingressos": 28,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Florianópolis",
     "slug": "FLORIANOPOLIS",
     "cod_ibge": "4205407",
-    "vagas_total": 89,
+    "vagas_total": 79,
     "matriculas": 127,
-    "ingressos": 50,
-    "concluintes": 10,
+    "ingressos": 53,
+    "concluintes": 13,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -26,9 +26,9 @@
     "slug": "JARAGUA_DO_SUL",
     "cod_ibge": "4208906",
     "vagas_total": 0,
-    "matriculas": 11,
+    "matriculas": 10,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   }

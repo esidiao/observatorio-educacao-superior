@@ -1,23 +1,12 @@
 [
   {
-    "nome": "Caxias do Sul",
-    "slug": "CAXIAS_DO_SUL",
-    "cod_ibge": "4305108",
-    "vagas_total": 126,
-    "matriculas": 8,
-    "ingressos": 0,
-    "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Pelotas",
     "slug": "PELOTAS",
     "cod_ibge": "4314407",
     "vagas_total": 117,
-    "matriculas": 39,
-    "ingressos": 18,
-    "concluintes": 1,
+    "matriculas": 48,
+    "ingressos": 27,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -25,10 +14,21 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 70,
-    "matriculas": 137,
-    "ingressos": 23,
-    "concluintes": 16,
+    "vagas_total": 85,
+    "matriculas": 124,
+    "ingressos": 20,
+    "concluintes": 23,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Caxias do Sul",
+    "slug": "CAXIAS_DO_SUL",
+    "cod_ibge": "4305108",
+    "vagas_total": 0,
+    "matriculas": 7,
+    "ingressos": 0,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -36,10 +36,10 @@
     "nome": "Santa Maria",
     "slug": "SANTA_MARIA",
     "cod_ibge": "4316907",
-    "vagas_total": 1,
-    "matriculas": 6,
+    "vagas_total": 0,
+    "matriculas": 4,
     "ingressos": 0,
-    "concluintes": 2,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -48,9 +48,9 @@
     "slug": "SAO_LEOPOLDO",
     "cod_ibge": "4318705",
     "vagas_total": 0,
-    "matriculas": 6,
+    "matriculas": 1,
     "ingressos": 0,
-    "concluintes": 5,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

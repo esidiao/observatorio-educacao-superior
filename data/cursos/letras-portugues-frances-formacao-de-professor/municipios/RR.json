@@ -3,10 +3,10 @@
     "nome": "Boa Vista",
     "slug": "BOA_VISTA",
     "cod_ibge": "1400100",
-    "vagas_total": 30,
-    "matriculas": 16,
+    "vagas_total": 24,
+    "matriculas": 18,
     "ingressos": 7,
-    "concluintes": 2,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

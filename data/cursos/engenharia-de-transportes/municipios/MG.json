@@ -3,10 +3,10 @@
     "nome": "Itabira",
     "slug": "ITABIRA",
     "cod_ibge": "3131703",
-    "vagas_total": 130,
-    "matriculas": 70,
-    "ingressos": 12,
-    "concluintes": 3,
+    "vagas_total": 120,
+    "matriculas": 64,
+    "ingressos": 14,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
     "vagas_total": 96,
-    "matriculas": 322,
-    "ingressos": 79,
-    "concluintes": 21,
+    "matriculas": 345,
+    "ingressos": 84,
+    "concluintes": 15,
     "n_cursos": 1,
     "n_ies": 1
   }

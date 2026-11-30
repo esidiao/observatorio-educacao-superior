@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Rio Grande",
-    "slug": "RIO_GRANDE",
-    "cod_ibge": "4315602",
-    "vagas_total": 98,
-    "matriculas": 101,
-    "ingressos": 41,
-    "concluintes": 7,
+    "nome": "Porto Alegre",
+    "slug": "PORTO_ALEGRE",
+    "cod_ibge": "4314902",
+    "vagas_total": 105,
+    "matriculas": 277,
+    "ingressos": 74,
+    "concluintes": 37,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Porto Alegre",
-    "slug": "PORTO_ALEGRE",
-    "cod_ibge": "4314902",
-    "vagas_total": 86,
-    "matriculas": 255,
-    "ingressos": 49,
-    "concluintes": 25,
+    "nome": "Rio Grande",
+    "slug": "RIO_GRANDE",
+    "cod_ibge": "4315602",
+    "vagas_total": 70,
+    "matriculas": 102,
+    "ingressos": 41,
+    "concluintes": 12,
     "n_cursos": 1,
     "n_ies": 1
   }

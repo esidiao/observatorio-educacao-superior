@@ -1,9 +1,10 @@
 {
-  "ano_censo": "2024",
+  "ano_censo": "2025",
+  "ano_populacao": 2025,
   "ufs": {
     "ES": {
-      "vagas_total": 70,
-      "vagas_presencial": 70,
+      "vagas_total": 60,
+      "vagas_presencial": 60,
       "vagas_ead": 0,
       "vagas_capital": 0,
       "pct_ead": 0.0,
@@ -14,29 +15,32 @@
       "ead_polos_municipios": 0,
       "ead_polos_registros": 0,
       "mun_ead_only": 0,
-      "ingressos": 9,
-      "matriculas": 24,
+      "ingressos": 12,
+      "matriculas": 32,
       "matriculas_ead": 0,
-      "concluintes": 2,
-      "taxa_conclusao": 8.3,
-      "pct_mulheres": 33.3,
-      "pct_ppi": 50.0,
-      "pct_cor_nao_declarada": 55.6,
+      "concluintes": 6,
+      "taxa_conclusao": 18.8,
+      "pct_mulheres": 8.3,
+      "pct_ppi": 40.0,
+      "pct_cor_nao_declarada": 58.3,
       "pct_financiamento": 0.0,
       "pct_noturno": 100.0,
       "pct_rede_publica": 0.0,
       "HHI": 1.0,
       "CR2": 1.0,
       "CR10": 1.0,
+      "vagas_semipresencial": 0,
+      "n_cursos_semipresencial": 0,
+      "matriculas_semipresencial": 0,
       "municipios_total": 78,
       "municipios_deserto": 77,
-      "populacao": 4102129,
+      "populacao": 4126854,
       "regiao": "Sudeste",
       "capital": "Vitória",
-      "vagas_por_100k": 1.7
+      "vagas_por_100k": 1.5
     }
   },
   "vagas_por_curso": {
-    "72287": 70
+    "72287": 60
   }
 }

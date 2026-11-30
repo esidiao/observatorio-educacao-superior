@@ -3,10 +3,10 @@
     "nome": "Olinda",
     "slug": "OLINDA",
     "cod_ibge": "2609600",
-    "vagas_total": 94,
-    "matriculas": 16,
-    "ingressos": 15,
-    "concluintes": 1,
+    "vagas_total": 20,
+    "matriculas": 13,
+    "ingressos": 0,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

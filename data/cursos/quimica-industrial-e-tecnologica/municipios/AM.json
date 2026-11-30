@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Manaus",
-    "slug": "MANAUS",
-    "cod_ibge": "1302603",
-    "vagas_total": 58,
-    "matriculas": 125,
-    "ingressos": 31,
-    "concluintes": 5,
+    "nome": "Itacoatiara",
+    "slug": "ITACOATIARA",
+    "cod_ibge": "1301902",
+    "vagas_total": 92,
+    "matriculas": 58,
+    "ingressos": 14,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Itacoatiara",
-    "slug": "ITACOATIARA",
-    "cod_ibge": "1301902",
-    "vagas_total": 50,
-    "matriculas": 64,
-    "ingressos": 4,
-    "concluintes": 15,
+    "nome": "Manaus",
+    "slug": "MANAUS",
+    "cod_ibge": "1302603",
+    "vagas_total": 47,
+    "matriculas": 139,
+    "ingressos": 44,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   }

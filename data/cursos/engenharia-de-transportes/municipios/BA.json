@@ -3,9 +3,20 @@
     "nome": "Itabuna",
     "slug": "ITABUNA",
     "cod_ibge": "2914802",
-    "vagas_total": 108,
-    "matriculas": 56,
-    "ingressos": 27,
+    "vagas_total": 124,
+    "matriculas": 58,
+    "ingressos": 20,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Salvador",
+    "slug": "SALVADOR",
+    "cod_ibge": "2927408",
+    "vagas_total": 45,
+    "matriculas": 22,
+    "ingressos": 34,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

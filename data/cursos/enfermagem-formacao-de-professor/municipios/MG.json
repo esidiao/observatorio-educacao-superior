@@ -3,10 +3,10 @@
     "nome": "Juiz de Fora",
     "slug": "JUIZ_DE_FORA",
     "cod_ibge": "3136702",
-    "vagas_total": 2,
-    "matriculas": 5,
-    "ingressos": 2,
-    "concluintes": 4,
+    "vagas_total": 0,
+    "matriculas": 3,
+    "ingressos": 0,
+    "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "UBERLANDIA",
     "cod_ibge": "3170206",
     "vagas_total": 0,
-    "matriculas": 53,
+    "matriculas": 112,
     "ingressos": 0,
-    "concluintes": 53,
+    "concluintes": 112,
     "n_cursos": 1,
     "n_ies": 1
   }

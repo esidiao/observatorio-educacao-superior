@@ -3,12 +3,12 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 137,
-    "matriculas": 357,
-    "ingressos": 79,
-    "concluintes": 29,
-    "n_cursos": 2,
-    "n_ies": 2
+    "vagas_total": 391,
+    "matriculas": 359,
+    "ingressos": 66,
+    "concluintes": 21,
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Campos dos Goytacazes",
@@ -22,24 +22,24 @@
     "n_ies": 1
   },
   {
-    "nome": "São Gonçalo",
-    "slug": "SAO_GONCALO",
-    "cod_ibge": "3304904",
-    "vagas_total": 44,
-    "matriculas": 13,
-    "ingressos": 0,
-    "concluintes": 5,
+    "nome": "Niterói",
+    "slug": "NITEROI",
+    "cod_ibge": "3303302",
+    "vagas_total": 38,
+    "matriculas": 156,
+    "ingressos": 38,
+    "concluintes": 31,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Niterói",
-    "slug": "NITEROI",
-    "cod_ibge": "3303302",
-    "vagas_total": 41,
-    "matriculas": 167,
-    "ingressos": 34,
-    "concluintes": 27,
+    "nome": "São Gonçalo",
+    "slug": "SAO_GONCALO",
+    "cod_ibge": "3304904",
+    "vagas_total": 13,
+    "matriculas": 8,
+    "ingressos": 0,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,32 +3,32 @@
     "nome": "Campo Grande",
     "slug": "CAMPO_GRANDE",
     "cod_ibge": "5002704",
-    "vagas_total": 496,
+    "vagas_total": 719,
     "matriculas": 1292,
-    "ingressos": 392,
-    "concluintes": 252,
-    "n_cursos": 3,
-    "n_ies": 3
-  },
-  {
-    "nome": "Dourados",
-    "slug": "DOURADOS",
-    "cod_ibge": "5003702",
-    "vagas_total": 107,
-    "matriculas": 301,
-    "ingressos": 55,
-    "concluintes": 48,
-    "n_cursos": 1,
-    "n_ies": 1
+    "ingressos": 549,
+    "concluintes": 173,
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Três Lagoas",
     "slug": "TRES_LAGOAS",
     "cod_ibge": "5008305",
     "vagas_total": 100,
-    "matriculas": 167,
+    "matriculas": 161,
+    "ingressos": 42,
+    "concluintes": 17,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Dourados",
+    "slug": "DOURADOS",
+    "cod_ibge": "5003702",
+    "vagas_total": 90,
+    "matriculas": 294,
     "ingressos": 49,
-    "concluintes": 20,
+    "concluintes": 51,
     "n_cursos": 1,
     "n_ies": 1
   }

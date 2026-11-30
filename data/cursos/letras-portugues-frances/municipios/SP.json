@@ -1,12 +1,23 @@
 [
   {
+    "nome": "São Paulo",
+    "slug": "SAO_PAULO",
+    "cod_ibge": "3550308",
+    "vagas_total": 11,
+    "matriculas": 68,
+    "ingressos": 0,
+    "concluintes": 52,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Guarulhos",
     "slug": "GUARULHOS",
     "cod_ibge": "3518800",
-    "vagas_total": 0,
-    "matriculas": 23,
+    "vagas_total": 6,
+    "matriculas": 21,
     "ingressos": 0,
-    "concluintes": 10,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

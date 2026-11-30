@@ -3,21 +3,21 @@
     "nome": "Curitiba",
     "slug": "CURITIBA",
     "cod_ibge": "4106902",
-    "vagas_total": 220,
-    "matriculas": 748,
-    "ingressos": 191,
-    "concluintes": 90,
-    "n_cursos": 7,
-    "n_ies": 5
+    "vagas_total": 284,
+    "matriculas": 738,
+    "ingressos": 150,
+    "concluintes": 122,
+    "n_cursos": 5,
+    "n_ies": 4
   },
   {
     "nome": "Londrina",
     "slug": "LONDRINA",
     "cod_ibge": "4113700",
-    "vagas_total": 53,
-    "matriculas": 206,
-    "ingressos": 49,
-    "concluintes": 33,
+    "vagas_total": 51,
+    "matriculas": 214,
+    "ingressos": 50,
+    "concluintes": 70,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,11 +3,33 @@
     "nome": "Belém",
     "slug": "BELEM",
     "cod_ibge": "1501402",
-    "vagas_total": 1175,
-    "matriculas": 502,
-    "ingressos": 143,
-    "concluintes": 47,
+    "vagas_total": 803,
+    "matriculas": 581,
+    "ingressos": 158,
+    "concluintes": 76,
     "n_cursos": 3,
     "n_ies": 3
+  },
+  {
+    "nome": "Marabá",
+    "slug": "MARABA",
+    "cod_ibge": "1504208",
+    "vagas_total": 100,
+    "matriculas": 12,
+    "ingressos": 13,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Santarém",
+    "slug": "SANTAREM",
+    "cod_ibge": "1506807",
+    "vagas_total": 58,
+    "matriculas": 51,
+    "ingressos": 58,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

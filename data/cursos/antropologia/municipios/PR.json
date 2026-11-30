@@ -3,10 +3,10 @@
     "nome": "Foz do Iguaçu",
     "slug": "FOZ_DO_IGUACU",
     "cod_ibge": "4108304",
-    "vagas_total": 61,
-    "matriculas": 95,
-    "ingressos": 34,
-    "concluintes": 19,
+    "vagas_total": 64,
+    "matriculas": 93,
+    "ingressos": 46,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   }

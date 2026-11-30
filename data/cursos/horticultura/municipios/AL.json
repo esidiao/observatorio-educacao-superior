@@ -3,10 +3,10 @@
     "nome": "Maragogi",
     "slug": "MARAGOGI",
     "cod_ibge": "2704500",
-    "vagas_total": 30,
-    "matriculas": 10,
-    "ingressos": 8,
-    "concluintes": 0,
+    "vagas_total": 25,
+    "matriculas": 15,
+    "ingressos": 6,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

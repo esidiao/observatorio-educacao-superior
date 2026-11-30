@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Itabuna",
-    "slug": "ITABUNA",
-    "cod_ibge": "2914802",
-    "vagas_total": 131,
-    "matriculas": 65,
+    "nome": "Juazeiro",
+    "slug": "JUAZEIRO",
+    "cod_ibge": "2918407",
+    "vagas_total": 197,
+    "matriculas": 130,
     "ingressos": 38,
     "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Juazeiro",
-    "slug": "JUAZEIRO",
-    "cod_ibge": "2918407",
-    "vagas_total": 0,
-    "matriculas": 8,
-    "ingressos": 0,
-    "concluintes": 8,
+    "nome": "Itabuna",
+    "slug": "ITABUNA",
+    "cod_ibge": "2914802",
+    "vagas_total": 104,
+    "matriculas": 66,
+    "ingressos": 20,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   }

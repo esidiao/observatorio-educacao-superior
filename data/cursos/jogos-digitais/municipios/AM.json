@@ -3,9 +3,9 @@
     "nome": "Manaus",
     "slug": "MANAUS",
     "cod_ibge": "1302603",
-    "vagas_total": 50,
-    "matriculas": 0,
-    "ingressos": 0,
+    "vagas_total": 150,
+    "matriculas": 1,
+    "ingressos": 1,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

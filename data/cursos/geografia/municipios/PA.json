@@ -1,23 +1,34 @@
 [
   {
-    "nome": "Marabá",
-    "slug": "MARABA",
-    "cod_ibge": "1504208",
-    "vagas_total": 59,
-    "matriculas": 80,
-    "ingressos": 37,
-    "concluintes": 10,
+    "nome": "Belém",
+    "slug": "BELEM",
+    "cod_ibge": "1501402",
+    "vagas_total": 35,
+    "matriculas": 126,
+    "ingressos": 32,
+    "concluintes": 15,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Belém",
-    "slug": "BELEM",
-    "cod_ibge": "1501402",
-    "vagas_total": 38,
-    "matriculas": 130,
-    "ingressos": 33,
-    "concluintes": 19,
+    "nome": "Marabá",
+    "slug": "MARABA",
+    "cod_ibge": "1504208",
+    "vagas_total": 0,
+    "matriculas": 54,
+    "ingressos": 0,
+    "concluintes": 9,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Santarém",
+    "slug": "SANTAREM",
+    "cod_ibge": "1506807",
+    "vagas_total": 0,
+    "matriculas": 1,
+    "ingressos": 0,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   }

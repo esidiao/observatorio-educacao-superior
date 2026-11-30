@@ -3,10 +3,10 @@
     "nome": "Goioerê",
     "slug": "GOIOERE",
     "cod_ibge": "4108601",
-    "vagas_total": 177,
-    "matriculas": 26,
-    "ingressos": 7,
-    "concluintes": 5,
+    "vagas_total": 189,
+    "matriculas": 27,
+    "ingressos": 23,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "APUCARANA",
     "cod_ibge": "4101408",
     "vagas_total": 92,
-    "matriculas": 123,
-    "ingressos": 35,
-    "concluintes": 17,
+    "matriculas": 114,
+    "ingressos": 29,
+    "concluintes": 25,
     "n_cursos": 1,
     "n_ies": 1
   }

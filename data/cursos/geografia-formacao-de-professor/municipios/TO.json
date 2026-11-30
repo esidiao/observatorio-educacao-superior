@@ -3,10 +3,10 @@
     "nome": "Araguaína",
     "slug": "ARAGUAINA",
     "cod_ibge": "1702109",
-    "vagas_total": 120,
-    "matriculas": 200,
-    "ingressos": 49,
-    "concluintes": 38,
+    "vagas_total": 140,
+    "matriculas": 169,
+    "ingressos": 59,
+    "concluintes": 17,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "PORTO_NACIONAL",
     "cod_ibge": "1718204",
     "vagas_total": 60,
-    "matriculas": 96,
-    "ingressos": 18,
-    "concluintes": 20,
+    "matriculas": 99,
+    "ingressos": 24,
+    "concluintes": 12,
     "n_cursos": 1,
     "n_ies": 1
   }

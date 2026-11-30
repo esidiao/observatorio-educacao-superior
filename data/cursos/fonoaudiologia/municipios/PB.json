@@ -1,23 +1,34 @@
 [
   {
+    "nome": "João Pessoa",
+    "slug": "JOAO_PESSOA",
+    "cod_ibge": "2507507",
+    "vagas_total": 454,
+    "matriculas": 494,
+    "ingressos": 198,
+    "concluintes": 97,
+    "n_cursos": 3,
+    "n_ies": 3
+  },
+  {
     "nome": "Campina Grande",
     "slug": "CAMPINA_GRANDE",
     "cod_ibge": "2504009",
-    "vagas_total": 398,
-    "matriculas": 183,
-    "ingressos": 122,
+    "vagas_total": 305,
+    "matriculas": 277,
+    "ingressos": 123,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "João Pessoa",
-    "slug": "JOAO_PESSOA",
-    "cod_ibge": "2507507",
-    "vagas_total": 204,
-    "matriculas": 426,
-    "ingressos": 144,
-    "concluintes": 78,
+    "nome": "Patos",
+    "slug": "PATOS",
+    "cod_ibge": "2510808",
+    "vagas_total": 190,
+    "matriculas": 86,
+    "ingressos": 86,
+    "concluintes": 0,
     "n_cursos": 2,
     "n_ies": 2
   },
@@ -26,9 +37,9 @@
     "slug": "CAJAZEIRAS",
     "cod_ibge": "2503704",
     "vagas_total": 98,
-    "matriculas": 109,
-    "ingressos": 27,
-    "concluintes": 11,
+    "matriculas": 160,
+    "ingressos": 66,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   }

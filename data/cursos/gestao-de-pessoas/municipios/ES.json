@@ -3,9 +3,9 @@
     "nome": "Cachoeiro de Itapemirim",
     "slug": "CACHOEIRO_DE_ITAPEMIRIM",
     "cod_ibge": "3201209",
-    "vagas_total": 70,
-    "matriculas": 0,
-    "ingressos": 0,
+    "vagas_total": 42,
+    "matriculas": 2,
+    "ingressos": 1,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,10 +14,10 @@
     "nome": "Cariacica",
     "slug": "CARIACICA",
     "cod_ibge": "3201308",
-    "vagas_total": 50,
-    "matriculas": 22,
+    "vagas_total": 20,
+    "matriculas": 23,
     "ingressos": 11,
-    "concluintes": 7,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

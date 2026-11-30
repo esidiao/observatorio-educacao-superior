@@ -3,21 +3,21 @@
     "nome": "Natal",
     "slug": "NATAL",
     "cod_ibge": "2408102",
-    "vagas_total": 139,
-    "matriculas": 525,
-    "ingressos": 134,
-    "concluintes": 96,
-    "n_cursos": 3,
-    "n_ies": 3
+    "vagas_total": 144,
+    "matriculas": 528,
+    "ingressos": 141,
+    "concluintes": 112,
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Mossoró",
     "slug": "MOSSORO",
     "cod_ibge": "2408003",
-    "vagas_total": 22,
-    "matriculas": 96,
-    "ingressos": 21,
-    "concluintes": 14,
+    "vagas_total": 21,
+    "matriculas": 95,
+    "ingressos": 19,
+    "concluintes": 17,
     "n_cursos": 1,
     "n_ies": 1
   }

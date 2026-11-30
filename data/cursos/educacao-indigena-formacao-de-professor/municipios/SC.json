@@ -1,22 +1,22 @@
 [
   {
-    "nome": "Abelardo Luz",
-    "slug": "ABELARDO_LUZ",
-    "cod_ibge": "4200101",
-    "vagas_total": 40,
-    "matriculas": 40,
-    "ingressos": 40,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Florianópolis",
     "slug": "FLORIANOPOLIS",
     "cod_ibge": "4205407",
     "vagas_total": 2,
-    "matriculas": 40,
-    "ingressos": 2,
+    "matriculas": 38,
+    "ingressos": 0,
+    "concluintes": 21,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Abelardo Luz",
+    "slug": "ABELARDO_LUZ",
+    "cod_ibge": "4200101",
+    "vagas_total": 0,
+    "matriculas": 25,
+    "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

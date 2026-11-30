@@ -4,9 +4,9 @@
     "slug": "SANTAREM",
     "cod_ibge": "1506807",
     "vagas_total": 225,
-    "matriculas": 536,
-    "ingressos": 149,
-    "concluintes": 35,
+    "matriculas": 631,
+    "ingressos": 203,
+    "concluintes": 73,
     "n_cursos": 4,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Ananindeua",
     "slug": "ANANINDEUA",
     "cod_ibge": "1500800",
-    "vagas_total": 77,
-    "matriculas": 95,
-    "ingressos": 43,
-    "concluintes": 3,
+    "vagas_total": 46,
+    "matriculas": 90,
+    "ingressos": 36,
+    "concluintes": 21,
     "n_cursos": 2,
     "n_ies": 2
   }

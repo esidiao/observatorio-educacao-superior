@@ -1,34 +1,34 @@
 [
   {
-    "nome": "Juiz de Fora",
-    "slug": "JUIZ_DE_FORA",
-    "cod_ibge": "3136702",
-    "vagas_total": 145,
-    "matriculas": 121,
-    "ingressos": 52,
-    "concluintes": 16,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 111,
-    "matriculas": 331,
-    "ingressos": 89,
-    "concluintes": 22,
-    "n_cursos": 6,
-    "n_ies": 4
+    "vagas_total": 233,
+    "matriculas": 285,
+    "ingressos": 80,
+    "concluintes": 8,
+    "n_cursos": 3,
+    "n_ies": 3
+  },
+  {
+    "nome": "Juiz de Fora",
+    "slug": "JUIZ_DE_FORA",
+    "cod_ibge": "3136702",
+    "vagas_total": 142,
+    "matriculas": 139,
+    "ingressos": 54,
+    "concluintes": 17,
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Uberaba",
     "slug": "UBERABA",
     "cod_ibge": "3170107",
-    "vagas_total": 70,
+    "vagas_total": 67,
     "matriculas": 27,
-    "ingressos": 4,
-    "concluintes": 9,
+    "ingressos": 12,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -36,32 +36,10 @@
     "nome": "Santa Luzia",
     "slug": "SANTA_LUZIA",
     "cod_ibge": "3157807",
-    "vagas_total": 49,
-    "matriculas": 94,
-    "ingressos": 37,
-    "concluintes": 12,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Contagem",
-    "slug": "CONTAGEM",
-    "cod_ibge": "3118601",
-    "vagas_total": 2,
-    "matriculas": 7,
-    "ingressos": 2,
-    "concluintes": 6,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Pouso Alegre",
-    "slug": "POUSO_ALEGRE",
-    "cod_ibge": "3152501",
-    "vagas_total": 1,
-    "matriculas": 0,
-    "ingressos": 1,
-    "concluintes": 0,
+    "vagas_total": 43,
+    "matriculas": 96,
+    "ingressos": 36,
+    "concluintes": 22,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -70,9 +48,9 @@
     "slug": "UBERLANDIA",
     "cod_ibge": "3170206",
     "vagas_total": 0,
-    "matriculas": 5,
+    "matriculas": 3,
     "ingressos": 0,
-    "concluintes": 2,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

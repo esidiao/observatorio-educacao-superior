@@ -3,10 +3,10 @@
     "nome": "Goiânia",
     "slug": "GOIANIA",
     "cod_ibge": "5208707",
-    "vagas_total": 31,
+    "vagas_total": 36,
     "matriculas": 85,
-    "ingressos": 22,
-    "concluintes": 3,
+    "ingressos": 25,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   }

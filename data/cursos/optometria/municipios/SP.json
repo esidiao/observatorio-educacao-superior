@@ -3,11 +3,11 @@
     "nome": "Mogi das Cruzes",
     "slug": "MOGI_DAS_CRUZES",
     "cod_ibge": "3530607",
-    "vagas_total": 130,
-    "matriculas": 203,
-    "ingressos": 58,
-    "concluintes": 24,
-    "n_cursos": 2,
+    "vagas_total": 176,
+    "matriculas": 219,
+    "ingressos": 77,
+    "concluintes": 62,
+    "n_cursos": 1,
     "n_ies": 1
   }
 ]

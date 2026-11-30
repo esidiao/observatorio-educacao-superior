@@ -3,10 +3,10 @@
     "nome": "Rio Branco",
     "slug": "RIO_BRANCO",
     "cod_ibge": "1200401",
-    "vagas_total": 58,
-    "matriculas": 158,
-    "ingressos": 48,
-    "concluintes": 29,
+    "vagas_total": 60,
+    "matriculas": 160,
+    "ingressos": 47,
+    "concluintes": 15,
     "n_cursos": 1,
     "n_ies": 1
   }

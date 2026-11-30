@@ -3,11 +3,33 @@
     "nome": "Manaus",
     "slug": "MANAUS",
     "cod_ibge": "1302603",
-    "vagas_total": 639,
-    "matriculas": 882,
-    "ingressos": 147,
-    "concluintes": 83,
+    "vagas_total": 565,
+    "matriculas": 942,
+    "ingressos": 198,
+    "concluintes": 104,
     "n_cursos": 3,
     "n_ies": 3
+  },
+  {
+    "nome": "Parintins",
+    "slug": "PARINTINS",
+    "cod_ibge": "1303403",
+    "vagas_total": 44,
+    "matriculas": 36,
+    "ingressos": 36,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Maués",
+    "slug": "MAUES",
+    "cod_ibge": "1302900",
+    "vagas_total": 41,
+    "matriculas": 37,
+    "ingressos": 37,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

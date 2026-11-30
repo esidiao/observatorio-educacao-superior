@@ -3,10 +3,10 @@
     "nome": "Belém",
     "slug": "BELEM",
     "cod_ibge": "1501402",
-    "vagas_total": 414,
-    "matriculas": 141,
-    "ingressos": 47,
-    "concluintes": 30,
+    "vagas_total": 825,
+    "matriculas": 148,
+    "ingressos": 60,
+    "concluintes": 27,
     "n_cursos": 2,
     "n_ies": 2
   }

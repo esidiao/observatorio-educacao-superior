@@ -3,11 +3,22 @@
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 130,
-    "matriculas": 160,
-    "ingressos": 40,
-    "concluintes": 18,
+    "vagas_total": 235,
+    "matriculas": 162,
+    "ingressos": 51,
+    "concluintes": 40,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Petrolina",
+    "slug": "PETROLINA",
+    "cod_ibge": "2611101",
+    "vagas_total": 30,
+    "matriculas": 18,
+    "ingressos": 30,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

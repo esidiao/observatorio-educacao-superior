@@ -3,10 +3,10 @@
     "nome": "Guarulhos",
     "slug": "GUARULHOS",
     "cod_ibge": "3518800",
-    "vagas_total": 59,
-    "matriculas": 167,
-    "ingressos": 53,
-    "concluintes": 31,
+    "vagas_total": 50,
+    "matriculas": 158,
+    "ingressos": 49,
+    "concluintes": 27,
     "n_cursos": 1,
     "n_ies": 1
   }

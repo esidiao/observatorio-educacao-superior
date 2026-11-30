@@ -1,11 +1,22 @@
 [
   {
+    "nome": "Valença",
+    "slug": "VALENCA",
+    "cod_ibge": "2932903",
+    "vagas_total": 40,
+    "matriculas": 20,
+    "ingressos": 21,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Itabuna",
     "slug": "ITABUNA",
     "cod_ibge": "2914802",
-    "vagas_total": 104,
+    "vagas_total": 0,
     "matriculas": 4,
-    "ingressos": 3,
+    "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

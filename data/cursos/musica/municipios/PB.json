@@ -3,10 +3,10 @@
     "nome": "João Pessoa",
     "slug": "JOAO_PESSOA",
     "cod_ibge": "2507507",
-    "vagas_total": 66,
-    "matriculas": 99,
-    "ingressos": 10,
-    "concluintes": 19,
+    "vagas_total": 73,
+    "matriculas": 102,
+    "ingressos": 27,
+    "concluintes": 11,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "CAMPINA_GRANDE",
     "cod_ibge": "2504009",
     "vagas_total": 10,
-    "matriculas": 35,
-    "ingressos": 10,
-    "concluintes": 6,
+    "matriculas": 34,
+    "ingressos": 9,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

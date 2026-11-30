@@ -1,34 +1,34 @@
 [
   {
-    "nome": "Campina Grande",
-    "slug": "CAMPINA_GRANDE",
-    "cod_ibge": "2504009",
-    "vagas_total": 383,
-    "matriculas": 41,
-    "ingressos": 20,
-    "concluintes": 16,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "João Pessoa",
     "slug": "JOAO_PESSOA",
     "cod_ibge": "2507507",
-    "vagas_total": 209,
-    "matriculas": 242,
-    "ingressos": 91,
-    "concluintes": 34,
+    "vagas_total": 191,
+    "matriculas": 219,
+    "ingressos": 68,
+    "concluintes": 91,
     "n_cursos": 3,
     "n_ies": 3
+  },
+  {
+    "nome": "Campina Grande",
+    "slug": "CAMPINA_GRANDE",
+    "cod_ibge": "2504009",
+    "vagas_total": 100,
+    "matriculas": 32,
+    "ingressos": 17,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Cabedelo",
     "slug": "CABEDELO",
     "cod_ibge": "2503209",
-    "vagas_total": 44,
-    "matriculas": 57,
-    "ingressos": 28,
-    "concluintes": 25,
+    "vagas_total": 56,
+    "matriculas": 46,
+    "ingressos": 31,
+    "concluintes": 11,
     "n_cursos": 2,
     "n_ies": 2
   }

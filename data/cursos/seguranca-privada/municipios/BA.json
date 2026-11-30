@@ -3,10 +3,10 @@
     "nome": "Salvador",
     "slug": "SALVADOR",
     "cod_ibge": "2927408",
-    "vagas_total": 476,
-    "matriculas": 1,
+    "vagas_total": 450,
+    "matriculas": 0,
     "ingressos": 0,
-    "concluintes": 1,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

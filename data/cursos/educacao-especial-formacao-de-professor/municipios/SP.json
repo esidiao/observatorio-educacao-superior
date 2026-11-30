@@ -3,10 +3,10 @@
     "nome": "São Carlos",
     "slug": "SAO_CARLOS",
     "cod_ibge": "3548906",
-    "vagas_total": 90,
-    "matriculas": 152,
-    "ingressos": 55,
-    "concluintes": 19,
+    "vagas_total": 73,
+    "matriculas": 171,
+    "ingressos": 53,
+    "concluintes": 27,
     "n_cursos": 1,
     "n_ies": 1
   }

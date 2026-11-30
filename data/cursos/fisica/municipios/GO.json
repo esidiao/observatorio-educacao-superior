@@ -4,9 +4,9 @@
     "slug": "CATALAO",
     "cod_ibge": "5205109",
     "vagas_total": 58,
-    "matriculas": 22,
-    "ingressos": 8,
-    "concluintes": 5,
+    "matriculas": 18,
+    "ingressos": 9,
+    "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Goiânia",
     "slug": "GOIANIA",
     "cod_ibge": "5208707",
-    "vagas_total": 31,
-    "matriculas": 91,
-    "ingressos": 30,
-    "concluintes": 9,
+    "vagas_total": 35,
+    "matriculas": 93,
+    "ingressos": 31,
+    "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
   }

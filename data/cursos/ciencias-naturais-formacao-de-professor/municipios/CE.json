@@ -3,10 +3,10 @@
     "nome": "Brejo Santo",
     "slug": "BREJO_SANTO",
     "cod_ibge": "2302503",
-    "vagas_total": 29,
-    "matriculas": 74,
-    "ingressos": 14,
-    "concluintes": 19,
+    "vagas_total": 20,
+    "matriculas": 57,
+    "ingressos": 19,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

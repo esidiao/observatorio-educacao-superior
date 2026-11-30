@@ -3,10 +3,10 @@
     "nome": "Joinville",
     "slug": "JOINVILLE",
     "cod_ibge": "4209102",
-    "vagas_total": 190,
-    "matriculas": 185,
-    "ingressos": 66,
-    "concluintes": 22,
+    "vagas_total": 115,
+    "matriculas": 131,
+    "ingressos": 56,
+    "concluintes": 24,
     "n_cursos": 1,
     "n_ies": 1
   }

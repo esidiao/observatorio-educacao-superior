@@ -4,9 +4,9 @@
     "slug": "PETROLINA",
     "cod_ibge": "2611101",
     "vagas_total": 67,
-    "matriculas": 172,
-    "ingressos": 66,
-    "concluintes": 40,
+    "matriculas": 148,
+    "ingressos": 59,
+    "concluintes": 36,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Salgueiro",
     "slug": "SALGUEIRO",
     "cod_ibge": "2612208",
-    "vagas_total": 60,
-    "matriculas": 108,
+    "vagas_total": 61,
+    "matriculas": 110,
     "ingressos": 40,
-    "concluintes": 7,
+    "concluintes": 13,
     "n_cursos": 1,
     "n_ies": 1
   }

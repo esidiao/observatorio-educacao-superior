@@ -3,10 +3,10 @@
     "nome": "Pompéia",
     "slug": "POMPEIA",
     "cod_ibge": "3540002",
-    "vagas_total": 190,
-    "matriculas": 403,
-    "ingressos": 175,
-    "concluintes": 60,
+    "vagas_total": 189,
+    "matriculas": 379,
+    "ingressos": 185,
+    "concluintes": 53,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Campinas",
     "slug": "CAMPINAS",
     "cod_ibge": "3509502",
-    "vagas_total": 73,
-    "matriculas": 403,
+    "vagas_total": 74,
+    "matriculas": 402,
     "ingressos": 74,
-    "concluintes": 38,
+    "concluintes": 43,
     "n_cursos": 1,
     "n_ies": 1
   }

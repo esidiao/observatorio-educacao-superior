@@ -3,10 +3,10 @@
     "nome": "Paulista",
     "slug": "PAULISTA",
     "cod_ibge": "2610707",
-    "vagas_total": 125,
-    "matriculas": 306,
-    "ingressos": 60,
-    "concluintes": 62,
+    "vagas_total": 70,
+    "matriculas": 223,
+    "ingressos": 15,
+    "concluintes": 108,
     "n_cursos": 1,
     "n_ies": 1
   }

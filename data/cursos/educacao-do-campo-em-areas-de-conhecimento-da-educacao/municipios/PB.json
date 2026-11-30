@@ -3,10 +3,10 @@
     "nome": "Sumé",
     "slug": "SUME",
     "cod_ibge": "2516300",
-    "vagas_total": 90,
-    "matriculas": 71,
-    "ingressos": 28,
-    "concluintes": 7,
+    "vagas_total": 50,
+    "matriculas": 78,
+    "ingressos": 35,
+    "concluintes": 12,
     "n_cursos": 1,
     "n_ies": 1
   }

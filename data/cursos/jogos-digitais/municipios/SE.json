@@ -3,7 +3,7 @@
     "nome": "Tobias Barreto",
     "slug": "TOBIAS_BARRETO",
     "cod_ibge": "2807402",
-    "vagas_total": 42,
+    "vagas_total": 25,
     "matriculas": 10,
     "ingressos": 0,
     "concluintes": 0,
@@ -14,10 +14,10 @@
     "nome": "Aracaju",
     "slug": "ARACAJU",
     "cod_ibge": "2800308",
-    "vagas_total": 0,
-    "matriculas": 4,
-    "ingressos": 0,
-    "concluintes": 4,
+    "vagas_total": 1,
+    "matriculas": 1,
+    "ingressos": 1,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   }

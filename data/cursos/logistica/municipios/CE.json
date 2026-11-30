@@ -3,21 +3,21 @@
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 1462,
-    "matriculas": 255,
-    "ingressos": 151,
-    "concluintes": 71,
-    "n_cursos": 9,
-    "n_ies": 8
+    "vagas_total": 681,
+    "matriculas": 229,
+    "ingressos": 114,
+    "concluintes": 88,
+    "n_cursos": 7,
+    "n_ies": 6
   },
   {
     "nome": "Maracanaú",
     "slug": "MARACANAU",
     "cod_ibge": "2307650",
-    "vagas_total": 416,
-    "matriculas": 166,
-    "ingressos": 64,
-    "concluintes": 36,
+    "vagas_total": 294,
+    "matriculas": 135,
+    "ingressos": 49,
+    "concluintes": 34,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,10 +3,10 @@
     "nome": "Sinop",
     "slug": "SINOP",
     "cod_ibge": "5107909",
-    "vagas_total": 9,
-    "matriculas": 17,
-    "ingressos": 8,
-    "concluintes": 0,
+    "vagas_total": 17,
+    "matriculas": 22,
+    "ingressos": 9,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

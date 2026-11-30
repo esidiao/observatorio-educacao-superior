@@ -3,10 +3,10 @@
     "nome": "Ji-Paraná",
     "slug": "JI_PARANA",
     "cod_ibge": "1100122",
-    "vagas_total": 310,
-    "matriculas": 20,
+    "vagas_total": 341,
+    "matriculas": 8,
     "ingressos": 0,
-    "concluintes": 12,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,33 +14,11 @@
     "nome": "Porto Velho",
     "slug": "PORTO_VELHO",
     "cod_ibge": "1100205",
-    "vagas_total": 240,
-    "matriculas": 295,
-    "ingressos": 146,
-    "concluintes": 37,
+    "vagas_total": 236,
+    "matriculas": 291,
+    "ingressos": 113,
+    "concluintes": 43,
     "n_cursos": 2,
     "n_ies": 2
-  },
-  {
-    "nome": "Vilhena",
-    "slug": "VILHENA",
-    "cod_ibge": "1100304",
-    "vagas_total": 160,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Cacoal",
-    "slug": "CACOAL",
-    "cod_ibge": "1100049",
-    "vagas_total": 0,
-    "matriculas": 12,
-    "ingressos": 0,
-    "concluintes": 11,
-    "n_cursos": 1,
-    "n_ies": 1
   }
 ]

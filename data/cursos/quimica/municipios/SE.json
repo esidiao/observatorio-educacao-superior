@@ -3,10 +3,10 @@
     "nome": "São Cristóvão",
     "slug": "SAO_CRISTOVAO",
     "cod_ibge": "2806701",
-    "vagas_total": 75,
+    "vagas_total": 74,
     "matriculas": 124,
-    "ingressos": 46,
-    "concluintes": 6,
+    "ingressos": 48,
+    "concluintes": 16,
     "n_cursos": 1,
     "n_ies": 1
   }

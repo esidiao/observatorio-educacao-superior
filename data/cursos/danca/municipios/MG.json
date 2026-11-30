@@ -3,10 +3,10 @@
     "nome": "Uberlândia",
     "slug": "UBERLANDIA",
     "cod_ibge": "3170206",
-    "vagas_total": 53,
-    "matriculas": 90,
+    "vagas_total": 25,
+    "matriculas": 91,
     "ingressos": 23,
-    "concluintes": 15,
+    "concluintes": 12,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Viçosa",
     "slug": "VICOSA",
     "cod_ibge": "3171303",
-    "vagas_total": 9,
-    "matriculas": 31,
-    "ingressos": 9,
-    "concluintes": 7,
+    "vagas_total": 2,
+    "matriculas": 27,
+    "ingressos": 2,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -4,9 +4,9 @@
     "slug": "FLORIANOPOLIS",
     "cod_ibge": "4205407",
     "vagas_total": 90,
-    "matriculas": 44,
-    "ingressos": 18,
-    "concluintes": 6,
+    "matriculas": 46,
+    "ingressos": 10,
+    "concluintes": 11,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "São Bento do Sul",
     "slug": "SAO_BENTO_DO_SUL",
     "cod_ibge": "4215802",
-    "vagas_total": 45,
-    "matriculas": 61,
-    "ingressos": 27,
-    "concluintes": 8,
+    "vagas_total": 35,
+    "matriculas": 64,
+    "ingressos": 14,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

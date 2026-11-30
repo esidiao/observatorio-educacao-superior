@@ -1,34 +1,23 @@
 [
   {
-    "nome": "Curitiba",
-    "slug": "CURITIBA",
-    "cod_ibge": "4106902",
-    "vagas_total": 59,
-    "matriculas": 83,
-    "ingressos": 27,
-    "concluintes": 11,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Guarapuava",
     "slug": "GUARAPUAVA",
     "cod_ibge": "4109401",
-    "vagas_total": 45,
-    "matriculas": 33,
-    "ingressos": 14,
-    "concluintes": 2,
+    "vagas_total": 50,
+    "matriculas": 29,
+    "ingressos": 17,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Londrina",
-    "slug": "LONDRINA",
-    "cod_ibge": "4113700",
-    "vagas_total": 0,
-    "matriculas": 1,
-    "ingressos": 0,
-    "concluintes": 1,
+    "nome": "Curitiba",
+    "slug": "CURITIBA",
+    "cod_ibge": "4106902",
+    "vagas_total": 41,
+    "matriculas": 83,
+    "ingressos": 30,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,10 +3,10 @@
     "nome": "Dourados",
     "slug": "DOURADOS",
     "cod_ibge": "5003702",
-    "vagas_total": 143,
-    "matriculas": 172,
-    "ingressos": 70,
-    "concluintes": 27,
+    "vagas_total": 150,
+    "matriculas": 115,
+    "ingressos": 8,
+    "concluintes": 44,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "NOVA_ANDRADINA",
     "cod_ibge": "5006200",
     "vagas_total": 0,
-    "matriculas": 10,
+    "matriculas": 4,
     "ingressos": 0,
-    "concluintes": 6,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

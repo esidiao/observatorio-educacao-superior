@@ -1,34 +1,45 @@
 [
   {
-    "nome": "Belo Horizonte",
-    "slug": "BELO_HORIZONTE",
-    "cod_ibge": "3106200",
-    "vagas_total": 293,
-    "matriculas": 660,
-    "ingressos": 148,
-    "concluintes": 110,
-    "n_cursos": 4,
-    "n_ies": 4
-  },
-  {
     "nome": "Uberlândia",
     "slug": "UBERLANDIA",
     "cod_ibge": "3170206",
-    "vagas_total": 244,
-    "matriculas": 484,
-    "ingressos": 162,
-    "concluintes": 82,
+    "vagas_total": 289,
+    "matriculas": 447,
+    "ingressos": 131,
+    "concluintes": 47,
     "n_cursos": 3,
     "n_ies": 3
+  },
+  {
+    "nome": "Belo Horizonte",
+    "slug": "BELO_HORIZONTE",
+    "cod_ibge": "3106200",
+    "vagas_total": 286,
+    "matriculas": 643,
+    "ingressos": 139,
+    "concluintes": 129,
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Juiz de Fora",
     "slug": "JUIZ_DE_FORA",
     "cod_ibge": "3136702",
-    "vagas_total": 52,
-    "matriculas": 207,
-    "ingressos": 36,
-    "concluintes": 46,
+    "vagas_total": 62,
+    "matriculas": 203,
+    "ingressos": 42,
+    "concluintes": 49,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Itajubá",
+    "slug": "ITAJUBA",
+    "cod_ibge": "3132404",
+    "vagas_total": 33,
+    "matriculas": 30,
+    "ingressos": 32,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

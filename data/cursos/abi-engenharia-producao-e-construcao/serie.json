@@ -9,7 +9,9 @@
   "concluintes",
   "n_ies",
   "municipios_oferta",
-  "vagas_publicas"
+  "vagas_publicas",
+  "vagas_semipresencial",
+  "matriculas_semipresencial"
  ],
  "anos": {
   "2016": {
@@ -801,6 +803,80 @@
      "n_ies": 3,
      "municipios_oferta": 3,
      "vagas_publicas": 514
+    }
+   }
+  },
+  "2025": {
+   "BR": {
+    "vagas_total": 2666,
+    "vagas_presencial": 2666,
+    "vagas_ead": 0,
+    "matriculas": 3356,
+    "matriculas_ead": 0,
+    "ingressos": 1548,
+    "concluintes": 0,
+    "n_ies": 9,
+    "municipios_oferta": 9,
+    "vagas_publicas": 1280,
+    "vagas_semipresencial": 0,
+    "matriculas_semipresencial": 0
+   },
+   "ufs": {
+    "DF": {
+     "vagas_total": 575,
+     "vagas_presencial": 575,
+     "vagas_ead": 0,
+     "matriculas": 1280,
+     "matriculas_ead": 0,
+     "ingressos": 549,
+     "concluintes": 0,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 575,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "MG": {
+     "vagas_total": 83,
+     "vagas_presencial": 83,
+     "vagas_ead": 0,
+     "matriculas": 137,
+     "matriculas_ead": 0,
+     "ingressos": 84,
+     "concluintes": 0,
+     "n_ies": 1,
+     "municipios_oferta": 2,
+     "vagas_publicas": 83,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "RJ": {
+     "vagas_total": 216,
+     "vagas_presencial": 216,
+     "vagas_ead": 0,
+     "matriculas": 282,
+     "matriculas_ead": 0,
+     "ingressos": 178,
+     "concluintes": 0,
+     "n_ies": 2,
+     "municipios_oferta": 3,
+     "vagas_publicas": 91,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "SP": {
+     "vagas_total": 1792,
+     "vagas_presencial": 1792,
+     "vagas_ead": 0,
+     "matriculas": 1657,
+     "matriculas_ead": 0,
+     "ingressos": 737,
+     "concluintes": 0,
+     "n_ies": 3,
+     "municipios_oferta": 3,
+     "vagas_publicas": 531,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
     }
    }
   }

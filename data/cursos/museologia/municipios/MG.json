@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Belo Horizonte",
-    "slug": "BELO_HORIZONTE",
-    "cod_ibge": "3106200",
-    "vagas_total": 108,
-    "matriculas": 147,
-    "ingressos": 44,
-    "concluintes": 21,
+    "nome": "Ouro Preto",
+    "slug": "OURO_PRETO",
+    "cod_ibge": "3146107",
+    "vagas_total": 91,
+    "matriculas": 135,
+    "ingressos": 33,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Ouro Preto",
-    "slug": "OURO_PRETO",
-    "cod_ibge": "3146107",
-    "vagas_total": 71,
-    "matriculas": 159,
+    "nome": "Belo Horizonte",
+    "slug": "BELO_HORIZONTE",
+    "cod_ibge": "3106200",
+    "vagas_total": 82,
+    "matriculas": 143,
     "ingressos": 41,
-    "concluintes": 32,
+    "concluintes": 34,
     "n_cursos": 1,
     "n_ies": 1
   }

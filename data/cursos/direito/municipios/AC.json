@@ -3,21 +3,21 @@
     "nome": "Rio Branco",
     "slug": "RIO_BRANCO",
     "cod_ibge": "1200401",
-    "vagas_total": 1714,
-    "matriculas": 3298,
-    "ingressos": 1354,
-    "concluintes": 421,
-    "n_cursos": 7,
-    "n_ies": 6
+    "vagas_total": 1463,
+    "matriculas": 3508,
+    "ingressos": 1250,
+    "concluintes": 382,
+    "n_cursos": 6,
+    "n_ies": 5
   },
   {
     "nome": "Cruzeiro do Sul",
     "slug": "CRUZEIRO_DO_SUL",
     "cod_ibge": "1200203",
-    "vagas_total": 45,
-    "matriculas": 225,
-    "ingressos": 45,
-    "concluintes": 34,
+    "vagas_total": 44,
+    "matriculas": 222,
+    "ingressos": 44,
+    "concluintes": 32,
     "n_cursos": 1,
     "n_ies": 1
   }

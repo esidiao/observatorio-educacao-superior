@@ -3,10 +3,32 @@
     "nome": "Itacoatiara",
     "slug": "ITACOATIARA",
     "cod_ibge": "1301902",
-    "vagas_total": 60,
-    "matriculas": 8,
-    "ingressos": 0,
-    "concluintes": 8,
+    "vagas_total": 50,
+    "matriculas": 27,
+    "ingressos": 27,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Parintins",
+    "slug": "PARINTINS",
+    "cod_ibge": "1303403",
+    "vagas_total": 50,
+    "matriculas": 17,
+    "ingressos": 17,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Lábrea",
+    "slug": "LABREA",
+    "cod_ibge": "1302405",
+    "vagas_total": 40,
+    "matriculas": 35,
+    "ingressos": 40,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

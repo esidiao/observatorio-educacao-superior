@@ -3,10 +3,10 @@
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 30,
-    "matriculas": 136,
+    "vagas_total": 39,
+    "matriculas": 143,
     "ingressos": 30,
-    "concluintes": 16,
+    "concluintes": 12,
     "n_cursos": 1,
     "n_ies": 1
   }

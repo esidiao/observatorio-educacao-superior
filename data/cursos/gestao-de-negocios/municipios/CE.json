@@ -3,11 +3,22 @@
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 575,
-    "matriculas": 167,
-    "ingressos": 120,
-    "concluintes": 37,
+    "vagas_total": 425,
+    "matriculas": 177,
+    "ingressos": 67,
+    "concluintes": 77,
     "n_cursos": 6,
     "n_ies": 5
+  },
+  {
+    "nome": "Aracati",
+    "slug": "ARACATI",
+    "cod_ibge": "2301109",
+    "vagas_total": 200,
+    "matriculas": 5,
+    "ingressos": 7,
+    "concluintes": 0,
+    "n_cursos": 2,
+    "n_ies": 1
   }
 ]

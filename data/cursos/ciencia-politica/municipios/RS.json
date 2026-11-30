@@ -3,10 +3,10 @@
     "nome": "São Borja",
     "slug": "SAO_BORJA",
     "cod_ibge": "4318002",
-    "vagas_total": 154,
-    "matriculas": 102,
-    "ingressos": 67,
-    "concluintes": 12,
+    "vagas_total": 156,
+    "matriculas": 120,
+    "ingressos": 81,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
     "vagas_total": 73,
-    "matriculas": 167,
-    "ingressos": 48,
-    "concluintes": 16,
+    "matriculas": 176,
+    "ingressos": 56,
+    "concluintes": 23,
     "n_cursos": 1,
     "n_ies": 1
   }

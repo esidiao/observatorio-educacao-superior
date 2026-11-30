@@ -3,10 +3,10 @@
     "nome": "Santa Teresa",
     "slug": "SANTA_TERESA",
     "cod_ibge": "3204609",
-    "vagas_total": 30,
+    "vagas_total": 45,
     "matriculas": 39,
-    "ingressos": 17,
-    "concluintes": 8,
+    "ingressos": 21,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

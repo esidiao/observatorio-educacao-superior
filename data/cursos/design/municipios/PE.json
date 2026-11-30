@@ -3,10 +3,10 @@
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 1507,
-    "matriculas": 926,
-    "ingressos": 244,
-    "concluintes": 125,
+    "vagas_total": 3360,
+    "matriculas": 1001,
+    "ingressos": 242,
+    "concluintes": 131,
     "n_cursos": 3,
     "n_ies": 3
   },
@@ -14,10 +14,10 @@
     "nome": "Caruaru",
     "slug": "CARUARU",
     "cod_ibge": "2604106",
-    "vagas_total": 160,
-    "matriculas": 674,
+    "vagas_total": 170,
+    "matriculas": 720,
     "ingressos": 152,
-    "concluintes": 67,
+    "concluintes": 89,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,10 +3,10 @@
     "nome": "Cruzeiro do Sul",
     "slug": "CRUZEIRO_DO_SUL",
     "cod_ibge": "1200203",
-    "vagas_total": 40,
-    "matriculas": 50,
+    "vagas_total": 0,
+    "matriculas": 39,
     "ingressos": 0,
-    "concluintes": 2,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "XAPURI",
     "cod_ibge": "1200708",
     "vagas_total": 0,
-    "matriculas": 4,
+    "matriculas": 3,
     "ingressos": 0,
-    "concluintes": 1,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

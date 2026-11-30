@@ -3,10 +3,10 @@
     "nome": "Palmas",
     "slug": "PALMAS",
     "cod_ibge": "1721000",
-    "vagas_total": 120,
-    "matriculas": 297,
-    "ingressos": 75,
-    "concluintes": 8,
+    "vagas_total": 100,
+    "matriculas": 270,
+    "ingressos": 84,
+    "concluintes": 21,
     "n_cursos": 1,
     "n_ies": 1
   }

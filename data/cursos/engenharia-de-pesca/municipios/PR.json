@@ -3,10 +3,10 @@
     "nome": "Toledo",
     "slug": "TOLEDO",
     "cod_ibge": "4127700",
-    "vagas_total": 50,
-    "matriculas": 39,
-    "ingressos": 1,
-    "concluintes": 9,
+    "vagas_total": 105,
+    "matriculas": 23,
+    "ingressos": 0,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

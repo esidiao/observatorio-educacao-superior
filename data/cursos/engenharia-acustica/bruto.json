@@ -1,9 +1,10 @@
 {
-  "ano_censo": "2024",
+  "ano_censo": "2025",
+  "ano_populacao": 2025,
   "ufs": {
     "RS": {
-      "vagas_total": 237,
-      "vagas_presencial": 237,
+      "vagas_total": 239,
+      "vagas_presencial": 239,
       "vagas_ead": 0,
       "vagas_capital": 0,
       "pct_ead": 0.0,
@@ -14,13 +15,13 @@
       "ead_polos_municipios": 0,
       "ead_polos_registros": 0,
       "mun_ead_only": 0,
-      "ingressos": 15,
-      "matriculas": 100,
+      "ingressos": 22,
+      "matriculas": 92,
       "matriculas_ead": 0,
-      "concluintes": 5,
-      "taxa_conclusao": 5.0,
-      "pct_mulheres": 13.3,
-      "pct_ppi": 13.3,
+      "concluintes": 7,
+      "taxa_conclusao": 7.6,
+      "pct_mulheres": 18.2,
+      "pct_ppi": 18.2,
       "pct_cor_nao_declarada": 0.0,
       "pct_financiamento": 0.0,
       "pct_noturno": 0.0,
@@ -28,15 +29,18 @@
       "HHI": 1.0,
       "CR2": 1.0,
       "CR10": 1.0,
+      "vagas_semipresencial": 0,
+      "n_cursos_semipresencial": 0,
+      "matriculas_semipresencial": 0,
       "municipios_total": 497,
       "municipios_deserto": 496,
-      "populacao": 10882965,
+      "populacao": 11233263,
       "regiao": "Sul",
       "capital": "Porto Alegre",
-      "vagas_por_100k": 2.2
+      "vagas_por_100k": 2.1
     }
   },
   "vagas_por_curso": {
-    "121622": 237
+    "121622": 239
   }
 }

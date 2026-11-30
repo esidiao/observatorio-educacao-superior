@@ -4,9 +4,9 @@
     "slug": "JURUTI",
     "cod_ibge": "1503903",
     "vagas_total": 40,
-    "matriculas": 150,
+    "matriculas": 172,
     "ingressos": 39,
-    "concluintes": 4,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "MARABA",
     "cod_ibge": "1504208",
     "vagas_total": 34,
-    "matriculas": 129,
-    "ingressos": 30,
-    "concluintes": 25,
+    "matriculas": 128,
+    "ingressos": 27,
+    "concluintes": 12,
     "n_cursos": 1,
     "n_ies": 1
   }

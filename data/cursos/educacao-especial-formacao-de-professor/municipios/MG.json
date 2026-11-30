@@ -3,21 +3,10 @@
     "nome": "Juiz de Fora",
     "slug": "JUIZ_DE_FORA",
     "cod_ibge": "3136702",
-    "vagas_total": 50,
-    "matriculas": 27,
-    "ingressos": 29,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Belo Horizonte",
-    "slug": "BELO_HORIZONTE",
-    "cod_ibge": "3106200",
-    "vagas_total": 30,
-    "matriculas": 26,
-    "ingressos": 27,
-    "concluintes": 0,
+    "vagas_total": 0,
+    "matriculas": 22,
+    "ingressos": 0,
+    "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
   }

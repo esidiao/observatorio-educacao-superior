@@ -1,23 +1,12 @@
 [
   {
-    "nome": "Paraíso do Norte",
-    "slug": "PARAISO_DO_NORTE",
-    "cod_ibge": "4118006",
-    "vagas_total": 200,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Curitiba",
     "slug": "CURITIBA",
     "cod_ibge": "4106902",
-    "vagas_total": 107,
-    "matriculas": 195,
-    "ingressos": 61,
-    "concluintes": 10,
+    "vagas_total": 117,
+    "matriculas": 171,
+    "ingressos": 59,
+    "concluintes": 36,
     "n_cursos": 2,
     "n_ies": 2
   },
@@ -26,9 +15,9 @@
     "slug": "PONTA_GROSSA",
     "cod_ibge": "4119905",
     "vagas_total": 40,
-    "matriculas": 15,
-    "ingressos": 0,
-    "concluintes": 0,
+    "matriculas": 27,
+    "ingressos": 14,
+    "concluintes": 15,
     "n_cursos": 1,
     "n_ies": 1
   }

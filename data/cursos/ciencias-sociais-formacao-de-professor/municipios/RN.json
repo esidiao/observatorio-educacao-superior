@@ -5,7 +5,7 @@
     "cod_ibge": "2408102",
     "vagas_total": 55,
     "matriculas": 160,
-    "ingressos": 52,
+    "ingressos": 55,
     "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
@@ -15,9 +15,9 @@
     "slug": "MOSSORO",
     "cod_ibge": "2408003",
     "vagas_total": 46,
-    "matriculas": 104,
-    "ingressos": 39,
-    "concluintes": 9,
+    "matriculas": 101,
+    "ingressos": 30,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   }

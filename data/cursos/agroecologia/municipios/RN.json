@@ -3,10 +3,10 @@
     "nome": "Ipanguaçu",
     "slug": "IPANGUACU",
     "cod_ibge": "2404705",
-    "vagas_total": 49,
-    "matriculas": 84,
-    "ingressos": 27,
-    "concluintes": 19,
+    "vagas_total": 40,
+    "matriculas": 57,
+    "ingressos": 12,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "MOSSORO",
     "cod_ibge": "2408003",
     "vagas_total": 0,
-    "matriculas": 83,
+    "matriculas": 81,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 74,
     "n_cursos": 1,
     "n_ies": 1
   }

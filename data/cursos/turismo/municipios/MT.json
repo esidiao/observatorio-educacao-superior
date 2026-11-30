@@ -1,24 +1,35 @@
 [
   {
-    "nome": "Nova Xavantina",
-    "slug": "NOVA_XAVANTINA",
-    "cod_ibge": "5106257",
-    "vagas_total": 81,
-    "matriculas": 71,
-    "ingressos": 35,
-    "concluintes": 19,
-    "n_cursos": 2,
-    "n_ies": 1
-  },
-  {
     "nome": "Cuiabá",
     "slug": "CUIABA",
     "cod_ibge": "5103403",
     "vagas_total": 80,
-    "matriculas": 259,
-    "ingressos": 22,
-    "concluintes": 21,
+    "matriculas": 168,
+    "ingressos": 46,
+    "concluintes": 12,
     "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Vila Bela da Santíssima Trindade",
+    "slug": "VILA_BELA_DA_SANTISSIMA_TRINDADE",
+    "cod_ibge": "5105507",
+    "vagas_total": 43,
+    "matriculas": 33,
+    "ingressos": 38,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Nova Xavantina",
+    "slug": "NOVA_XAVANTINA",
+    "cod_ibge": "5106257",
+    "vagas_total": 12,
+    "matriculas": 109,
+    "ingressos": 12,
+    "concluintes": 11,
+    "n_cursos": 2,
     "n_ies": 1
   }
 ]

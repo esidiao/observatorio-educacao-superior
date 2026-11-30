@@ -1,22 +1,66 @@
 [
   {
-    "nome": "Teresina",
-    "slug": "TERESINA",
-    "cod_ibge": "2211001",
-    "vagas_total": 280,
-    "matriculas": 243,
-    "ingressos": 243,
-    "concluintes": 0,
-    "n_cursos": 2,
-    "n_ies": 1
-  },
-  {
     "nome": "Parnaíba",
     "slug": "PARNAIBA",
     "cod_ibge": "2207702",
     "vagas_total": 60,
-    "matriculas": 58,
-    "ingressos": 60,
+    "matriculas": 56,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Beneditinos",
+    "slug": "BENEDITINOS",
+    "cod_ibge": "2201606",
+    "vagas_total": 0,
+    "matriculas": 54,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Currais",
+    "slug": "CURRAIS",
+    "cod_ibge": "2203230",
+    "vagas_total": 0,
+    "matriculas": 52,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "José de Freitas",
+    "slug": "JOSE_DE_FREITAS",
+    "cod_ibge": "2205508",
+    "vagas_total": 0,
+    "matriculas": 59,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Nossa Senhora dos Remédios",
+    "slug": "NOSSA_SENHORA_DOS_REMEDIOS",
+    "cod_ibge": "2206803",
+    "vagas_total": 0,
+    "matriculas": 57,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Teresina",
+    "slug": "TERESINA",
+    "cod_ibge": "2211001",
+    "vagas_total": 0,
+    "matriculas": 111,
+    "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Curvelo",
+    "slug": "CURVELO",
+    "cod_ibge": "3120904",
+    "vagas_total": 76,
+    "matriculas": 60,
+    "ingressos": 50,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Itajubá",
     "slug": "ITAJUBA",
     "cod_ibge": "3132404",
-    "vagas_total": 68,
-    "matriculas": 175,
+    "vagas_total": 70,
+    "matriculas": 181,
     "ingressos": 31,
-    "concluintes": 16,
+    "concluintes": 24,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +26,9 @@
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
     "vagas_total": 1,
-    "matriculas": 33,
-    "ingressos": 1,
-    "concluintes": 11,
+    "matriculas": 16,
+    "ingressos": 0,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   }

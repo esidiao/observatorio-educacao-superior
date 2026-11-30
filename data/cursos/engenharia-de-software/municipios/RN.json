@@ -3,10 +3,10 @@
     "nome": "Pau dos Ferros",
     "slug": "PAU_DOS_FERROS",
     "cod_ibge": "2409407",
-    "vagas_total": 62,
-    "matriculas": 62,
+    "vagas_total": 64,
+    "matriculas": 53,
     "ingressos": 0,
-    "concluintes": 6,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Natal",
     "slug": "NATAL",
     "cod_ibge": "2408102",
-    "vagas_total": 12,
-    "matriculas": 88,
-    "ingressos": 12,
-    "concluintes": 4,
+    "vagas_total": 13,
+    "matriculas": 86,
+    "ingressos": 13,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

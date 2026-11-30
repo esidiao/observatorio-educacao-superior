@@ -3,9 +3,20 @@
     "nome": "Brumado",
     "slug": "BRUMADO",
     "cod_ibge": "2904605",
-    "vagas_total": 52,
-    "matriculas": 71,
-    "ingressos": 29,
+    "vagas_total": 50,
+    "matriculas": 92,
+    "ingressos": 40,
+    "concluintes": 6,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Senhor do Bonfim",
+    "slug": "SENHOR_DO_BONFIM",
+    "cod_ibge": "2930105",
+    "vagas_total": 7,
+    "matriculas": 18,
+    "ingressos": 7,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,21 +25,10 @@
     "nome": "Caetité",
     "slug": "CAETITE",
     "cod_ibge": "2905206",
-    "vagas_total": 25,
-    "matriculas": 86,
+    "vagas_total": 0,
+    "matriculas": 87,
     "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Senhor do Bonfim",
-    "slug": "SENHOR_DO_BONFIM",
-    "cod_ibge": "2930105",
-    "vagas_total": 4,
-    "matriculas": 16,
-    "ingressos": 4,
-    "concluintes": 0,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   }

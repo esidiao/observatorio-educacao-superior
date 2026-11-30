@@ -3,10 +3,10 @@
     "nome": "Coxim",
     "slug": "COXIM",
     "cod_ibge": "5003306",
-    "vagas_total": 40,
-    "matriculas": 39,
-    "ingressos": 11,
-    "concluintes": 7,
+    "vagas_total": 0,
+    "matriculas": 26,
+    "ingressos": 0,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

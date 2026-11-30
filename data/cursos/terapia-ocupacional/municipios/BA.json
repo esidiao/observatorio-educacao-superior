@@ -3,21 +3,21 @@
     "nome": "Salvador",
     "slug": "SALVADOR",
     "cod_ibge": "2927408",
-    "vagas_total": 530,
-    "matriculas": 239,
-    "ingressos": 123,
-    "concluintes": 1,
-    "n_cursos": 3,
-    "n_ies": 3
+    "vagas_total": 575,
+    "matriculas": 445,
+    "ingressos": 257,
+    "concluintes": 28,
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Feira de Santana",
     "slug": "FEIRA_DE_SANTANA",
     "cod_ibge": "2910800",
-    "vagas_total": 150,
-    "matriculas": 83,
-    "ingressos": 30,
-    "concluintes": 0,
+    "vagas_total": 119,
+    "matriculas": 119,
+    "ingressos": 45,
+    "concluintes": 27,
     "n_cursos": 1,
     "n_ies": 1
   }

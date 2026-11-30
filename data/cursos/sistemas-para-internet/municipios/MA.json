@@ -3,10 +3,10 @@
     "nome": "Timon",
     "slug": "TIMON",
     "cod_ibge": "2112209",
-    "vagas_total": 77,
-    "matriculas": 69,
-    "ingressos": 34,
-    "concluintes": 3,
+    "vagas_total": 95,
+    "matriculas": 80,
+    "ingressos": 35,
+    "concluintes": 16,
     "n_cursos": 1,
     "n_ies": 1
   }

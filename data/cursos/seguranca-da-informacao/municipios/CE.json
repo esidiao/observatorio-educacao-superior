@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Fortaleza",
+    "slug": "FORTALEZA",
+    "cod_ibge": "2304400",
+    "vagas_total": 80,
+    "matriculas": 4,
+    "ingressos": 5,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Itapajé",
     "slug": "ITAPAJE",
     "cod_ibge": "2306306",
-    "vagas_total": 41,
-    "matriculas": 71,
-    "ingressos": 29,
-    "concluintes": 11,
+    "vagas_total": 45,
+    "matriculas": 72,
+    "ingressos": 23,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   }

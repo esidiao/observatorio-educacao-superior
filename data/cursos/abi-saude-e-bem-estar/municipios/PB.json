@@ -3,9 +3,20 @@
     "nome": "João Pessoa",
     "slug": "JOAO_PESSOA",
     "cod_ibge": "2507507",
-    "vagas_total": 511,
-    "matriculas": 245,
-    "ingressos": 217,
+    "vagas_total": 522,
+    "matriculas": 297,
+    "ingressos": 219,
+    "concluintes": 0,
+    "n_cursos": 0,
+    "n_ies": 1
+  },
+  {
+    "nome": "Sousa",
+    "slug": "SOUSA",
+    "cod_ibge": "2516201",
+    "vagas_total": 130,
+    "matriculas": 46,
+    "ingressos": 32,
     "concluintes": 0,
     "n_cursos": 0,
     "n_ies": 1

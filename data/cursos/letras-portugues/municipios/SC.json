@@ -3,10 +3,10 @@
     "nome": "Joinville",
     "slug": "JOINVILLE",
     "cod_ibge": "4209102",
-    "vagas_total": 151,
-    "matriculas": 13,
-    "ingressos": 2,
-    "concluintes": 5,
+    "vagas_total": 199,
+    "matriculas": 17,
+    "ingressos": 13,
+    "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "FLORIANOPOLIS",
     "cod_ibge": "4205407",
     "vagas_total": 10,
-    "matriculas": 23,
-    "ingressos": 10,
-    "concluintes": 15,
+    "matriculas": 49,
+    "ingressos": 9,
+    "concluintes": 11,
     "n_cursos": 1,
     "n_ies": 1
   }

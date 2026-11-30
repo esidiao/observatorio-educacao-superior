@@ -3,21 +3,21 @@
     "nome": "Salvador",
     "slug": "SALVADOR",
     "cod_ibge": "2927408",
-    "vagas_total": 1688,
-    "matriculas": 243,
-    "ingressos": 137,
-    "concluintes": 92,
-    "n_cursos": 9,
-    "n_ies": 6
+    "vagas_total": 1153,
+    "matriculas": 232,
+    "ingressos": 151,
+    "concluintes": 60,
+    "n_cursos": 6,
+    "n_ies": 5
   },
   {
     "nome": "Alagoinhas",
     "slug": "ALAGOINHAS",
     "cod_ibge": "2900702",
-    "vagas_total": 140,
-    "matriculas": 5,
+    "vagas_total": 115,
+    "matriculas": 4,
     "ingressos": 2,
-    "concluintes": 2,
+    "concluintes": 1,
     "n_cursos": 2,
     "n_ies": 2
   },
@@ -26,8 +26,8 @@
     "slug": "JUAZEIRO",
     "cod_ibge": "2918407",
     "vagas_total": 40,
-    "matriculas": 31,
-    "ingressos": 31,
+    "matriculas": 37,
+    "ingressos": 18,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -37,9 +37,9 @@
     "slug": "FEIRA_DE_SANTANA",
     "cod_ibge": "2910800",
     "vagas_total": 8,
-    "matriculas": 21,
+    "matriculas": 12,
     "ingressos": 8,
-    "concluintes": 14,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

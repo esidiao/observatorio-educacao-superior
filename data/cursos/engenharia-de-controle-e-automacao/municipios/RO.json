@@ -3,10 +3,10 @@
     "nome": "Porto Velho",
     "slug": "PORTO_VELHO",
     "cod_ibge": "1100205",
-    "vagas_total": 40,
-    "matriculas": 95,
-    "ingressos": 0,
-    "concluintes": 9,
+    "vagas_total": 50,
+    "matriculas": 97,
+    "ingressos": 41,
+    "concluintes": 15,
     "n_cursos": 1,
     "n_ies": 1
   }

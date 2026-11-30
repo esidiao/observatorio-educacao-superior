@@ -3,9 +3,20 @@
     "nome": "Belo Jardim",
     "slug": "BELO_JARDIM",
     "cod_ibge": "2601706",
-    "vagas_total": 80,
+    "vagas_total": 120,
     "matriculas": 46,
-    "ingressos": 16,
+    "ingressos": 14,
+    "concluintes": 1,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Sertânia",
+    "slug": "SERTANIA",
+    "cod_ibge": "2614105",
+    "vagas_total": 68,
+    "matriculas": 37,
+    "ingressos": 39,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

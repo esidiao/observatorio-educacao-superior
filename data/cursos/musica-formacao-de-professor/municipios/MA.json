@@ -3,10 +3,10 @@
     "nome": "São Luís",
     "slug": "SAO_LUIS",
     "cod_ibge": "2111300",
-    "vagas_total": 60,
-    "matriculas": 330,
-    "ingressos": 57,
-    "concluintes": 13,
+    "vagas_total": 144,
+    "matriculas": 365,
+    "ingressos": 67,
+    "concluintes": 30,
     "n_cursos": 2,
     "n_ies": 2
   }

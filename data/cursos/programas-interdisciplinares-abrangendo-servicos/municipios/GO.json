@@ -1,0 +1,13 @@
+[
+  {
+    "nome": "Cidade Ocidental",
+    "slug": "CIDADE_OCIDENTAL",
+    "cod_ibge": "5205497",
+    "vagas_total": 40,
+    "matriculas": 15,
+    "ingressos": 15,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  }
+]

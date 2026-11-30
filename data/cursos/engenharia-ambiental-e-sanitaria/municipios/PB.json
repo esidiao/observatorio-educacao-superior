@@ -3,10 +3,21 @@
     "nome": "Campina Grande",
     "slug": "CAMPINA_GRANDE",
     "cod_ibge": "2504009",
-    "vagas_total": 224,
-    "matriculas": 137,
-    "ingressos": 54,
-    "concluintes": 17,
+    "vagas_total": 254,
+    "matriculas": 110,
+    "ingressos": 31,
+    "concluintes": 15,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Pombal",
+    "slug": "POMBAL",
+    "cod_ibge": "2512101",
+    "vagas_total": 210,
+    "matriculas": 57,
+    "ingressos": 29,
+    "concluintes": 14,
     "n_cursos": 1,
     "n_ies": 1
   }
