@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "nome": "Pedra Branca do Amapari",
+    "slug": "PEDRA_BRANCA_DO_AMAPARI",
+    "cod_ibge": "1600154",
+    "vagas_total": 40,
+    "matriculas": 38,
+    "ingressos": 40,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  }
+]

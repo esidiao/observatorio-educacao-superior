@@ -3,10 +3,10 @@
     "nome": "Alegre",
     "slug": "ALEGRE",
     "cod_ibge": "3200201",
-    "vagas_total": 60,
-    "matriculas": 123,
+    "vagas_total": 51,
+    "matriculas": 106,
     "ingressos": 23,
-    "concluintes": 25,
+    "concluintes": 15,
     "n_cursos": 1,
     "n_ies": 1
   }

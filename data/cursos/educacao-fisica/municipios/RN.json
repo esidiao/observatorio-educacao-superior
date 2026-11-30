@@ -3,10 +3,10 @@
     "nome": "Natal",
     "slug": "NATAL",
     "cod_ibge": "2408102",
-    "vagas_total": 1099,
-    "matriculas": 1286,
-    "ingressos": 442,
-    "concluintes": 147,
+    "vagas_total": 1003,
+    "matriculas": 1302,
+    "ingressos": 400,
+    "concluintes": 203,
     "n_cursos": 7,
     "n_ies": 6
   },
@@ -14,11 +14,22 @@
     "nome": "Mossoró",
     "slug": "MOSSORO",
     "cod_ibge": "2408003",
-    "vagas_total": 20,
-    "matriculas": 153,
-    "ingressos": 20,
-    "concluintes": 36,
+    "vagas_total": 59,
+    "matriculas": 165,
+    "ingressos": 40,
+    "concluintes": 44,
     "n_cursos": 3,
     "n_ies": 3
+  },
+  {
+    "nome": "Pau dos Ferros",
+    "slug": "PAU_DOS_FERROS",
+    "cod_ibge": "2409407",
+    "vagas_total": 0,
+    "matriculas": 15,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

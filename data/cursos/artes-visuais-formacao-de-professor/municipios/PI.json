@@ -3,10 +3,10 @@
     "nome": "Teresina",
     "slug": "TERESINA",
     "cod_ibge": "2211001",
-    "vagas_total": 45,
-    "matriculas": 165,
-    "ingressos": 33,
-    "concluintes": 25,
+    "vagas_total": 50,
+    "matriculas": 155,
+    "ingressos": 24,
+    "concluintes": 16,
     "n_cursos": 1,
     "n_ies": 1
   }

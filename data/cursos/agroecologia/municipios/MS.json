@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "nome": "Amambai",
+    "slug": "AMAMBAI",
+    "cod_ibge": "5000609",
+    "vagas_total": 40,
+    "matriculas": 37,
+    "ingressos": 37,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Aquidauana",
+    "slug": "AQUIDAUANA",
+    "cod_ibge": "5001102",
+    "vagas_total": 40,
+    "matriculas": 37,
+    "ingressos": 37,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  }
+]

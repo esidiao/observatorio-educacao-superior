@@ -4,8 +4,8 @@
     "slug": "ARAGUAINA",
     "cod_ibge": "1702109",
     "vagas_total": 80,
-    "matriculas": 81,
-    "ingressos": 67,
+    "matriculas": 85,
+    "ingressos": 80,
     "concluintes": 0,
     "n_cursos": 0,
     "n_ies": 1
@@ -15,8 +15,8 @@
     "slug": "PORTO_NACIONAL",
     "cod_ibge": "1718204",
     "vagas_total": 80,
-    "matriculas": 47,
-    "ingressos": 27,
+    "matriculas": 73,
+    "ingressos": 55,
     "concluintes": 0,
     "n_cursos": 0,
     "n_ies": 1

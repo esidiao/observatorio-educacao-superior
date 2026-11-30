@@ -3,10 +3,10 @@
     "nome": "Cruzeiro do Sul",
     "slug": "CRUZEIRO_DO_SUL",
     "cod_ibge": "1200203",
-    "vagas_total": 64,
-    "matriculas": 104,
-    "ingressos": 41,
-    "concluintes": 10,
+    "vagas_total": 94,
+    "matriculas": 99,
+    "ingressos": 36,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

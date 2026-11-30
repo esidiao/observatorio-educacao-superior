@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Sertânia",
+    "slug": "SERTANIA",
+    "cod_ibge": "2614105",
+    "vagas_total": 63,
+    "matriculas": 37,
+    "ingressos": 46,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 20,
-    "matriculas": 110,
-    "ingressos": 8,
-    "concluintes": 15,
+    "vagas_total": 50,
+    "matriculas": 112,
+    "ingressos": 30,
+    "concluintes": 17,
     "n_cursos": 1,
     "n_ies": 1
   }

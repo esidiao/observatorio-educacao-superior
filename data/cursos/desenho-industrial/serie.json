@@ -9,7 +9,9 @@
   "concluintes",
   "n_ies",
   "municipios_oferta",
-  "vagas_publicas"
+  "vagas_publicas",
+  "vagas_semipresencial",
+  "matriculas_semipresencial"
  ],
  "anos": {
   "2016": {
@@ -585,6 +587,52 @@
      "n_ies": 1,
      "municipios_oferta": 1,
      "vagas_publicas": 40
+    }
+   }
+  },
+  "2025": {
+   "BR": {
+    "vagas_total": 140,
+    "vagas_presencial": 140,
+    "vagas_ead": 0,
+    "matriculas": 657,
+    "matriculas_ead": 0,
+    "ingressos": 130,
+    "concluintes": 86,
+    "n_ies": 3,
+    "municipios_oferta": 3,
+    "vagas_publicas": 140,
+    "vagas_semipresencial": 0,
+    "matriculas_semipresencial": 0
+   },
+   "ufs": {
+    "RJ": {
+     "vagas_total": 100,
+     "vagas_presencial": 100,
+     "vagas_ead": 0,
+     "matriculas": 441,
+     "matriculas_ead": 0,
+     "ingressos": 90,
+     "concluintes": 54,
+     "n_ies": 1,
+     "municipios_oferta": 2,
+     "vagas_publicas": 100,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "RS": {
+     "vagas_total": 40,
+     "vagas_presencial": 40,
+     "vagas_ead": 0,
+     "matriculas": 216,
+     "matriculas_ead": 0,
+     "ingressos": 40,
+     "concluintes": 32,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 40,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
     }
    }
   }

@@ -3,10 +3,10 @@
     "nome": "Uberlândia",
     "slug": "UBERLANDIA",
     "cod_ibge": "3170206",
-    "vagas_total": 73,
+    "vagas_total": 55,
     "matriculas": 88,
-    "ingressos": 29,
-    "concluintes": 8,
+    "ingressos": 31,
+    "concluintes": 13,
     "n_cursos": 1,
     "n_ies": 1
   }

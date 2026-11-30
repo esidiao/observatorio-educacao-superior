@@ -4,9 +4,9 @@
     "slug": "GURUPI",
     "cod_ibge": "1709500",
     "vagas_total": 160,
-    "matriculas": 30,
-    "ingressos": 28,
-    "concluintes": 7,
+    "matriculas": 20,
+    "ingressos": 7,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "PALMAS",
     "cod_ibge": "1721000",
     "vagas_total": 120,
-    "matriculas": 335,
-    "ingressos": 70,
-    "concluintes": 51,
+    "matriculas": 293,
+    "ingressos": 77,
+    "concluintes": 44,
     "n_cursos": 1,
     "n_ies": 1
   }

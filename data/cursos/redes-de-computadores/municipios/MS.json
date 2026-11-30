@@ -3,10 +3,10 @@
     "nome": "Aquidauana",
     "slug": "AQUIDAUANA",
     "cod_ibge": "5001102",
-    "vagas_total": 30,
-    "matriculas": 38,
-    "ingressos": 5,
-    "concluintes": 5,
+    "vagas_total": 42,
+    "matriculas": 42,
+    "ingressos": 42,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   }

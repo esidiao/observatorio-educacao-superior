@@ -3,10 +3,10 @@
     "nome": "Chapecó",
     "slug": "CHAPECO",
     "cod_ibge": "4204202",
-    "vagas_total": 2,
+    "vagas_total": 0,
     "matriculas": 21,
-    "ingressos": 2,
-    "concluintes": 0,
+    "ingressos": 0,
+    "concluintes": 18,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "LAGUNA",
     "cod_ibge": "4209409",
     "vagas_total": 0,
-    "matriculas": 26,
+    "matriculas": 25,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 24,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -26,7 +26,7 @@
     "slug": "TUBARAO",
     "cod_ibge": "4218707",
     "vagas_total": 0,
-    "matriculas": 18,
+    "matriculas": 17,
     "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,
@@ -39,7 +39,7 @@
     "vagas_total": 0,
     "matriculas": 24,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 24,
     "n_cursos": 1,
     "n_ies": 1
   }

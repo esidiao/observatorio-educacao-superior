@@ -3,21 +3,21 @@
     "nome": "Vitória",
     "slug": "VITORIA",
     "cod_ibge": "3205309",
-    "vagas_total": 191,
-    "matriculas": 496,
-    "ingressos": 119,
-    "concluintes": 92,
-    "n_cursos": 4,
-    "n_ies": 3
+    "vagas_total": 143,
+    "matriculas": 443,
+    "ingressos": 126,
+    "concluintes": 75,
+    "n_cursos": 3,
+    "n_ies": 2
   },
   {
     "nome": "Serra",
     "slug": "SERRA",
     "cod_ibge": "3205002",
-    "vagas_total": 100,
-    "matriculas": 24,
-    "ingressos": 13,
-    "concluintes": 1,
+    "vagas_total": 88,
+    "matriculas": 16,
+    "ingressos": 4,
+    "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -26,9 +26,9 @@
     "slug": "VENDA_NOVA_DO_IMIGRANTE",
     "cod_ibge": "3205069",
     "vagas_total": 0,
-    "matriculas": 49,
+    "matriculas": 34,
     "ingressos": 0,
-    "concluintes": 15,
+    "concluintes": 17,
     "n_cursos": 1,
     "n_ies": 1
   }

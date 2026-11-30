@@ -3,10 +3,10 @@
     "nome": "Redenção",
     "slug": "REDENCAO",
     "cod_ibge": "2311603",
-    "vagas_total": 440,
-    "matriculas": 487,
-    "ingressos": 193,
-    "concluintes": 80,
+    "vagas_total": 420,
+    "matriculas": 532,
+    "ingressos": 191,
+    "concluintes": 49,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -1,12 +1,34 @@
 [
   {
+    "nome": "Tucuruí",
+    "slug": "TUCURUI",
+    "cod_ibge": "1508100",
+    "vagas_total": 77,
+    "matriculas": 112,
+    "ingressos": 23,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Belém",
     "slug": "BELEM",
     "cod_ibge": "1501402",
-    "vagas_total": 63,
-    "matriculas": 200,
-    "ingressos": 53,
-    "concluintes": 27,
+    "vagas_total": 70,
+    "matriculas": 196,
+    "ingressos": 44,
+    "concluintes": 26,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Castanhal",
+    "slug": "CASTANHAL",
+    "cod_ibge": "1502400",
+    "vagas_total": 50,
+    "matriculas": 79,
+    "ingressos": 17,
+    "concluintes": 28,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +36,10 @@
     "nome": "Bragança",
     "slug": "BRAGANCA",
     "cod_ibge": "1501709",
-    "vagas_total": 50,
-    "matriculas": 82,
-    "ingressos": 24,
-    "concluintes": 14,
+    "vagas_total": 45,
+    "matriculas": 69,
+    "ingressos": 38,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -26,31 +48,9 @@
     "slug": "SANTAREM",
     "cod_ibge": "1506807",
     "vagas_total": 40,
-    "matriculas": 104,
-    "ingressos": 23,
-    "concluintes": 10,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Tucuruí",
-    "slug": "TUCURUI",
-    "cod_ibge": "1508100",
-    "vagas_total": 40,
-    "matriculas": 88,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Castanhal",
-    "slug": "CASTANHAL",
-    "cod_ibge": "1502400",
-    "vagas_total": 39,
-    "matriculas": 55,
-    "ingressos": 0,
-    "concluintes": 0,
+    "matriculas": 113,
+    "ingressos": 32,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

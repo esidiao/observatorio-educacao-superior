@@ -3,10 +3,10 @@
     "nome": "Cuiabá",
     "slug": "CUIABA",
     "cod_ibge": "5103403",
-    "vagas_total": 150,
-    "matriculas": 61,
-    "ingressos": 19,
-    "concluintes": 23,
+    "vagas_total": 125,
+    "matriculas": 39,
+    "ingressos": 15,
+    "concluintes": 18,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "nome": "Bananeiras",
+    "slug": "BANANEIRAS",
+    "cod_ibge": "2501500",
+    "vagas_total": 30,
+    "matriculas": 27,
+    "ingressos": 30,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  }
+]

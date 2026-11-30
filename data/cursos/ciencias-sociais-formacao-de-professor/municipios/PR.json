@@ -1,45 +1,23 @@
 [
   {
+    "nome": "Londrina",
+    "slug": "LONDRINA",
+    "cod_ibge": "4113700",
+    "vagas_total": 125,
+    "matriculas": 176,
+    "ingressos": 55,
+    "concluintes": 40,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Laranjeiras do Sul",
     "slug": "LARANJEIRAS_DO_SUL",
     "cod_ibge": "4113304",
     "vagas_total": 96,
     "matriculas": 41,
-    "ingressos": 25,
-    "concluintes": 3,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Londrina",
-    "slug": "LONDRINA",
-    "cod_ibge": "4113700",
-    "vagas_total": 90,
-    "matriculas": 182,
-    "ingressos": 57,
-    "concluintes": 16,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Curitiba",
-    "slug": "CURITIBA",
-    "cod_ibge": "4106902",
-    "vagas_total": 73,
-    "matriculas": 133,
     "ingressos": 21,
-    "concluintes": 20,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
-    "nome": "Paranaguá",
-    "slug": "PARANAGUA",
-    "cod_ibge": "4118204",
-    "vagas_total": 40,
-    "matriculas": 134,
-    "ingressos": 39,
-    "concluintes": 9,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -47,10 +25,21 @@
     "nome": "Toledo",
     "slug": "TOLEDO",
     "cod_ibge": "4127700",
+    "vagas_total": 70,
+    "matriculas": 57,
+    "ingressos": 24,
+    "concluintes": 2,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Paranaguá",
+    "slug": "PARANAGUA",
+    "cod_ibge": "4118204",
     "vagas_total": 40,
-    "matriculas": 67,
-    "ingressos": 19,
-    "concluintes": 8,
+    "matriculas": 96,
+    "ingressos": 36,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -58,11 +47,22 @@
     "nome": "Maringá",
     "slug": "MARINGA",
     "cod_ibge": "4115200",
-    "vagas_total": 28,
+    "vagas_total": 38,
     "matriculas": 66,
-    "ingressos": 28,
-    "concluintes": 7,
+    "ingressos": 21,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Curitiba",
+    "slug": "CURITIBA",
+    "cod_ibge": "4106902",
+    "vagas_total": 11,
+    "matriculas": 120,
+    "ingressos": 12,
+    "concluintes": 20,
+    "n_cursos": 2,
+    "n_ies": 2
   }
 ]

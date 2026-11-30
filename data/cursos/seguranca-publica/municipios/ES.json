@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "nome": "Cariacica",
+    "slug": "CARIACICA",
+    "cod_ibge": "3201308",
+    "vagas_total": 1500,
+    "matriculas": 1474,
+    "ingressos": 1475,
+    "concluintes": 975,
+    "n_cursos": 1,
+    "n_ies": 1
+  }
+]

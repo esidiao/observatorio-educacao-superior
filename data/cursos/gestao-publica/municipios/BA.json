@@ -3,10 +3,10 @@
     "nome": "Cachoeira",
     "slug": "CACHOEIRA",
     "cod_ibge": "2904902",
-    "vagas_total": 80,
-    "matriculas": 115,
-    "ingressos": 28,
-    "concluintes": 9,
+    "vagas_total": 104,
+    "matriculas": 131,
+    "ingressos": 42,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Juazeiro",
     "slug": "JUAZEIRO",
     "cod_ibge": "2918407",
-    "vagas_total": 80,
-    "matriculas": 2,
+    "vagas_total": 10,
+    "matriculas": 0,
     "ingressos": 0,
-    "concluintes": 2,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

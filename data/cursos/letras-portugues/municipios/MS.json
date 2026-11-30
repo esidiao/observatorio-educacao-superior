@@ -3,10 +3,10 @@
     "nome": "Campo Grande",
     "slug": "CAMPO_GRANDE",
     "cod_ibge": "5002704",
-    "vagas_total": 41,
+    "vagas_total": 43,
     "matriculas": 76,
-    "ingressos": 22,
-    "concluintes": 10,
+    "ingressos": 25,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   }

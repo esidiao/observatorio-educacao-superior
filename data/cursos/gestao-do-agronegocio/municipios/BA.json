@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Barreiras",
+    "slug": "BARREIRAS",
+    "cod_ibge": "2903201",
+    "vagas_total": 25,
+    "matriculas": 1,
+    "ingressos": 1,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Remanso",
     "slug": "REMANSO",
     "cod_ibge": "2926004",
     "vagas_total": 0,
-    "matriculas": 17,
+    "matriculas": 10,
     "ingressos": 0,
-    "concluintes": 7,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

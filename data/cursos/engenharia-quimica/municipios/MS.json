@@ -4,9 +4,9 @@
     "slug": "TRES_LAGOAS",
     "cod_ibge": "5008305",
     "vagas_total": 100,
-    "matriculas": 29,
-    "ingressos": 6,
-    "concluintes": 3,
+    "matriculas": 28,
+    "ingressos": 8,
+    "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Campo Grande",
     "slug": "CAMPO_GRANDE",
     "cod_ibge": "5002704",
-    "vagas_total": 75,
-    "matriculas": 168,
+    "vagas_total": 70,
+    "matriculas": 175,
     "ingressos": 61,
-    "concluintes": 9,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

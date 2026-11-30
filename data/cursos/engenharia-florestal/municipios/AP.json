@@ -3,10 +3,10 @@
     "nome": "Macapá",
     "slug": "MACAPA",
     "cod_ibge": "1600303",
-    "vagas_total": 58,
-    "matriculas": 230,
-    "ingressos": 55,
-    "concluintes": 5,
+    "vagas_total": 50,
+    "matriculas": 168,
+    "ingressos": 30,
+    "concluintes": 28,
     "n_cursos": 2,
     "n_ies": 2
   },
@@ -15,9 +15,9 @@
     "slug": "LARANJAL_DO_JARI",
     "cod_ibge": "1600279",
     "vagas_total": 44,
-    "matriculas": 119,
-    "ingressos": 43,
-    "concluintes": 0,
+    "matriculas": 135,
+    "ingressos": 44,
+    "concluintes": 26,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -9,7 +9,9 @@
   "concluintes",
   "n_ies",
   "municipios_oferta",
-  "vagas_publicas"
+  "vagas_publicas",
+  "vagas_semipresencial",
+  "matriculas_semipresencial"
  ],
  "anos": {
   "2016": {
@@ -585,6 +587,80 @@
      "n_ies": 0,
      "municipios_oferta": 1,
      "vagas_publicas": 0
+    }
+   }
+  },
+  "2025": {
+   "BR": {
+    "vagas_total": 328,
+    "vagas_presencial": 328,
+    "vagas_ead": 0,
+    "matriculas": 184,
+    "matriculas_ead": 0,
+    "ingressos": 71,
+    "concluintes": 41,
+    "n_ies": 4,
+    "municipios_oferta": 4,
+    "vagas_publicas": 328,
+    "vagas_semipresencial": 0,
+    "matriculas_semipresencial": 0
+   },
+   "ufs": {
+    "BA": {
+     "vagas_total": 193,
+     "vagas_presencial": 193,
+     "vagas_ead": 0,
+     "matriculas": 19,
+     "matriculas_ead": 0,
+     "ingressos": 4,
+     "concluintes": 1,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 193,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "GO": {
+     "vagas_total": 100,
+     "vagas_presencial": 100,
+     "vagas_ead": 0,
+     "matriculas": 72,
+     "matriculas_ead": 0,
+     "ingressos": 42,
+     "concluintes": 9,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 100,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "PA": {
+     "vagas_total": 35,
+     "vagas_presencial": 35,
+     "vagas_ead": 0,
+     "matriculas": 65,
+     "matriculas_ead": 0,
+     "ingressos": 25,
+     "concluintes": 5,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 35,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "PR": {
+     "vagas_total": 0,
+     "vagas_presencial": 0,
+     "vagas_ead": 0,
+     "matriculas": 28,
+     "matriculas_ead": 0,
+     "ingressos": 0,
+     "concluintes": 26,
+     "n_ies": 0,
+     "municipios_oferta": 1,
+     "vagas_publicas": 0,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
     }
    }
   }

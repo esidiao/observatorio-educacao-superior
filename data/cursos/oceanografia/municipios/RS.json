@@ -3,10 +3,10 @@
     "nome": "Rio Grande",
     "slug": "RIO_GRANDE",
     "cod_ibge": "4315602",
-    "vagas_total": 67,
-    "matriculas": 154,
-    "ingressos": 44,
-    "concluintes": 19,
+    "vagas_total": 41,
+    "matriculas": 153,
+    "ingressos": 36,
+    "concluintes": 24,
     "n_cursos": 1,
     "n_ies": 1
   }

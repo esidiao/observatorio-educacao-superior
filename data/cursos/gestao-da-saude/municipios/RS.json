@@ -3,10 +3,10 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 48,
-    "matriculas": 132,
-    "ingressos": 49,
-    "concluintes": 15,
+    "vagas_total": 55,
+    "matriculas": 149,
+    "ingressos": 47,
+    "concluintes": 22,
     "n_cursos": 1,
     "n_ies": 1
   }

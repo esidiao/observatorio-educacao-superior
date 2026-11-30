@@ -4,9 +4,9 @@
     "slug": "LAGES",
     "cod_ibge": "4209300",
     "vagas_total": 30,
-    "matriculas": 892,
-    "ingressos": 30,
-    "concluintes": 289,
+    "matriculas": 621,
+    "ingressos": 0,
+    "concluintes": 111,
     "n_cursos": 1,
     "n_ies": 1
   }

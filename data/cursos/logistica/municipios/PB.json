@@ -3,10 +3,10 @@
     "nome": "João Pessoa",
     "slug": "JOAO_PESSOA",
     "cod_ibge": "2507507",
-    "vagas_total": 83,
-    "matriculas": 44,
-    "ingressos": 27,
-    "concluintes": 15,
+    "vagas_total": 141,
+    "matriculas": 15,
+    "ingressos": 3,
+    "concluintes": 11,
     "n_cursos": 3,
     "n_ies": 3
   }

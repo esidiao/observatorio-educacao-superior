@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Mossoró",
+    "slug": "MOSSORO",
+    "cod_ibge": "2408003",
+    "vagas_total": 30,
+    "matriculas": 1,
+    "ingressos": 1,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Natal",
     "slug": "NATAL",
     "cod_ibge": "2408102",
-    "vagas_total": 18,
-    "matriculas": 44,
-    "ingressos": 18,
-    "concluintes": 8,
+    "vagas_total": 5,
+    "matriculas": 30,
+    "ingressos": 5,
+    "concluintes": 11,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -4,8 +4,8 @@
     "slug": "RIO_BRANCO",
     "cod_ibge": "1200401",
     "vagas_total": 40,
-    "matriculas": 59,
-    "ingressos": 25,
+    "matriculas": 36,
+    "ingressos": 22,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -15,9 +15,9 @@
     "slug": "TARAUACA",
     "cod_ibge": "1200609",
     "vagas_total": 40,
-    "matriculas": 153,
-    "ingressos": 39,
-    "concluintes": 35,
+    "matriculas": 155,
+    "ingressos": 40,
+    "concluintes": 28,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,21 +3,21 @@
     "nome": "Teresina",
     "slug": "TERESINA",
     "cod_ibge": "2211001",
-    "vagas_total": 1918,
-    "matriculas": 1210,
-    "ingressos": 281,
-    "concluintes": 182,
-    "n_cursos": 7,
-    "n_ies": 7
+    "vagas_total": 1595,
+    "matriculas": 1103,
+    "ingressos": 210,
+    "concluintes": 126,
+    "n_cursos": 6,
+    "n_ies": 6
   },
   {
     "nome": "Parnaíba",
     "slug": "PARNAIBA",
     "cod_ibge": "2207702",
-    "vagas_total": 323,
-    "matriculas": 180,
-    "ingressos": 40,
-    "concluintes": 25,
+    "vagas_total": 190,
+    "matriculas": 154,
+    "ingressos": 20,
+    "concluintes": 16,
     "n_cursos": 1,
     "n_ies": 1
   }

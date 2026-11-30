@@ -4,8 +4,8 @@
     "slug": "CAUCAIA",
     "cod_ibge": "2303709",
     "vagas_total": 430,
-    "matriculas": 69,
-    "ingressos": 48,
+    "matriculas": 89,
+    "ingressos": 52,
     "concluintes": 0,
     "n_cursos": 0,
     "n_ies": 1
@@ -14,20 +14,20 @@
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 130,
-    "matriculas": 146,
-    "ingressos": 91,
+    "vagas_total": 212,
+    "matriculas": 225,
+    "ingressos": 174,
     "concluintes": 0,
     "n_cursos": 0,
-    "n_ies": 1
+    "n_ies": 2
   },
   {
     "nome": "Juazeiro do Norte",
     "slug": "JUAZEIRO_DO_NORTE",
     "cod_ibge": "2307304",
-    "vagas_total": 70,
-    "matriculas": 117,
-    "ingressos": 57,
+    "vagas_total": 72,
+    "matriculas": 162,
+    "ingressos": 73,
     "concluintes": 0,
     "n_cursos": 0,
     "n_ies": 1

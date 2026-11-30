@@ -4,9 +4,9 @@
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
     "vagas_total": 40,
-    "matriculas": 49,
-    "ingressos": 39,
-    "concluintes": 10,
+    "matriculas": 41,
+    "ingressos": 24,
+    "concluintes": 12,
     "n_cursos": 1,
     "n_ies": 1
   }

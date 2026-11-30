@@ -3,9 +3,20 @@
     "nome": "Palmas",
     "slug": "PALMAS",
     "cod_ibge": "1721000",
-    "vagas_total": 230,
-    "matriculas": 121,
-    "ingressos": 69,
+    "vagas_total": 310,
+    "matriculas": 256,
+    "ingressos": 126,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Araguaína",
+    "slug": "ARAGUAINA",
+    "cod_ibge": "1702109",
+    "vagas_total": 195,
+    "matriculas": 113,
+    "ingressos": 116,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

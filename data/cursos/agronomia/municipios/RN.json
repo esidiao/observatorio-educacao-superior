@@ -3,10 +3,10 @@
     "nome": "Mossoró",
     "slug": "MOSSORO",
     "cod_ibge": "2408003",
-    "vagas_total": 147,
-    "matriculas": 585,
-    "ingressos": 58,
-    "concluintes": 54,
+    "vagas_total": 130,
+    "matriculas": 425,
+    "ingressos": 119,
+    "concluintes": 46,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "MACAIBA",
     "cod_ibge": "2407104",
     "vagas_total": 44,
-    "matriculas": 151,
-    "ingressos": 36,
-    "concluintes": 17,
+    "matriculas": 145,
+    "ingressos": 38,
+    "concluintes": 29,
     "n_cursos": 1,
     "n_ies": 1
   }

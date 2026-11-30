@@ -9,7 +9,9 @@
   "concluintes",
   "n_ies",
   "municipios_oferta",
-  "vagas_publicas"
+  "vagas_publicas",
+  "vagas_semipresencial",
+  "matriculas_semipresencial"
  ],
  "anos": {
   "2016": {
@@ -537,6 +539,80 @@
      "n_ies": 2,
      "municipios_oferta": 2,
      "vagas_publicas": 174
+    }
+   }
+  },
+  "2025": {
+   "BR": {
+    "vagas_total": 885,
+    "vagas_presencial": 885,
+    "vagas_ead": 0,
+    "matriculas": 808,
+    "matriculas_ead": 0,
+    "ingressos": 257,
+    "concluintes": 85,
+    "n_ies": 7,
+    "municipios_oferta": 7,
+    "vagas_publicas": 885,
+    "vagas_semipresencial": 0,
+    "matriculas_semipresencial": 0
+   },
+   "ufs": {
+    "MG": {
+     "vagas_total": 397,
+     "vagas_presencial": 397,
+     "vagas_ead": 0,
+     "matriculas": 158,
+     "matriculas_ead": 0,
+     "ingressos": 57,
+     "concluintes": 16,
+     "n_ies": 2,
+     "municipios_oferta": 2,
+     "vagas_publicas": 397,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "PE": {
+     "vagas_total": 188,
+     "vagas_presencial": 188,
+     "vagas_ead": 0,
+     "matriculas": 83,
+     "matriculas_ead": 0,
+     "ingressos": 53,
+     "concluintes": 1,
+     "n_ies": 2,
+     "municipios_oferta": 2,
+     "vagas_publicas": 188,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "RJ": {
+     "vagas_total": 113,
+     "vagas_presencial": 113,
+     "vagas_ead": 0,
+     "matriculas": 451,
+     "matriculas_ead": 0,
+     "ingressos": 107,
+     "concluintes": 54,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 113,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "RS": {
+     "vagas_total": 187,
+     "vagas_presencial": 187,
+     "vagas_ead": 0,
+     "matriculas": 116,
+     "matriculas_ead": 0,
+     "ingressos": 40,
+     "concluintes": 14,
+     "n_ies": 2,
+     "municipios_oferta": 2,
+     "vagas_publicas": 187,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
     }
    }
   }

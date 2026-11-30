@@ -3,20 +3,20 @@
     "nome": "Palmas",
     "slug": "PALMAS",
     "cod_ibge": "1721000",
-    "vagas_total": 968,
-    "matriculas": 578,
-    "ingressos": 152,
-    "concluintes": 99,
-    "n_cursos": 5,
-    "n_ies": 5
+    "vagas_total": 519,
+    "matriculas": 545,
+    "ingressos": 141,
+    "concluintes": 82,
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Araguaína",
     "slug": "ARAGUAINA",
     "cod_ibge": "1702109",
-    "vagas_total": 105,
-    "matriculas": 91,
-    "ingressos": 47,
+    "vagas_total": 103,
+    "matriculas": 116,
+    "ingressos": 36,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -25,10 +25,10 @@
     "nome": "Porto Nacional",
     "slug": "PORTO_NACIONAL",
     "cod_ibge": "1718204",
-    "vagas_total": 0,
-    "matriculas": 3,
+    "vagas_total": 40,
+    "matriculas": 1,
     "ingressos": 0,
-    "concluintes": 2,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

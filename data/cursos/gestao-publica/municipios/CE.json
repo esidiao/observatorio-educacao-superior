@@ -3,10 +3,10 @@
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 59,
-    "matriculas": 202,
-    "ingressos": 59,
-    "concluintes": 29,
+    "vagas_total": 50,
+    "matriculas": 196,
+    "ingressos": 50,
+    "concluintes": 33,
     "n_cursos": 1,
     "n_ies": 1
   }

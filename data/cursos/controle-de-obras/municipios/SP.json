@@ -3,9 +3,9 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 206,
-    "matriculas": 306,
-    "ingressos": 191,
+    "vagas_total": 212,
+    "matriculas": 289,
+    "ingressos": 168,
     "concluintes": 51,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,10 +14,10 @@
     "nome": "Votorantim",
     "slug": "VOTORANTIM",
     "cod_ibge": "3557006",
-    "vagas_total": 76,
-    "matriculas": 71,
-    "ingressos": 60,
-    "concluintes": 0,
+    "vagas_total": 72,
+    "matriculas": 94,
+    "ingressos": 64,
+    "concluintes": 13,
     "n_cursos": 1,
     "n_ies": 1
   }

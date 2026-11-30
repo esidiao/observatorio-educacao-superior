@@ -3,10 +3,10 @@
     "nome": "Delmiro Gouveia",
     "slug": "DELMIRO_GOUVEIA",
     "cod_ibge": "2702405",
-    "vagas_total": 60,
-    "matriculas": 64,
+    "vagas_total": 0,
+    "matriculas": 45,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 45,
     "n_cursos": 1,
     "n_ies": 1
   }

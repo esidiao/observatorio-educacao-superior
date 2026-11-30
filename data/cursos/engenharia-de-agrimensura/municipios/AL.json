@@ -3,10 +3,10 @@
     "nome": "Rio Largo",
     "slug": "RIO_LARGO",
     "cod_ibge": "2707701",
-    "vagas_total": 42,
-    "matriculas": 113,
-    "ingressos": 28,
-    "concluintes": 12,
+    "vagas_total": 40,
+    "matriculas": 14,
+    "ingressos": 29,
+    "concluintes": 14,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,10 +3,10 @@
     "nome": "Petrópolis",
     "slug": "PETROPOLIS",
     "cod_ibge": "3303906",
-    "vagas_total": 206,
-    "matriculas": 224,
-    "ingressos": 75,
-    "concluintes": 6,
+    "vagas_total": 125,
+    "matriculas": 227,
+    "ingressos": 82,
+    "concluintes": 18,
     "n_cursos": 1,
     "n_ies": 1
   }

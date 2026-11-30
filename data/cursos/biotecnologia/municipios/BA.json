@@ -3,10 +3,10 @@
     "nome": "Salvador",
     "slug": "SALVADOR",
     "cod_ibge": "2927408",
-    "vagas_total": 90,
-    "matriculas": 191,
-    "ingressos": 60,
-    "concluintes": 30,
+    "vagas_total": 60,
+    "matriculas": 203,
+    "ingressos": 53,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "VITORIA_DA_CONQUISTA",
     "cod_ibge": "2933307",
     "vagas_total": 45,
-    "matriculas": 130,
-    "ingressos": 30,
-    "concluintes": 20,
+    "matriculas": 135,
+    "ingressos": 36,
+    "concluintes": 29,
     "n_cursos": 1,
     "n_ies": 1
   }

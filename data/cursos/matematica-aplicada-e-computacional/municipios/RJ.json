@@ -4,20 +4,20 @@
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
     "vagas_total": 100,
-    "matriculas": 175,
-    "ingressos": 65,
-    "concluintes": 46,
-    "n_cursos": 2,
-    "n_ies": 2
+    "matriculas": 173,
+    "ingressos": 74,
+    "concluintes": 25,
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Seropédica",
     "slug": "SEROPEDICA",
     "cod_ibge": "3305554",
-    "vagas_total": 11,
-    "matriculas": 46,
-    "ingressos": 0,
-    "concluintes": 6,
+    "vagas_total": 15,
+    "matriculas": 48,
+    "ingressos": 1,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

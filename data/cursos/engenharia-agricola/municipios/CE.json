@@ -3,9 +3,9 @@
     "nome": "Tianguá",
     "slug": "TIANGUA",
     "cod_ibge": "2313401",
-    "vagas_total": 263,
-    "matriculas": 76,
-    "ingressos": 24,
+    "vagas_total": 120,
+    "matriculas": 99,
+    "ingressos": 38,
     "concluintes": 10,
     "n_cursos": 2,
     "n_ies": 2
@@ -14,10 +14,10 @@
     "nome": "Iguatu",
     "slug": "IGUATU",
     "cod_ibge": "2305506",
-    "vagas_total": 73,
-    "matriculas": 127,
-    "ingressos": 59,
-    "concluintes": 4,
+    "vagas_total": 80,
+    "matriculas": 147,
+    "ingressos": 55,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

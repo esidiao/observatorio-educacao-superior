@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Macapá",
-    "slug": "MACAPA",
-    "cod_ibge": "1600303",
-    "vagas_total": 30,
-    "matriculas": 144,
-    "ingressos": 2,
-    "concluintes": 16,
+    "nome": "Oiapoque",
+    "slug": "OIAPOQUE",
+    "cod_ibge": "1600501",
+    "vagas_total": 50,
+    "matriculas": 196,
+    "ingressos": 25,
+    "concluintes": 11,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Oiapoque",
-    "slug": "OIAPOQUE",
-    "cod_ibge": "1600501",
-    "vagas_total": 0,
-    "matriculas": 178,
-    "ingressos": 0,
-    "concluintes": 8,
+    "nome": "Macapá",
+    "slug": "MACAPA",
+    "cod_ibge": "1600303",
+    "vagas_total": 30,
+    "matriculas": 154,
+    "ingressos": 24,
+    "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
   }

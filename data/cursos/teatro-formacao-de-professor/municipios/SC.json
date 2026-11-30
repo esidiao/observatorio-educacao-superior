@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Florianópolis",
-    "slug": "FLORIANOPOLIS",
-    "cod_ibge": "4205407",
-    "vagas_total": 42,
-    "matriculas": 191,
-    "ingressos": 41,
-    "concluintes": 27,
+    "nome": "Blumenau",
+    "slug": "BLUMENAU",
+    "cod_ibge": "4202404",
+    "vagas_total": 75,
+    "matriculas": 56,
+    "ingressos": 15,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Blumenau",
-    "slug": "BLUMENAU",
-    "cod_ibge": "4202404",
-    "vagas_total": 35,
-    "matriculas": 48,
-    "ingressos": 19,
-    "concluintes": 2,
+    "nome": "Florianópolis",
+    "slug": "FLORIANOPOLIS",
+    "cod_ibge": "4205407",
+    "vagas_total": 45,
+    "matriculas": 189,
+    "ingressos": 44,
+    "concluintes": 25,
     "n_cursos": 1,
     "n_ies": 1
   }

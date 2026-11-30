@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "nome": "Campo Grande",
+    "slug": "CAMPO_GRANDE",
+    "cod_ibge": "5002704",
+    "vagas_total": 261,
+    "matriculas": 148,
+    "ingressos": 228,
+    "concluintes": 0,
+    "n_cursos": 3,
+    "n_ies": 3
+  }
+]

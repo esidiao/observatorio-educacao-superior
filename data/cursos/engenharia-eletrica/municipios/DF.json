@@ -3,10 +3,10 @@
     "nome": "Brasília",
     "slug": "BRASILIA",
     "cod_ibge": "5300108",
-    "vagas_total": 610,
-    "matriculas": 666,
-    "ingressos": 156,
-    "concluintes": 107,
+    "vagas_total": 825,
+    "matriculas": 601,
+    "ingressos": 165,
+    "concluintes": 78,
     "n_cursos": 6,
     "n_ies": 6
   }

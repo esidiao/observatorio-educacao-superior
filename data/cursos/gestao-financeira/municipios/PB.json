@@ -1,22 +1,22 @@
 [
   {
-    "nome": "Cabedelo",
-    "slug": "CABEDELO",
-    "cod_ibge": "2503209",
-    "vagas_total": 39,
-    "matriculas": 42,
-    "ingressos": 24,
-    "concluintes": 18,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
     "nome": "João Pessoa",
     "slug": "JOAO_PESSOA",
     "cod_ibge": "2507507",
-    "vagas_total": 6,
-    "matriculas": 13,
-    "ingressos": 6,
+    "vagas_total": 126,
+    "matriculas": 20,
+    "ingressos": 29,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Cabedelo",
+    "slug": "CABEDELO",
+    "cod_ibge": "2503209",
+    "vagas_total": 47,
+    "matriculas": 28,
+    "ingressos": 17,
     "concluintes": 6,
     "n_cursos": 2,
     "n_ies": 2

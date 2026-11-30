@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Ilhéus",
-    "slug": "ILHEUS",
-    "cod_ibge": "2913606",
-    "vagas_total": 61,
-    "matriculas": 82,
-    "ingressos": 39,
-    "concluintes": 0,
+    "nome": "Feira de Santana",
+    "slug": "FEIRA_DE_SANTANA",
+    "cod_ibge": "2910800",
+    "vagas_total": 85,
+    "matriculas": 158,
+    "ingressos": 51,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Feira de Santana",
-    "slug": "FEIRA_DE_SANTANA",
-    "cod_ibge": "2910800",
-    "vagas_total": 50,
-    "matriculas": 135,
-    "ingressos": 41,
-    "concluintes": 10,
+    "nome": "Ilhéus",
+    "slug": "ILHEUS",
+    "cod_ibge": "2913606",
+    "vagas_total": 55,
+    "matriculas": 123,
+    "ingressos": 46,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

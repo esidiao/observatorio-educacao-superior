@@ -3,10 +3,10 @@
     "nome": "Aracaju",
     "slug": "ARACAJU",
     "cod_ibge": "2800308",
-    "vagas_total": 1608,
-    "matriculas": 1672,
-    "ingressos": 410,
-    "concluintes": 250,
+    "vagas_total": 1652,
+    "matriculas": 1802,
+    "ingressos": 510,
+    "concluintes": 253,
     "n_cursos": 5,
     "n_ies": 5
   },
@@ -15,9 +15,9 @@
     "slug": "LAGARTO",
     "cod_ibge": "2803500",
     "vagas_total": 60,
-    "matriculas": 182,
-    "ingressos": 52,
-    "concluintes": 41,
+    "matriculas": 176,
+    "ingressos": 54,
+    "concluintes": 26,
     "n_cursos": 1,
     "n_ies": 1
   }

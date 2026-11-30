@@ -1,11 +1,33 @@
 [
   {
+    "nome": "Frederico Westphalen",
+    "slug": "FREDERICO_WESTPHALEN",
+    "cod_ibge": "4308508",
+    "vagas_total": 100,
+    "matriculas": 95,
+    "ingressos": 100,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Santa Maria",
+    "slug": "SANTA_MARIA",
+    "cod_ibge": "4316907",
+    "vagas_total": 30,
+    "matriculas": 29,
+    "ingressos": 30,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Passo Fundo",
     "slug": "PASSO_FUNDO",
     "cod_ibge": "4314100",
-    "vagas_total": 34,
-    "matriculas": 34,
-    "ingressos": 34,
+    "vagas_total": 0,
+    "matriculas": 28,
+    "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

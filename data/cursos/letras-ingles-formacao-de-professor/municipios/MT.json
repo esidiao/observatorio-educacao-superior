@@ -3,10 +3,10 @@
     "nome": "Rondonópolis",
     "slug": "RONDONOPOLIS",
     "cod_ibge": "5107602",
-    "vagas_total": 35,
-    "matriculas": 63,
-    "ingressos": 34,
-    "concluintes": 2,
+    "vagas_total": 70,
+    "matriculas": 83,
+    "ingressos": 35,
+    "concluintes": 14,
     "n_cursos": 1,
     "n_ies": 1
   }

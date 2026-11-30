@@ -1,11 +1,22 @@
 [
   {
+    "nome": "Belém",
+    "slug": "BELEM",
+    "cod_ibge": "1501402",
+    "vagas_total": 519,
+    "matriculas": 406,
+    "ingressos": 143,
+    "concluintes": 57,
+    "n_cursos": 3,
+    "n_ies": 2
+  },
+  {
     "nome": "Castanhal",
     "slug": "CASTANHAL",
     "cod_ibge": "1502400",
-    "vagas_total": 458,
-    "matriculas": 30,
-    "ingressos": 33,
+    "vagas_total": 335,
+    "matriculas": 84,
+    "ingressos": 62,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,22 +25,55 @@
     "nome": "Santarém",
     "slug": "SANTAREM",
     "cod_ibge": "1506807",
-    "vagas_total": 421,
-    "matriculas": 128,
-    "ingressos": 81,
+    "vagas_total": 298,
+    "matriculas": 184,
+    "ingressos": 69,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Belém",
-    "slug": "BELEM",
-    "cod_ibge": "1501402",
-    "vagas_total": 293,
-    "matriculas": 312,
-    "ingressos": 112,
-    "concluintes": 29,
-    "n_cursos": 3,
-    "n_ies": 3
+    "nome": "Bragança",
+    "slug": "BRAGANCA",
+    "cod_ibge": "1501709",
+    "vagas_total": 260,
+    "matriculas": 42,
+    "ingressos": 44,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Marabá",
+    "slug": "MARABA",
+    "cod_ibge": "1504208",
+    "vagas_total": 80,
+    "matriculas": 31,
+    "ingressos": 40,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Abaetetuba",
+    "slug": "ABAETETUBA",
+    "cod_ibge": "1500107",
+    "vagas_total": 40,
+    "matriculas": 16,
+    "ingressos": 16,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Parauapebas",
+    "slug": "PARAUAPEBAS",
+    "cod_ibge": "1505536",
+    "vagas_total": 24,
+    "matriculas": 22,
+    "ingressos": 22,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

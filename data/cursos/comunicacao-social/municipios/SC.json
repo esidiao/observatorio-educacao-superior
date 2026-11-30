@@ -3,10 +3,10 @@
     "nome": "Blumenau",
     "slug": "BLUMENAU",
     "cod_ibge": "4202404",
-    "vagas_total": 100,
-    "matriculas": 194,
-    "ingressos": 75,
-    "concluintes": 27,
+    "vagas_total": 160,
+    "matriculas": 257,
+    "ingressos": 107,
+    "concluintes": 33,
     "n_cursos": 1,
     "n_ies": 1
   }

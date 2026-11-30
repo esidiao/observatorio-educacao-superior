@@ -3,10 +3,10 @@
     "nome": "Porto Velho",
     "slug": "PORTO_VELHO",
     "cod_ibge": "1100205",
-    "vagas_total": 60,
-    "matriculas": 65,
-    "ingressos": 11,
-    "concluintes": 4,
+    "vagas_total": 46,
+    "matriculas": 71,
+    "ingressos": 16,
+    "concluintes": 14,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "CACOAL",
     "cod_ibge": "1100049",
     "vagas_total": 40,
-    "matriculas": 63,
-    "ingressos": 33,
-    "concluintes": 4,
+    "matriculas": 53,
+    "ingressos": 15,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -4,8 +4,19 @@
     "slug": "APARECIDA_DE_GOIANIA",
     "cod_ibge": "5201405",
     "vagas_total": 84,
-    "matriculas": 0,
-    "ingressos": 1,
+    "matriculas": 24,
+    "ingressos": 23,
+    "concluintes": 1,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Cidade Ocidental",
+    "slug": "CIDADE_OCIDENTAL",
+    "cod_ibge": "5205497",
+    "vagas_total": 40,
+    "matriculas": 32,
+    "ingressos": 32,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

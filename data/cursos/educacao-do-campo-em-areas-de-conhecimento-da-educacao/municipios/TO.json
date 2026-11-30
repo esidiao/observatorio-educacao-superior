@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Arraias",
-    "slug": "ARRAIAS",
-    "cod_ibge": "1702406",
-    "vagas_total": 40,
-    "matriculas": 227,
-    "ingressos": 33,
-    "concluintes": 20,
+    "nome": "Tocantinópolis",
+    "slug": "TOCANTINOPOLIS",
+    "cod_ibge": "1721208",
+    "vagas_total": 50,
+    "matriculas": 166,
+    "ingressos": 40,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Tocantinópolis",
-    "slug": "TOCANTINOPOLIS",
-    "cod_ibge": "1721208",
+    "nome": "Arraias",
+    "slug": "ARRAIAS",
+    "cod_ibge": "1702406",
     "vagas_total": 40,
-    "matriculas": 168,
-    "ingressos": 34,
-    "concluintes": 9,
+    "matriculas": 220,
+    "ingressos": 37,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   }

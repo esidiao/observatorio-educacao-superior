@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Telêmaco Borba",
+    "slug": "TELEMACO_BORBA",
+    "cod_ibge": "4127106",
+    "vagas_total": 65,
+    "matriculas": 76,
+    "ingressos": 40,
+    "concluintes": 21,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Medianeira",
     "slug": "MEDIANEIRA",
     "cod_ibge": "4115804",
-    "vagas_total": 60,
-    "matriculas": 129,
-    "ingressos": 59,
-    "concluintes": 19,
+    "vagas_total": 61,
+    "matriculas": 139,
+    "ingressos": 56,
+    "concluintes": 25,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,21 +25,10 @@
     "nome": "Pato Branco",
     "slug": "PATO_BRANCO",
     "cod_ibge": "4118501",
-    "vagas_total": 52,
-    "matriculas": 95,
-    "ingressos": 39,
-    "concluintes": 12,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Telêmaco Borba",
-    "slug": "TELEMACO_BORBA",
-    "cod_ibge": "4127106",
-    "vagas_total": 48,
-    "matriculas": 87,
-    "ingressos": 24,
-    "concluintes": 28,
+    "vagas_total": 53,
+    "matriculas": 105,
+    "ingressos": 51,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -37,9 +37,9 @@
     "slug": "GUARAPUAVA",
     "cod_ibge": "4109401",
     "vagas_total": 0,
-    "matriculas": 40,
+    "matriculas": 27,
     "ingressos": 0,
-    "concluintes": 8,
+    "concluintes": 17,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -48,9 +48,9 @@
     "slug": "PARANAGUA",
     "cod_ibge": "4118204",
     "vagas_total": 0,
-    "matriculas": 49,
+    "matriculas": 23,
     "ingressos": 0,
-    "concluintes": 3,
+    "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
   }

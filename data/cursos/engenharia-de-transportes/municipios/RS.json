@@ -3,10 +3,21 @@
     "nome": "Cachoeira do Sul",
     "slug": "CACHOEIRA_DO_SUL",
     "cod_ibge": "4303004",
-    "vagas_total": 654,
-    "matriculas": 100,
-    "ingressos": 37,
-    "concluintes": 12,
+    "vagas_total": 639,
+    "matriculas": 98,
+    "ingressos": 46,
+    "concluintes": 3,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Porto Alegre",
+    "slug": "PORTO_ALEGRE",
+    "cod_ibge": "4314902",
+    "vagas_total": 30,
+    "matriculas": 5,
+    "ingressos": 7,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

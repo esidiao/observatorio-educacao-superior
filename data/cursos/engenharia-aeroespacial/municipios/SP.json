@@ -3,10 +3,10 @@
     "nome": "São Bernardo do Campo",
     "slug": "SAO_BERNARDO_DO_CAMPO",
     "cod_ibge": "3548708",
-    "vagas_total": 168,
-    "matriculas": 153,
-    "ingressos": 2,
-    "concluintes": 19,
+    "vagas_total": 179,
+    "matriculas": 242,
+    "ingressos": 0,
+    "concluintes": 51,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "São José dos Campos",
     "slug": "SAO_JOSE_DOS_CAMPOS",
     "cod_ibge": "3549904",
-    "vagas_total": 0,
-    "matriculas": 72,
+    "vagas_total": 35,
+    "matriculas": 81,
     "ingressos": 0,
-    "concluintes": 20,
+    "concluintes": 27,
     "n_cursos": 1,
     "n_ies": 1
   }

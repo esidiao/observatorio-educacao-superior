@@ -3,10 +3,10 @@
     "nome": "Rio Grande",
     "slug": "RIO_GRANDE",
     "cod_ibge": "4315602",
-    "vagas_total": 104,
-    "matriculas": 49,
+    "vagas_total": 102,
+    "matriculas": 50,
     "ingressos": 25,
-    "concluintes": 4,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Pelotas",
     "slug": "PELOTAS",
     "cod_ibge": "4314407",
-    "vagas_total": 99,
-    "matriculas": 56,
-    "ingressos": 18,
-    "concluintes": 2,
+    "vagas_total": 71,
+    "matriculas": 60,
+    "ingressos": 25,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   }

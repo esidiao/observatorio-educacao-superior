@@ -3,32 +3,32 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 370,
-    "matriculas": 308,
-    "ingressos": 75,
-    "concluintes": 52,
-    "n_cursos": 3,
-    "n_ies": 3
-  },
-  {
-    "nome": "Sete Lagoas",
-    "slug": "SETE_LAGOAS",
-    "cod_ibge": "3167202",
-    "vagas_total": 80,
-    "matriculas": 36,
-    "ingressos": 2,
-    "concluintes": 9,
-    "n_cursos": 1,
-    "n_ies": 1
+    "vagas_total": 220,
+    "matriculas": 318,
+    "ingressos": 103,
+    "concluintes": 76,
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Uberlândia",
     "slug": "UBERLANDIA",
     "cod_ibge": "3170206",
-    "vagas_total": 40,
-    "matriculas": 3,
+    "vagas_total": 170,
+    "matriculas": 0,
     "ingressos": 0,
-    "concluintes": 2,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Sete Lagoas",
+    "slug": "SETE_LAGOAS",
+    "cod_ibge": "3167202",
+    "vagas_total": 84,
+    "matriculas": 24,
+    "ingressos": 0,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,11 +3,22 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 328,
-    "matriculas": 505,
-    "ingressos": 106,
-    "concluintes": 42,
+    "vagas_total": 216,
+    "matriculas": 519,
+    "ingressos": 104,
+    "concluintes": 60,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Miguel Pereira",
+    "slug": "MIGUEL_PEREIRA",
+    "cod_ibge": "3302908",
+    "vagas_total": 60,
+    "matriculas": 50,
+    "ingressos": 60,
+    "concluintes": 1,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

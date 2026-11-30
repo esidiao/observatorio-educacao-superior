@@ -4,9 +4,9 @@
     "slug": "CAMPO_GRANDE",
     "cod_ibge": "5002704",
     "vagas_total": 26,
-    "matriculas": 75,
+    "matriculas": 79,
     "ingressos": 24,
-    "concluintes": 9,
+    "concluintes": 7,
     "n_cursos": 2,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Dourados",
     "slug": "DOURADOS",
     "cod_ibge": "5003702",
-    "vagas_total": 1,
-    "matriculas": 40,
-    "ingressos": 1,
-    "concluintes": 19,
+    "vagas_total": 17,
+    "matriculas": 33,
+    "ingressos": 17,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

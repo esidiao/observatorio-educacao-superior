@@ -3,10 +3,10 @@
     "nome": "Patos",
     "slug": "PATOS",
     "cod_ibge": "2510808",
-    "vagas_total": 109,
-    "matriculas": 9,
-    "ingressos": 9,
-    "concluintes": 0,
+    "vagas_total": 160,
+    "matriculas": 63,
+    "ingressos": 56,
+    "concluintes": 28,
     "n_cursos": 1,
     "n_ies": 1
   }

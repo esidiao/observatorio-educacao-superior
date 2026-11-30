@@ -9,7 +9,9 @@
   "concluintes",
   "n_ies",
   "municipios_oferta",
-  "vagas_publicas"
+  "vagas_publicas",
+  "vagas_semipresencial",
+  "matriculas_semipresencial"
  ],
  "anos": {
   "2016": {
@@ -645,6 +647,80 @@
      "n_ies": 3,
      "municipios_oferta": 3,
      "vagas_publicas": 277
+    }
+   }
+  },
+  "2025": {
+   "BR": {
+    "vagas_total": 465,
+    "vagas_presencial": 345,
+    "vagas_ead": 120,
+    "matriculas": 373,
+    "matriculas_ead": 46,
+    "ingressos": 215,
+    "concluintes": 65,
+    "n_ies": 6,
+    "municipios_oferta": 5,
+    "vagas_publicas": 305,
+    "vagas_semipresencial": 0,
+    "matriculas_semipresencial": 0
+   },
+   "ufs": {
+    "MG": {
+     "vagas_total": 120,
+     "vagas_presencial": 0,
+     "vagas_ead": 120,
+     "matriculas": 0,
+     "matriculas_ead": 46,
+     "ingressos": 0,
+     "concluintes": 0,
+     "n_ies": 1,
+     "municipios_oferta": 0,
+     "vagas_publicas": 0,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "MS": {
+     "vagas_total": 50,
+     "vagas_presencial": 50,
+     "vagas_ead": 0,
+     "matriculas": 52,
+     "matriculas_ead": 0,
+     "ingressos": 45,
+     "concluintes": 7,
+     "n_ies": 1,
+     "municipios_oferta": 1,
+     "vagas_publicas": 50,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "RS": {
+     "vagas_total": 0,
+     "vagas_presencial": 0,
+     "vagas_ead": 0,
+     "matriculas": 17,
+     "matriculas_ead": 0,
+     "ingressos": 0,
+     "concluintes": 5,
+     "n_ies": 0,
+     "municipios_oferta": 1,
+     "vagas_publicas": 0,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
+    },
+    "SP": {
+     "vagas_total": 295,
+     "vagas_presencial": 295,
+     "vagas_ead": 0,
+     "matriculas": 304,
+     "matriculas_ead": 0,
+     "ingressos": 170,
+     "concluintes": 53,
+     "n_ies": 3,
+     "municipios_oferta": 3,
+     "vagas_publicas": 255,
+     "vagas_semipresencial": 0,
+     "matriculas_semipresencial": 0
     }
    }
   }

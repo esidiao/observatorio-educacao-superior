@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Garanhuns",
-    "slug": "GARANHUNS",
-    "cod_ibge": "2606002",
-    "vagas_total": 100,
-    "matriculas": 248,
-    "ingressos": 104,
-    "concluintes": 42,
+    "nome": "Recife",
+    "slug": "RECIFE",
+    "cod_ibge": "2611606",
+    "vagas_total": 135,
+    "matriculas": 88,
+    "ingressos": 26,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Recife",
-    "slug": "RECIFE",
-    "cod_ibge": "2611606",
-    "vagas_total": 45,
-    "matriculas": 107,
-    "ingressos": 40,
-    "concluintes": 15,
+    "nome": "Garanhuns",
+    "slug": "GARANHUNS",
+    "cod_ibge": "2606002",
+    "vagas_total": 118,
+    "matriculas": 213,
+    "ingressos": 71,
+    "concluintes": 29,
     "n_cursos": 1,
     "n_ies": 1
   }

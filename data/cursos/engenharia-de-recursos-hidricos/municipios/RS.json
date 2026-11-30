@@ -4,9 +4,9 @@
     "slug": "PELOTAS",
     "cod_ibge": "4314407",
     "vagas_total": 132,
-    "matriculas": 75,
-    "ingressos": 19,
-    "concluintes": 12,
+    "matriculas": 67,
+    "ingressos": 24,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 42,
-    "matriculas": 48,
-    "ingressos": 13,
-    "concluintes": 0,
+    "vagas_total": 55,
+    "matriculas": 49,
+    "ingressos": 16,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   }

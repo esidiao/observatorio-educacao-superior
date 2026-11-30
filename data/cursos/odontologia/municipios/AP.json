@@ -3,10 +3,10 @@
     "nome": "Macapá",
     "slug": "MACAPA",
     "cod_ibge": "1600303",
-    "vagas_total": 737,
-    "matriculas": 482,
-    "ingressos": 180,
-    "concluintes": 61,
+    "vagas_total": 709,
+    "matriculas": 523,
+    "ingressos": 232,
+    "concluintes": 48,
     "n_cursos": 4,
     "n_ies": 4
   }

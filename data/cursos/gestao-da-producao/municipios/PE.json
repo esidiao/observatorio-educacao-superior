@@ -4,9 +4,9 @@
     "slug": "IGARASSU",
     "cod_ibge": "2606804",
     "vagas_total": 200,
-    "matriculas": 77,
-    "ingressos": 35,
-    "concluintes": 10,
+    "matriculas": 61,
+    "ingressos": 13,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -17,7 +17,7 @@
     "vagas_total": 160,
     "matriculas": 4,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   }

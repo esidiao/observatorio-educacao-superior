@@ -3,10 +3,10 @@
     "nome": "Serra",
     "slug": "SERRA",
     "cod_ibge": "3205002",
-    "vagas_total": 98,
-    "matriculas": 9,
-    "ingressos": 6,
-    "concluintes": 2,
+    "vagas_total": 160,
+    "matriculas": 3,
+    "ingressos": 0,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

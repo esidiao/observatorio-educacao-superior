@@ -1,34 +1,34 @@
 [
   {
-    "nome": "Criciúma",
-    "slug": "CRICIUMA",
-    "cod_ibge": "4204608",
-    "vagas_total": 150,
-    "matriculas": 217,
-    "ingressos": 96,
-    "concluintes": 18,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
     "nome": "Rio do Sul",
     "slug": "RIO_DO_SUL",
     "cod_ibge": "4214805",
-    "vagas_total": 130,
-    "matriculas": 84,
-    "ingressos": 23,
-    "concluintes": 3,
+    "vagas_total": 134,
+    "matriculas": 90,
+    "ingressos": 21,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Criciúma",
+    "slug": "CRICIUMA",
+    "cod_ibge": "4204608",
+    "vagas_total": 114,
+    "matriculas": 243,
+    "ingressos": 92,
+    "concluintes": 16,
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Florianópolis",
     "slug": "FLORIANOPOLIS",
     "cod_ibge": "4205407",
     "vagas_total": 110,
-    "matriculas": 324,
-    "ingressos": 82,
-    "concluintes": 17,
+    "matriculas": 302,
+    "ingressos": 76,
+    "concluintes": 30,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -36,10 +36,10 @@
     "nome": "Joinville",
     "slug": "JOINVILLE",
     "cod_ibge": "4209102",
-    "vagas_total": 62,
-    "matriculas": 263,
-    "ingressos": 50,
-    "concluintes": 42,
+    "vagas_total": 65,
+    "matriculas": 259,
+    "ingressos": 65,
+    "concluintes": 31,
     "n_cursos": 1,
     "n_ies": 1
   }

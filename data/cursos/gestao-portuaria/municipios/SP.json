@@ -3,21 +3,21 @@
     "nome": "Santos",
     "slug": "SANTOS",
     "cod_ibge": "3548500",
-    "vagas_total": 280,
-    "matriculas": 427,
-    "ingressos": 174,
-    "concluintes": 82,
-    "n_cursos": 3,
-    "n_ies": 3
+    "vagas_total": 116,
+    "matriculas": 10,
+    "ingressos": 27,
+    "concluintes": 0,
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "São Vicente",
     "slug": "SAO_VICENTE",
     "cod_ibge": "3551009",
-    "vagas_total": 100,
-    "matriculas": 6,
-    "ingressos": 1,
-    "concluintes": 5,
+    "vagas_total": 101,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

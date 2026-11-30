@@ -1,23 +1,23 @@
 [
   {
-    "nome": "Russas",
-    "slug": "RUSSAS",
-    "cod_ibge": "2311801",
-    "vagas_total": 109,
-    "matriculas": 422,
-    "ingressos": 106,
-    "concluintes": 39,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 70,
-    "matriculas": 30,
-    "ingressos": 35,
+    "vagas_total": 330,
+    "matriculas": 119,
+    "ingressos": 120,
     "concluintes": 0,
+    "n_cursos": 3,
+    "n_ies": 2
+  },
+  {
+    "nome": "Russas",
+    "slug": "RUSSAS",
+    "cod_ibge": "2311801",
+    "vagas_total": 102,
+    "matriculas": 438,
+    "ingressos": 92,
+    "concluintes": 47,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -26,9 +26,31 @@
     "slug": "QUIXADA",
     "cod_ibge": "2311306",
     "vagas_total": 60,
-    "matriculas": 243,
-    "ingressos": 56,
-    "concluintes": 29,
+    "matriculas": 256,
+    "ingressos": 60,
+    "concluintes": 34,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Juazeiro do Norte",
+    "slug": "JUAZEIRO_DO_NORTE",
+    "cod_ibge": "2307304",
+    "vagas_total": 50,
+    "matriculas": 42,
+    "ingressos": 47,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Acopiara",
+    "slug": "ACOPIARA",
+    "cod_ibge": "2300309",
+    "vagas_total": 30,
+    "matriculas": 27,
+    "ingressos": 30,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

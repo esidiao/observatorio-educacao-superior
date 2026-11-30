@@ -3,10 +3,10 @@
     "nome": "Crato",
     "slug": "CRATO",
     "cod_ibge": "2304202",
-    "vagas_total": 85,
-    "matriculas": 111,
-    "ingressos": 62,
-    "concluintes": 0,
+    "vagas_total": 80,
+    "matriculas": 122,
+    "ingressos": 64,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 62,
+    "vagas_total": 53,
     "matriculas": 235,
-    "ingressos": 48,
-    "concluintes": 31,
+    "ingressos": 52,
+    "concluintes": 25,
     "n_cursos": 1,
     "n_ies": 1
   }

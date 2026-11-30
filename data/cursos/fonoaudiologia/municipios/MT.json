@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Cuiabá",
+    "slug": "CUIABA",
+    "cod_ibge": "5103403",
+    "vagas_total": 244,
+    "matriculas": 187,
+    "ingressos": 224,
+    "concluintes": 0,
+    "n_cursos": 2,
+    "n_ies": 2
+  },
+  {
     "nome": "Várzea Grande",
     "slug": "VARZEA_GRANDE",
     "cod_ibge": "5108402",
-    "vagas_total": 210,
-    "matriculas": 96,
-    "ingressos": 37,
-    "concluintes": 13,
+    "vagas_total": 212,
+    "matriculas": 105,
+    "ingressos": 34,
+    "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,8 +26,8 @@
     "slug": "BARRA_DO_GARCAS",
     "cod_ibge": "5101803",
     "vagas_total": 115,
-    "matriculas": 55,
-    "ingressos": 58,
+    "matriculas": 102,
+    "ingressos": 60,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -25,22 +36,22 @@
     "nome": "Sinop",
     "slug": "SINOP",
     "cod_ibge": "5107909",
-    "vagas_total": 100,
-    "matriculas": 48,
-    "ingressos": 48,
+    "vagas_total": 102,
+    "matriculas": 102,
+    "ingressos": 57,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   },
   {
-    "nome": "Cuiabá",
-    "slug": "CUIABA",
-    "cod_ibge": "5103403",
-    "vagas_total": 77,
-    "matriculas": 46,
-    "ingressos": 61,
+    "nome": "Rondonópolis",
+    "slug": "RONDONOPOLIS",
+    "cod_ibge": "5107602",
+    "vagas_total": 42,
+    "matriculas": 41,
+    "ingressos": 42,
     "concluintes": 0,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

@@ -1,23 +1,12 @@
 [
   {
-    "nome": "Uberlândia",
-    "slug": "UBERLANDIA",
-    "cod_ibge": "3170206",
-    "vagas_total": 124,
-    "matriculas": 74,
-    "ingressos": 44,
-    "concluintes": 20,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 105,
-    "matriculas": 424,
-    "ingressos": 92,
-    "concluintes": 11,
+    "vagas_total": 121,
+    "matriculas": 389,
+    "ingressos": 84,
+    "concluintes": 37,
     "n_cursos": 3,
     "n_ies": 2
   },
@@ -25,10 +14,10 @@
     "nome": "Juiz de Fora",
     "slug": "JUIZ_DE_FORA",
     "cod_ibge": "3136702",
-    "vagas_total": 55,
-    "matriculas": 196,
-    "ingressos": 40,
-    "concluintes": 20,
+    "vagas_total": 54,
+    "matriculas": 195,
+    "ingressos": 32,
+    "concluintes": 24,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -36,10 +25,21 @@
     "nome": "Montes Claros",
     "slug": "MONTES_CLAROS",
     "cod_ibge": "3143302",
-    "vagas_total": 32,
-    "matriculas": 123,
-    "ingressos": 32,
+    "vagas_total": 26,
+    "matriculas": 115,
+    "ingressos": 28,
     "concluintes": 15,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Uberlândia",
+    "slug": "UBERLANDIA",
+    "cod_ibge": "3170206",
+    "vagas_total": 8,
+    "matriculas": 73,
+    "ingressos": 8,
+    "concluintes": 21,
     "n_cursos": 1,
     "n_ies": 1
   }

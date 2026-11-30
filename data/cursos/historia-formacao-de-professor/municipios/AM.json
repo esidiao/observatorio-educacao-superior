@@ -3,32 +3,32 @@
     "nome": "Manaus",
     "slug": "MANAUS",
     "cod_ibge": "1302603",
-    "vagas_total": 687,
-    "matriculas": 568,
-    "ingressos": 105,
-    "concluintes": 131,
+    "vagas_total": 558,
+    "matriculas": 507,
+    "ingressos": 121,
+    "concluintes": 73,
     "n_cursos": 3,
     "n_ies": 3
-  },
-  {
-    "nome": "Parintins",
-    "slug": "PARINTINS",
-    "cod_ibge": "1303403",
-    "vagas_total": 50,
-    "matriculas": 158,
-    "ingressos": 47,
-    "concluintes": 25,
-    "n_cursos": 1,
-    "n_ies": 1
   },
   {
     "nome": "Tefé",
     "slug": "TEFE",
     "cod_ibge": "1304203",
-    "vagas_total": 30,
-    "matriculas": 167,
-    "ingressos": 29,
-    "concluintes": 15,
+    "vagas_total": 50,
+    "matriculas": 176,
+    "ingressos": 36,
+    "concluintes": 14,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Parintins",
+    "slug": "PARINTINS",
+    "cod_ibge": "1303403",
+    "vagas_total": 46,
+    "matriculas": 162,
+    "ingressos": 33,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -39,7 +39,7 @@
     "vagas_total": 0,
     "matriculas": 16,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 16,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -50,7 +50,7 @@
     "vagas_total": 0,
     "matriculas": 33,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 33,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -61,7 +61,7 @@
     "vagas_total": 0,
     "matriculas": 17,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 17,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -72,7 +72,7 @@
     "vagas_total": 0,
     "matriculas": 18,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 18,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -81,9 +81,9 @@
     "slug": "IPIXUNA",
     "cod_ibge": "1301803",
     "vagas_total": 0,
-    "matriculas": 22,
+    "matriculas": 20,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -92,10 +92,10 @@
     "slug": "ITACOATIARA",
     "cod_ibge": "1301902",
     "vagas_total": 0,
-    "matriculas": 24,
+    "matriculas": 10,
     "ingressos": 0,
-    "concluintes": 23,
-    "n_cursos": 1,
+    "concluintes": 9,
+    "n_cursos": 2,
     "n_ies": 1
   },
   {
@@ -105,7 +105,7 @@
     "vagas_total": 0,
     "matriculas": 20,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 20,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -116,7 +116,7 @@
     "vagas_total": 0,
     "matriculas": 23,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 23,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -127,7 +127,7 @@
     "vagas_total": 0,
     "matriculas": 1,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -138,7 +138,7 @@
     "vagas_total": 0,
     "matriculas": 21,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 21,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -149,7 +149,7 @@
     "vagas_total": 0,
     "matriculas": 22,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 22,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -160,7 +160,7 @@
     "vagas_total": 0,
     "matriculas": 7,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -171,7 +171,7 @@
     "vagas_total": 0,
     "matriculas": 19,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 18,
     "n_cursos": 1,
     "n_ies": 1
   }

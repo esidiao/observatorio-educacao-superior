@@ -3,10 +3,10 @@
     "nome": "Porto Belo",
     "slug": "PORTO_BELO",
     "cod_ibge": "4213500",
-    "vagas_total": 100,
-    "matriculas": 13,
+    "vagas_total": 70,
+    "matriculas": 15,
     "ingressos": 0,
-    "concluintes": 0,
+    "concluintes": 13,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -14,10 +14,10 @@
     "nome": "Camboriú",
     "slug": "CAMBORIU",
     "cod_ibge": "4203204",
-    "vagas_total": 54,
-    "matriculas": 76,
-    "ingressos": 44,
-    "concluintes": 25,
+    "vagas_total": 62,
+    "matriculas": 67,
+    "ingressos": 35,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   }

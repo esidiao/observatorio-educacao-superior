@@ -3,10 +3,10 @@
     "nome": "Jaguarão",
     "slug": "JAGUARAO",
     "cod_ibge": "4311007",
-    "vagas_total": 184,
+    "vagas_total": 158,
     "matriculas": 18,
-    "ingressos": 20,
-    "concluintes": 3,
+    "ingressos": 10,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

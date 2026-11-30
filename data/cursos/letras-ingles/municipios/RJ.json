@@ -3,10 +3,10 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 79,
-    "matriculas": 349,
-    "ingressos": 76,
-    "concluintes": 65,
+    "vagas_total": 82,
+    "matriculas": 329,
+    "ingressos": 72,
+    "concluintes": 48,
     "n_cursos": 2,
     "n_ies": 2
   }

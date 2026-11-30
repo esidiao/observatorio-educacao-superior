@@ -3,21 +3,21 @@
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 1010,
-    "matriculas": 305,
-    "ingressos": 84,
-    "concluintes": 34,
-    "n_cursos": 7,
-    "n_ies": 6
+    "vagas_total": 870,
+    "matriculas": 317,
+    "ingressos": 82,
+    "concluintes": 35,
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Canindé",
     "slug": "CANINDE",
     "cod_ibge": "2302800",
-    "vagas_total": 35,
-    "matriculas": 104,
-    "ingressos": 17,
-    "concluintes": 15,
+    "vagas_total": 60,
+    "matriculas": 84,
+    "ingressos": 15,
+    "concluintes": 17,
     "n_cursos": 1,
     "n_ies": 1
   }

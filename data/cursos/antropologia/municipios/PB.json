@@ -3,10 +3,10 @@
     "nome": "Rio Tinto",
     "slug": "RIO_TINTO",
     "cod_ibge": "2512903",
-    "vagas_total": 50,
-    "matriculas": 135,
-    "ingressos": 34,
-    "concluintes": 11,
+    "vagas_total": 60,
+    "matriculas": 146,
+    "ingressos": 38,
+    "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
   }

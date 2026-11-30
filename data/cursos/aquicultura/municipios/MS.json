@@ -3,10 +3,10 @@
     "nome": "Dourados",
     "slug": "DOURADOS",
     "cod_ibge": "5003702",
-    "vagas_total": 95,
-    "matriculas": 31,
-    "ingressos": 7,
-    "concluintes": 5,
+    "vagas_total": 126,
+    "matriculas": 39,
+    "ingressos": 21,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,10 +3,10 @@
     "nome": "Divinópolis",
     "slug": "DIVINOPOLIS",
     "cod_ibge": "3122306",
-    "vagas_total": 167,
-    "matriculas": 330,
-    "ingressos": 73,
-    "concluintes": 25,
+    "vagas_total": 150,
+    "matriculas": 287,
+    "ingressos": 56,
+    "concluintes": 45,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "VICOSA",
     "cod_ibge": "3171303",
     "vagas_total": 45,
-    "matriculas": 204,
+    "matriculas": 208,
     "ingressos": 46,
-    "concluintes": 29,
+    "concluintes": 25,
     "n_cursos": 1,
     "n_ies": 1
   }

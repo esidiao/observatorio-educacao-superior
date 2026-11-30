@@ -3,10 +3,10 @@
     "nome": "Cariacica",
     "slug": "CARIACICA",
     "cod_ibge": "3201308",
-    "vagas_total": 13,
-    "matriculas": 7,
-    "ingressos": 4,
-    "concluintes": 3,
+    "vagas_total": 50,
+    "matriculas": 3,
+    "ingressos": 0,
+    "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
   }

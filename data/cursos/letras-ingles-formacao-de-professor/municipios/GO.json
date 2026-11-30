@@ -3,10 +3,10 @@
     "nome": "Jataí",
     "slug": "JATAI",
     "cod_ibge": "5211909",
-    "vagas_total": 50,
-    "matriculas": 39,
-    "ingressos": 17,
-    "concluintes": 6,
+    "vagas_total": 57,
+    "matriculas": 49,
+    "ingressos": 36,
+    "concluintes": 7,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -15,9 +15,9 @@
     "slug": "GOIANIA",
     "cod_ibge": "5208707",
     "vagas_total": 34,
-    "matriculas": 95,
-    "ingressos": 30,
-    "concluintes": 17,
+    "matriculas": 89,
+    "ingressos": 24,
+    "concluintes": 16,
     "n_cursos": 1,
     "n_ies": 1
   }

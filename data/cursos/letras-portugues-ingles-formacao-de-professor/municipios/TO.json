@@ -3,7 +3,7 @@
     "nome": "Palmas",
     "slug": "PALMAS",
     "cod_ibge": "1721000",
-    "vagas_total": 310,
+    "vagas_total": 1820,
     "matriculas": 0,
     "ingressos": 0,
     "concluintes": 0,
@@ -15,9 +15,9 @@
     "slug": "GURUPI",
     "cod_ibge": "1709500",
     "vagas_total": 160,
-    "matriculas": 60,
-    "ingressos": 57,
-    "concluintes": 8,
+    "matriculas": 50,
+    "ingressos": 8,
+    "concluintes": 11,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -1,23 +1,12 @@
 [
   {
-    "nome": "Aracaju",
-    "slug": "ARACAJU",
-    "cod_ibge": "2800308",
-    "vagas_total": 260,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 4,
-    "n_ies": 4
-  },
-  {
     "nome": "São Cristóvão",
     "slug": "SAO_CRISTOVAO",
     "cod_ibge": "2806701",
-    "vagas_total": 106,
-    "matriculas": 330,
-    "ingressos": 86,
-    "concluintes": 41,
+    "vagas_total": 105,
+    "matriculas": 338,
+    "ingressos": 87,
+    "concluintes": 45,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -25,8 +14,19 @@
     "nome": "Tobias Barreto",
     "slug": "TOBIAS_BARRETO",
     "cod_ibge": "2807402",
-    "vagas_total": 42,
+    "vagas_total": 25,
     "matriculas": 11,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Aracaju",
+    "slug": "ARACAJU",
+    "cod_ibge": "2800308",
+    "vagas_total": 0,
+    "matriculas": 1,
     "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,

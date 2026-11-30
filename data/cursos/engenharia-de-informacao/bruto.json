@@ -1,9 +1,10 @@
 {
-  "ano_censo": "2024",
+  "ano_censo": "2025",
+  "ano_populacao": 2025,
   "ufs": {
     "SP": {
-      "vagas_total": 100,
-      "vagas_presencial": 100,
+      "vagas_total": 217,
+      "vagas_presencial": 217,
       "vagas_ead": 0,
       "vagas_capital": 0,
       "pct_ead": 0.0,
@@ -15,28 +16,31 @@
       "ead_polos_registros": 0,
       "mun_ead_only": 0,
       "ingressos": 0,
-      "matriculas": 204,
+      "matriculas": 264,
       "matriculas_ead": 0,
-      "concluintes": 8,
-      "taxa_conclusao": 3.9,
+      "concluintes": 27,
+      "taxa_conclusao": 10.2,
       "pct_mulheres": null,
       "pct_ppi": null,
       "pct_cor_nao_declarada": null,
       "pct_financiamento": null,
-      "pct_noturno": 2.0,
+      "pct_noturno": 45.2,
       "pct_rede_publica": 100.0,
       "HHI": 1.0,
       "CR2": 1.0,
       "CR10": 1.0,
+      "vagas_semipresencial": 0,
+      "n_cursos_semipresencial": 0,
+      "matriculas_semipresencial": 0,
       "municipios_total": 645,
       "municipios_deserto": 644,
-      "populacao": 45973194,
+      "populacao": 46081801,
       "regiao": "Sudeste",
       "capital": "São Paulo",
-      "vagas_por_100k": 0.2
+      "vagas_por_100k": 0.5
     }
   },
   "vagas_por_curso": {
-    "1102546": 100
+    "1102546": 217
   }
 }

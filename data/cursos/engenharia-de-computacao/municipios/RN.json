@@ -1,34 +1,34 @@
 [
   {
-    "nome": "Pau dos Ferros",
-    "slug": "PAU_DOS_FERROS",
-    "cod_ibge": "2409407",
-    "vagas_total": 61,
-    "matriculas": 51,
-    "ingressos": 0,
-    "concluintes": 6,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Natal",
     "slug": "NATAL",
     "cod_ibge": "2408102",
-    "vagas_total": 57,
-    "matriculas": 341,
-    "ingressos": 55,
-    "concluintes": 35,
+    "vagas_total": 81,
+    "matriculas": 357,
+    "ingressos": 79,
+    "concluintes": 46,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Pau dos Ferros",
+    "slug": "PAU_DOS_FERROS",
+    "cod_ibge": "2409407",
+    "vagas_total": 63,
+    "matriculas": 55,
+    "ingressos": 13,
+    "concluintes": 3,
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Mossoró",
     "slug": "MOSSORO",
     "cod_ibge": "2408003",
     "vagas_total": 0,
-    "matriculas": 2,
+    "matriculas": 1,
     "ingressos": 0,
-    "concluintes": 1,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,10 +3,10 @@
     "nome": "Vitória",
     "slug": "VITORIA",
     "cod_ibge": "3205309",
-    "vagas_total": 100,
-    "matriculas": 129,
-    "ingressos": 60,
-    "concluintes": 20,
+    "vagas_total": 66,
+    "matriculas": 128,
+    "ingressos": 62,
+    "concluintes": 26,
     "n_cursos": 1,
     "n_ies": 1
   }

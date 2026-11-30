@@ -1,24 +1,24 @@
 [
   {
-    "nome": "Rio de Janeiro",
-    "slug": "RIO_DE_JANEIRO",
-    "cod_ibge": "3304557",
-    "vagas_total": 774,
-    "matriculas": 44,
-    "ingressos": 8,
-    "concluintes": 9,
-    "n_cursos": 3,
-    "n_ies": 1
-  },
-  {
     "nome": "Nova Iguaçu",
     "slug": "NOVA_IGUACU",
     "cod_ibge": "3303500",
-    "vagas_total": 390,
-    "matriculas": 31,
-    "ingressos": 8,
-    "concluintes": 9,
+    "vagas_total": 375,
+    "matriculas": 26,
+    "ingressos": 9,
+    "concluintes": 8,
     "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Rio de Janeiro",
+    "slug": "RIO_DE_JANEIRO",
+    "cod_ibge": "3304557",
+    "vagas_total": 324,
+    "matriculas": 29,
+    "ingressos": 6,
+    "concluintes": 13,
+    "n_cursos": 2,
     "n_ies": 1
   }
 ]

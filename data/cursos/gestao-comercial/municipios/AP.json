@@ -1,12 +1,23 @@
 [
   {
+    "nome": "Macapá",
+    "slug": "MACAPA",
+    "cod_ibge": "1600303",
+    "vagas_total": 85,
+    "matriculas": 0,
+    "ingressos": 2,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Oiapoque",
     "slug": "OIAPOQUE",
     "cod_ibge": "1600501",
-    "vagas_total": 46,
-    "matriculas": 77,
+    "vagas_total": 40,
+    "matriculas": 89,
     "ingressos": 40,
-    "concluintes": 0,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   }

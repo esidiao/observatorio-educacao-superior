@@ -3,10 +3,10 @@
     "nome": "Niterói",
     "slug": "NITEROI",
     "cod_ibge": "3303302",
-    "vagas_total": 16,
+    "vagas_total": 13,
     "matriculas": 32,
-    "ingressos": 14,
-    "concluintes": 3,
+    "ingressos": 9,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -3,10 +3,10 @@
     "nome": "Tubarão",
     "slug": "TUBARAO",
     "cod_ibge": "4218707",
-    "vagas_total": 75,
-    "matriculas": 16,
-    "ingressos": 15,
-    "concluintes": 0,
+    "vagas_total": 40,
+    "matriculas": 19,
+    "ingressos": 12,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

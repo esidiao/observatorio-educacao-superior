@@ -1,45 +1,23 @@
 [
   {
-    "nome": "Apucarana",
-    "slug": "APUCARANA",
-    "cod_ibge": "4101408",
-    "vagas_total": 120,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Toledo",
     "slug": "TOLEDO",
     "cod_ibge": "4127700",
-    "vagas_total": 111,
-    "matriculas": 46,
-    "ingressos": 23,
-    "concluintes": 23,
+    "vagas_total": 101,
+    "matriculas": 24,
+    "ingressos": 7,
+    "concluintes": 11,
     "n_cursos": 2,
     "n_ies": 2
-  },
-  {
-    "nome": "Ivaiporã",
-    "slug": "IVAIPORA",
-    "cod_ibge": "4111506",
-    "vagas_total": 70,
-    "matriculas": 38,
-    "ingressos": 6,
-    "concluintes": 12,
-    "n_cursos": 1,
-    "n_ies": 1
   },
   {
     "nome": "Umuarama",
     "slug": "UMUARAMA",
     "cod_ibge": "4128104",
-    "vagas_total": 40,
-    "matriculas": 51,
-    "ingressos": 30,
-    "concluintes": 11,
+    "vagas_total": 94,
+    "matriculas": 55,
+    "ingressos": 40,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -47,10 +25,21 @@
     "nome": "Medianeira",
     "slug": "MEDIANEIRA",
     "cod_ibge": "4115804",
-    "vagas_total": 30,
-    "matriculas": 15,
-    "ingressos": 30,
+    "vagas_total": 60,
+    "matriculas": 43,
+    "ingressos": 48,
     "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Ivaiporã",
+    "slug": "IVAIPORA",
+    "cod_ibge": "4111506",
+    "vagas_total": 55,
+    "matriculas": 32,
+    "ingressos": 8,
+    "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
   }

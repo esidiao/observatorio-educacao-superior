@@ -3,10 +3,10 @@
     "nome": "Aracaju",
     "slug": "ARACAJU",
     "cod_ibge": "2800308",
-    "vagas_total": 140,
-    "matriculas": 36,
-    "ingressos": 31,
-    "concluintes": 5,
+    "vagas_total": 131,
+    "matriculas": 33,
+    "ingressos": 23,
+    "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
   }

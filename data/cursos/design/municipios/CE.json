@@ -3,10 +3,10 @@
     "nome": "Fortaleza",
     "slug": "FORTALEZA",
     "cod_ibge": "2304400",
-    "vagas_total": 704,
-    "matriculas": 504,
-    "ingressos": 179,
-    "concluintes": 49,
+    "vagas_total": 548,
+    "matriculas": 542,
+    "ingressos": 129,
+    "concluintes": 57,
     "n_cursos": 3,
     "n_ies": 3
   },
@@ -15,9 +15,9 @@
     "slug": "JUAZEIRO_DO_NORTE",
     "cod_ibge": "2307304",
     "vagas_total": 50,
-    "matriculas": 223,
-    "ingressos": 50,
-    "concluintes": 11,
+    "matriculas": 235,
+    "ingressos": 47,
+    "concluintes": 54,
     "n_cursos": 1,
     "n_ies": 1
   }

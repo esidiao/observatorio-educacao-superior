@@ -1,34 +1,34 @@
 [
   {
-    "nome": "Curitiba",
-    "slug": "CURITIBA",
-    "cod_ibge": "4106902",
-    "vagas_total": 303,
-    "matriculas": 193,
-    "ingressos": 49,
-    "concluintes": 23,
-    "n_cursos": 4,
-    "n_ies": 4
-  },
-  {
     "nome": "Umuarama",
     "slug": "UMUARAMA",
     "cod_ibge": "4128104",
-    "vagas_total": 171,
-    "matriculas": 37,
-    "ingressos": 22,
-    "concluintes": 6,
+    "vagas_total": 178,
+    "matriculas": 49,
+    "ingressos": 39,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Curitiba",
+    "slug": "CURITIBA",
+    "cod_ibge": "4106902",
+    "vagas_total": 71,
+    "matriculas": 165,
+    "ingressos": 36,
+    "concluintes": 16,
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Irati",
     "slug": "IRATI",
     "cod_ibge": "4110706",
-    "vagas_total": 47,
-    "matriculas": 54,
-    "ingressos": 11,
-    "concluintes": 9,
+    "vagas_total": 50,
+    "matriculas": 61,
+    "ingressos": 21,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -37,9 +37,9 @@
     "slug": "LONDRINA",
     "cod_ibge": "4113700",
     "vagas_total": 0,
-    "matriculas": 2,
+    "matriculas": 1,
     "ingressos": 0,
-    "concluintes": 1,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -48,9 +48,9 @@
     "slug": "MEDIANEIRA",
     "cod_ibge": "4115804",
     "vagas_total": 0,
-    "matriculas": 57,
+    "matriculas": 28,
     "ingressos": 0,
-    "concluintes": 21,
+    "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
   }

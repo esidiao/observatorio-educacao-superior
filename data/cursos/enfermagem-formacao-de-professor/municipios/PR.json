@@ -3,10 +3,10 @@
     "nome": "Curitiba",
     "slug": "CURITIBA",
     "cod_ibge": "4106902",
-    "vagas_total": 0,
-    "matriculas": 14,
-    "ingressos": 0,
-    "concluintes": 12,
+    "vagas_total": 7,
+    "matriculas": 25,
+    "ingressos": 7,
+    "concluintes": 6,
     "n_cursos": 1,
     "n_ies": 1
   }

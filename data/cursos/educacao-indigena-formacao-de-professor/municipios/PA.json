@@ -1,11 +1,22 @@
 [
   {
-    "nome": "Marabá",
-    "slug": "MARABA",
-    "cod_ibge": "1504208",
-    "vagas_total": 112,
-    "matriculas": 72,
-    "ingressos": 72,
+    "nome": "Tucuruí",
+    "slug": "TUCURUI",
+    "cod_ibge": "1508100",
+    "vagas_total": 83,
+    "matriculas": 83,
+    "ingressos": 83,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Santarém",
+    "slug": "SANTAREM",
+    "cod_ibge": "1506807",
+    "vagas_total": 50,
+    "matriculas": 47,
+    "ingressos": 50,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,9 +25,20 @@
     "nome": "Belém",
     "slug": "BELEM",
     "cod_ibge": "1501402",
-    "vagas_total": 80,
-    "matriculas": 0,
-    "ingressos": 57,
+    "vagas_total": 0,
+    "matriculas": 10,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Marabá",
+    "slug": "MARABA",
+    "cod_ibge": "1504208",
+    "vagas_total": 0,
+    "matriculas": 65,
+    "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1

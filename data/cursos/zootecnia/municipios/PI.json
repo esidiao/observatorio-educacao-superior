@@ -1,34 +1,34 @@
 [
   {
-    "nome": "Bom Jesus",
-    "slug": "BOM_JESUS",
-    "cod_ibge": "2201903",
-    "vagas_total": 120,
-    "matriculas": 172,
-    "ingressos": 54,
-    "concluintes": 15,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Teresina",
     "slug": "TERESINA",
     "cod_ibge": "2211001",
-    "vagas_total": 115,
-    "matriculas": 315,
-    "ingressos": 88,
-    "concluintes": 21,
+    "vagas_total": 125,
+    "matriculas": 337,
+    "ingressos": 97,
+    "concluintes": 35,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Bom Jesus",
+    "slug": "BOM_JESUS",
+    "cod_ibge": "2201903",
+    "vagas_total": 100,
+    "matriculas": 203,
+    "ingressos": 64,
+    "concluintes": 14,
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Corrente",
     "slug": "CORRENTE",
     "cod_ibge": "2202901",
-    "vagas_total": 40,
-    "matriculas": 105,
-    "ingressos": 26,
-    "concluintes": 3,
+    "vagas_total": 70,
+    "matriculas": 102,
+    "ingressos": 40,
+    "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -36,10 +36,10 @@
     "nome": "Paulistana",
     "slug": "PAULISTANA",
     "cod_ibge": "2207801",
-    "vagas_total": 40,
-    "matriculas": 67,
-    "ingressos": 30,
-    "concluintes": 2,
+    "vagas_total": 30,
+    "matriculas": 70,
+    "ingressos": 13,
+    "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
   }

@@ -5,7 +5,7 @@
     "cod_ibge": "2932903",
     "vagas_total": 304,
     "matriculas": 5,
-    "ingressos": 5,
+    "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
@@ -14,11 +14,11 @@
     "nome": "Salvador",
     "slug": "SALVADOR",
     "cod_ibge": "2927408",
-    "vagas_total": 165,
-    "matriculas": 195,
-    "ingressos": 85,
-    "concluintes": 54,
-    "n_cursos": 4,
-    "n_ies": 2
+    "vagas_total": 51,
+    "matriculas": 152,
+    "ingressos": 51,
+    "concluintes": 39,
+    "n_cursos": 2,
+    "n_ies": 1
   }
 ]

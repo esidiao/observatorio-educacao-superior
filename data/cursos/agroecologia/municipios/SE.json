@@ -3,10 +3,21 @@
     "nome": "São Cristóvão",
     "slug": "SAO_CRISTOVAO",
     "cod_ibge": "2806701",
-    "vagas_total": 84,
-    "matriculas": 58,
-    "ingressos": 25,
-    "concluintes": 5,
+    "vagas_total": 223,
+    "matriculas": 44,
+    "ingressos": 12,
+    "concluintes": 3,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Itabaiana",
+    "slug": "ITABAIANA",
+    "cod_ibge": "2802908",
+    "vagas_total": 88,
+    "matriculas": 19,
+    "ingressos": 35,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }
