@@ -20,6 +20,15 @@ aparece em duas camadas distintas que NÃO podem ser somadas ingenuamente —
 Por isso as vagas EaD são atribuídas à UF-sede da mantenedora via join com o
 cadastro de IES, e o alcance territorial da EaD é medido pelos polos. Os dois
 números são reportados separadamente, nunca fundidos com a oferta presencial.
+
+Semipresencial (Censo 2025 em diante; ver etl/modalidade.py): mesma estrutura
+de sede e polo, campos próprios (vagas_semipresencial, n_cursos_semipresencial,
+matriculas_semipresencial). vagas_total soma as três modalidades; pct_ead
+continua sendo só a EaD. Antes de 2025 os campos de semipresencial não existem
+(ausentes, não zero).
+
+Censo 2025 em diante: o INEP mudou o layout; rode antes
+etl/censo2025_adaptador.py, que reconstrói os dois arquivos que este script lê.
 """
 import argparse
 import json
@@ -31,9 +40,13 @@ try:
 except ImportError:
     sys.exit("Instale as dependências: pip install -r requirements.txt")
 
-from referencias import (CAPITAIS, MUN_TOTAL_UF, POPULACAO_UF, REGIAO_UF,
-                         normalizar_nome, slug_municipio)
+from leitura import ler_censo
+
+from referencias import (CAPITAIS, MUN_TOTAL_UF, REGIAO_UF, normalizar_nome,
+                         populacao_uf, slug_municipio)
 from indices import hhi, razao_concentracao
+import modalidade
+from modalidade import MOD_EAD, MOD_PRESENCIAL, MOD_SEMI
 
 REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
@@ -50,8 +63,6 @@ COLUNAS = [
     "QT_MAT", "QT_CONC",
 ]
 
-# TP_MODALIDADE_ENSINO: 1 = presencial, 2 = a distância
-MOD_PRESENCIAL, MOD_EAD = "1", "2"
 # TP_REDE: 1 = pública, 2 = privada
 REDE_PUBLICA = "1"
 
@@ -76,16 +87,22 @@ def _pct(parte, todo):
 DISCREPANCIAS = {"sexo": 0, "turno": 0}
 
 
-def agregar_uf(presencial, ead_sede, ead_polo):
+def agregar_uf(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
     """Agrega os indicadores de uma UF de um curso.
 
     presencial — cursos presenciais sediados na UF (vagas + matrículas reais);
     ead_sede   — cursos EaD cuja mantenedora é sediada na UF (vagas autorizadas);
-    ead_polo   — polos EaD instalados na UF (matrículas, alcance territorial).
+    ead_polo   — polos EaD instalados na UF (matrículas, alcance territorial);
+    semi_sede, semi_polo — o mesmo para o semipresencial. None = a edição do
+                 Censo não tem a categoria (antes de 2025): os campos não saem.
     """
+    com_semi = semi_sede is not None
+    if not com_semi:
+        semi_sede = semi_polo = presencial.iloc[0:0]
     vagas_presencial = int(presencial["QT_VG_TOTAL"].sum())
     vagas_ead = int(ead_sede["QT_VG_TOTAL"].sum())
-    vagas_total = vagas_presencial + vagas_ead
+    vagas_semi = int(semi_sede["QT_VG_TOTAL"].sum())
+    vagas_total = vagas_presencial + vagas_ead + vagas_semi
     vagas_capital = int(presencial[presencial["IN_CAPITAL"] == "1"]["QT_VG_TOTAL"].sum())
 
     # Território presencial: só a oferta presencial ancora um município de fato.
@@ -105,8 +122,9 @@ def agregar_uf(presencial, ead_sede, ead_polo):
     matriculas_ead = int(ead_polo["QT_MAT"].sum())
     concluintes = int(presencial["QT_CONC"].sum())
 
-    # Concentração de mercado: sobre a capacidade total (presencial + EaD-sede).
-    capacidade = pd.concat([presencial, ead_sede])
+    # Concentração de mercado: sobre a capacidade total (presencial + sedes de
+    # EaD e de semipresencial).
+    capacidade = pd.concat([presencial, ead_sede, semi_sede])
     vagas_por_ies = {str(ies): int(sub["QT_VG_TOTAL"].sum())
                      for ies, sub in capacidade.groupby("CO_IES")}
     vagas_por_ies = {k: v for k, v in vagas_por_ies.items() if v > 0}
@@ -130,7 +148,7 @@ def agregar_uf(presencial, ead_sede, ead_polo):
     financiamento = int(presencial["QT_ING_FIES"].sum() + presencial["QT_ING_PROUNII"].sum()
                         + presencial["QT_ING_PROUNIP"].sum())
 
-    return {
+    dados = {
         "vagas_total": vagas_total,
         "vagas_presencial": vagas_presencial,
         "vagas_ead": vagas_ead,
@@ -161,6 +179,11 @@ def agregar_uf(presencial, ead_sede, ead_polo):
         "CR10": razao_concentracao(vagas_por_ies, 10),
         "_municipios_presencial": sorted(muns_presencial),
     }
+    if com_semi:
+        dados["vagas_semipresencial"] = vagas_semi
+        dados["n_cursos_semipresencial"] = int(semi_sede["QT_CURSO"].sum())
+        dados["matriculas_semipresencial"] = int(semi_polo["QT_MAT"].sum())
+    return dados
 
 
 def agregar_municipios(presencial):
@@ -185,7 +208,19 @@ def agregar_municipios(presencial):
     return sorted(saida, key=lambda m: -m["vagas_total"])
 
 
-def processar_curso(sub, curso, uf_da_ies):
+def separar_sede_polo(linhas, uf_da_ies, rotulo):
+    """Sede (sem UF na linha) → UF da mantenedora; polo → UF do local."""
+    sede = linhas[linhas["SG_UF"].isna()].copy()
+    sede["UF_SEDE"] = sede["CO_IES"].map(uf_da_ies)
+    orfas = int(sede["UF_SEDE"].isna().sum())
+    if orfas:
+        vagas_orfas = int(sede[sede["UF_SEDE"].isna()]["QT_VG_TOTAL"].sum())
+        print(f"  [AVISO] {orfas} linhas de sede {rotulo} sem IES no cadastro "
+              f"({vagas_orfas} vagas não atribuídas a nenhuma UF).")
+    return sede, linhas[linhas["SG_UF"].notna()].copy()
+
+
+def processar_curso(sub, curso, uf_da_ies, ano):
     """Agrega por UF as linhas já filtradas de um curso (match exato no rótulo CINE)."""
     if sub is None or sub.empty:
         print(f"  [AVISO] Nenhum registro para rótulo CINE "
@@ -193,36 +228,34 @@ def processar_curso(sub, curso, uf_da_ies):
         return None, None
 
     presencial = sub[sub["TP_MODALIDADE_ENSINO"] == MOD_PRESENCIAL].copy()
-    ead = sub[sub["TP_MODALIDADE_ENSINO"] == MOD_EAD].copy()
-
-    # Sede EaD (sem UF na linha) → UF da mantenedora, via cadastro de IES.
-    ead_sede = ead[ead["SG_UF"].isna()].copy()
-    ead_sede["UF_SEDE"] = ead_sede["CO_IES"].map(uf_da_ies)
-    orfas = int(ead_sede["UF_SEDE"].isna().sum())
-    if orfas:
-        vagas_orfas = int(ead_sede[ead_sede["UF_SEDE"].isna()]["QT_VG_TOTAL"].sum())
-        print(f"  [AVISO] {orfas} linhas de sede EaD sem IES no cadastro "
-              f"({vagas_orfas} vagas não atribuídas a nenhuma UF).")
-    ead_polo = ead[ead["SG_UF"].notna()].copy()
+    ead_sede, ead_polo = separar_sede_polo(
+        sub[sub["TP_MODALIDADE_ENSINO"] == MOD_EAD], uf_da_ies, "EaD")
+    com_semi = modalidade.tem_semipresencial(ano)
+    semi_sede, semi_polo = separar_sede_polo(
+        sub[sub["TP_MODALIDADE_ENSINO"] == MOD_SEMI], uf_da_ies, "semipresencial")
+    pop_uf, _ = populacao_uf(ano)
 
     ufs, municipios = {}, {}
     for uf in sorted(MUN_TOTAL_UF):
         p = presencial[presencial["SG_UF"] == uf]
         s = ead_sede[ead_sede["UF_SEDE"] == uf]
         pl = ead_polo[ead_polo["SG_UF"] == uf]
-        if p.empty and s.empty and pl.empty:
+        ss = semi_sede[semi_sede["UF_SEDE"] == uf]
+        sp = semi_polo[semi_polo["SG_UF"] == uf]
+        if p.empty and s.empty and pl.empty and ss.empty and sp.empty:
             continue
 
-        dados = agregar_uf(p, s, pl)
+        dados = (agregar_uf(p, s, pl, ss, sp) if com_semi
+                 else agregar_uf(p, s, pl))
         dados.pop("_municipios_presencial")
         mun_total = MUN_TOTAL_UF[uf]
         dados.update({
             "municipios_total": mun_total,
             "municipios_deserto": mun_total - dados["municipios_oferta"],
-            "populacao": POPULACAO_UF[uf],
+            "populacao": pop_uf[uf],
             "regiao": REGIAO_UF[uf],
             "capital": CAPITAIS[uf],
-            "vagas_por_100k": round(100000 * dados["vagas_total"] / POPULACAO_UF[uf], 1),
+            "vagas_por_100k": round(100000 * dados["vagas_total"] / pop_uf[uf], 1),
         })
         ufs[uf] = dados
         municipios[uf] = agregar_municipios(p)
@@ -230,8 +263,10 @@ def processar_curso(sub, curso, uf_da_ies):
     tot = sum(u["vagas_total"] for u in ufs.values())
     pres = sum(u["vagas_presencial"] for u in ufs.values())
     ead_v = sum(u["vagas_ead"] for u in ufs.values())
+    semi_v = sum(u.get("vagas_semipresencial", 0) for u in ufs.values())
     print(f"  {len(sub):>6} registros · {len(ufs)} UFs · "
-          f"{tot:>7} vagas (presencial {pres} + EaD {ead_v})")
+          f"{tot:>7} vagas (presencial {pres} + EaD {ead_v}"
+          + (f" + semipresencial {semi_v})" if com_semi else ")"))
     return ufs, municipios
 
 
@@ -252,13 +287,14 @@ def main():
     print(f"[INFO] {len(uf_da_ies)} IES no cadastro.")
 
     print(f"[INFO] Lendo {args.censo} ...")
-    df = pd.read_csv(args.censo, sep=";", encoding="latin-1", dtype=str,
-                     low_memory=False, usecols=COLUNAS)
+    df = ler_censo(args.censo, COLUNAS)
     for col in COLUNAS:
         if col.startswith("QT_"):
             df[col] = _int(df[col])
     ano_censo = str(df["NU_ANO_CENSO"].iloc[0])
     print(f"[INFO] {len(df)} linhas · Censo {ano_censo}")
+    modalidade.conferir(df, ano_censo)
+    _, ano_pop = populacao_uf(ano_censo)
 
     # Agrupa uma vez só: com centenas de cursos no catálogo, refiltrar o dataframe
     # inteiro por rótulo a cada volta custaria uma varredura de 720 mil linhas por curso.
@@ -267,7 +303,7 @@ def main():
     for i, curso in enumerate(catalogo, 1):
         print(f"\n[CURSO {i}/{len(catalogo)}] {curso['nome']} (CINE: {curso['cine_rotulo']})")
         sub = grupos.get(curso["cine_rotulo"])
-        ufs, municipios = processar_curso(sub, curso, uf_da_ies)
+        ufs, municipios = processar_curso(sub, curso, uf_da_ies, ano_censo)
         if ufs is None:
             continue
 
@@ -280,7 +316,7 @@ def main():
                            .astype(int).to_dict())
 
         with open(destino / "bruto.json", "w", encoding="utf-8") as f:
-            json.dump({"ano_censo": ano_censo, "ufs": ufs,
+            json.dump({"ano_censo": ano_censo, "ano_populacao": ano_pop, "ufs": ufs,
                        "vagas_por_curso": {str(k): int(v)
                                            for k, v in vagas_por_curso.items()}},
                       f, ensure_ascii=False, indent=2)

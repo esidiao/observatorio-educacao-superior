@@ -22,11 +22,23 @@ MUNICIPIOS_BRASIL = 5570
 # Âncoras de regressão: valores conferidos à mão na fonte. Se um refactor mexer
 # na modelagem sem querer, é aqui que aparece — um número plausível porém errado
 # passa despercebido em qualquer outro teste.
-ANCORAS = {
-    "farmacia": {"vagas_total": 417010, "ufs": 27},
-    # Medicina não tem EaD: o curso é presencial por exigência regulatória, e um
-    # valor não-nulo aqui denunciaria contaminação entre camadas do Censo.
-    "medicina": {"vagas_ead": 0, "ufs": 27},
+#
+# Por edição do Censo: a âncora de 2024 não vale para os dados de 2025, e vice-
+# versa. A de Farmácia é conferida também contra o Observatório da Formação
+# Farmacêutica, projeto separado que lê a mesma fonte por outro caminho.
+ANCORAS_POR_EDICAO = {
+    "2024": {
+        "farmacia": {"vagas_total": 417010, "ufs": 27},
+        # Medicina não tem EaD: o curso é presencial por exigência regulatória, e
+        # um valor não-nulo aqui denunciaria contaminação entre camadas do Censo.
+        "medicina": {"vagas_ead": 0, "ufs": 27},
+    },
+    "2025": {
+        # 129.259 presencial + 314.778 EaD + 45.764 semipresencial — o mesmo
+        # total publicado pelo observatório de Farmácia para o Censo 2025.
+        "farmacia": {"vagas_total": 489801, "vagas_semipresencial": 45764, "ufs": 27},
+        "medicina": {"vagas_ead": 0, "vagas_semipresencial": 0, "ufs": 27},
+    },
 }
 
 falhas = []
@@ -93,8 +105,13 @@ def test_curso(curso):
                f"{ctx}: oferta + desertos ≠ total de municípios")
         checar(u["municipios_oferta"] <= u["municipios_total"],
                f"{ctx}: municípios com oferta excede o total da UF")
-        checar(u["vagas_presencial"] + u["vagas_ead"] == u["vagas_total"],
-               f"{ctx}: presencial + EaD ≠ vagas totais")
+        # Semipresencial existe a partir do Censo 2025; antes o campo é ausente.
+        checar(u["vagas_presencial"] + u["vagas_ead"]
+               + (u.get("vagas_semipresencial") or 0) == u["vagas_total"],
+               f"{ctx}: presencial + EaD + semipresencial ≠ vagas totais")
+        checar(("vagas_semipresencial" in u)
+               == (int(dados["metadados"]["versao_censo"]) >= 2025),
+               f"{ctx}: vagas_semipresencial tem de existir a partir de 2025, e só")
         checar(u["vagas_capital"] <= u["vagas_presencial"],
                f"{ctx}: vagas na capital excedem as vagas presenciais")
 
@@ -140,7 +157,13 @@ def test_curso(curso):
 
 def test_ancoras():
     """Valores conferidos na fonte — detectam regressão silenciosa de modelagem."""
-    for slug, esperado in ANCORAS.items():
+    edicao = (carregar_curso("farmacia") or {}).get("metadados", {}).get("versao_censo")
+    ancoras = ANCORAS_POR_EDICAO.get(str(edicao))
+    if not checar(ancoras is not None,
+                  f"sem âncoras de regressão para o Censo {edicao}: confira os "
+                  f"valores na fonte e acrescente em ANCORAS_POR_EDICAO"):
+        return
+    for slug, esperado in ancoras.items():
         dados = carregar_curso(slug)
         if not checar(dados is not None, f"âncora {slug}: nacional.json ausente"):
             continue
@@ -148,7 +171,7 @@ def test_ancoras():
         if "ufs" in esperado:
             checar(len(ufs) == esperado["ufs"],
                    f"âncora {slug}: {len(ufs)} UFs (esperado {esperado['ufs']})")
-        for campo in ("vagas_total", "vagas_ead"):
+        for campo in ("vagas_total", "vagas_ead", "vagas_semipresencial"):
             if campo not in esperado:
                 continue
             obtido = sum(u.get(campo) or 0 for u in ufs.values())
@@ -317,7 +340,7 @@ def main():
         sys.exit(1)
 
     print(f"[PASSOU] Integridade OK em {len(catalogo)} cursos · "
-          f"{len(ANCORAS)} âncoras de regressão conferidas.")
+          f"{sum(len(a) for a in ANCORAS_POR_EDICAO.values())} âncoras de regressão conferidas.")
 
 
 if __name__ == "__main__":

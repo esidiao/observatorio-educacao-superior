@@ -33,6 +33,8 @@ try:
 except ImportError:
     sys.exit("Instale as dependências: pip install -r requirements.txt")
 
+from leitura import ler_censo
+
 REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
 
@@ -130,10 +132,9 @@ def main():
               f"(campos {', '.join(PRESERVADOS)} serão preservados por slug).")
 
     print(f"[INFO] Lendo {args.censo} ...")
-    df = pd.read_csv(args.censo, sep=";", encoding="latin-1", dtype=str, low_memory=False,
-                     usecols=["NO_CINE_ROTULO", "CO_CINE_ROTULO", "NO_CINE_AREA_GERAL",
-                              "NO_CINE_AREA_ESPECIFICA", "TP_GRAU_ACADEMICO",
-                              "QT_VG_TOTAL"])
+    df = ler_censo(args.censo, ["NO_CINE_ROTULO", "CO_CINE_ROTULO", "NO_CINE_AREA_GERAL",
+                                "NO_CINE_AREA_ESPECIFICA", "TP_GRAU_ACADEMICO",
+                                "QT_VG_TOTAL"])
     df["QT_VG_TOTAL"] = pd.to_numeric(df["QT_VG_TOTAL"], errors="coerce").fillna(0)
     # O CO_CINE_ROTULO vem entre aspas literais no CSV do INEP ("0916F01").
     df["CO_CINE_ROTULO"] = df["CO_CINE_ROTULO"].str.strip('"').str.strip()
