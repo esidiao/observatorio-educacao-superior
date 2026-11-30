@@ -64,7 +64,42 @@ SOMAVEIS = [
     "n_ies", "n_cursos_presencial", "n_cursos_ead",
     "matriculas", "matriculas_ead", "ingressos", "concluintes",
     "populacao", "vagas_avaliadas", "n_cursos_avaliados", "concluintes_avaliados",
+    # Censo 2025 em diante; em edições anteriores ficam None (ausentes, não zero).
+    "vagas_semipresencial", "n_cursos_semipresencial", "matriculas_semipresencial",
 ]
+
+# Ano em que o Censo passou a classificar oferta semipresencial (Decreto
+# 12.456/2025). Ver etl/modalidade.py.
+ANO_SEMIPRESENCIAL = 2025
+NOTA_MODALIDADE = (
+    "A partir do Censo {ano} o INEP classifica o formato de oferta pelo Decreto "
+    "12.456/2025, com uma categoria nova: semipresencial. Parte do que era "
+    "presencial ou a distância até {anterior} passou a semipresencial, então as "
+    "vagas presenciais e a distância de {anterior} e {ano} não são estritamente "
+    "comparáveis. O total de vagas soma as três modalidades e continua comparável.")
+
+
+def nota_modalidade(anos):
+    """Nota de não comparabilidade, só quando a série atravessa a mudança."""
+    anos = [int(a) for a in (anos or [])]
+    if not anos or min(anos) >= ANO_SEMIPRESENCIAL or max(anos) < ANO_SEMIPRESENCIAL:
+        return ""
+    texto = NOTA_MODALIDADE.format(ano=ANO_SEMIPRESENCIAL, anterior=ANO_SEMIPRESENCIAL - 1)
+    return Markup('<p class="figura-nota"><strong>Mudança de classificação em '
+                  f'{ANO_SEMIPRESENCIAL}.</strong> ') + texto + Markup("</p>")
+
+
+def nota_semipresencial(versao):
+    """A mesma ressalva, junto dos números de uma edição que já tem a categoria."""
+    if versao is None or int(versao) < ANO_SEMIPRESENCIAL:
+        return ""
+    texto = NOTA_MODALIDADE.format(ano=ANO_SEMIPRESENCIAL, anterior=ANO_SEMIPRESENCIAL - 1)
+    return Markup('<p class="nota-fonte">') + texto + Markup("</p>")
+
+
+def _serie_semi(valores):
+    """Série de semipresencial só se existir em algum ano (antes de 2025 é None)."""
+    return valores if any(v is not None for v in valores) else None
 # Médias ponderadas pela capacidade da UF (não média simples entre UFs).
 PONDERADOS_POR_VAGAS = [
     "ICT", "E", "IAF", "pct_ead", "pct_rede_publica", "HHI", "CR2", "CR10",
@@ -394,6 +429,7 @@ def main():
                           else f"{round(_numero(v)):,}".replace(",", ".")),
         pct=lambda v: (None if _numero(v) is None
                        else f"{_numero(v) * 100:.1f}".replace(".", ",") + "%"),
+        nota_modalidade=nota_modalidade, nota_semipresencial=nota_semipresencial,
     )
 
     with open(DATA / "cursos.json", encoding="utf-8") as f:
@@ -495,14 +531,21 @@ def main():
                 alvo = serie_brasil.setdefault(
                     ano, {"vagas_total": 0, "vagas_presencial": 0,
                           "vagas_ead": 0, "matriculas": 0, "vagas_publicas": 0})
-                for campo in alvo:
+                for campo in [c for c in alvo if c != "vagas_semipresencial"]:
                     alvo[campo] += dados["BR"].get(campo) or 0
+                if "vagas_semipresencial" in dados["BR"]:
+                    alvo["vagas_semipresencial"] = (alvo.get("vagas_semipresencial", 0)
+                                                    + dados["BR"]["vagas_semipresencial"])
                 for sigla, d in (dados.get("ufs") or {}).items():
                     alvo_uf = serie_por_uf.setdefault(sigla, {}).setdefault(
                         ano, {"vagas_total": 0, "vagas_presencial": 0,
                               "vagas_ead": 0, "matriculas": 0, "vagas_publicas": 0})
-                    for campo in alvo_uf:
+                    for campo in [c for c in alvo_uf if c != "vagas_semipresencial"]:
                         alvo_uf[campo] += d.get(campo) or 0
+                    if "vagas_semipresencial" in d:
+                        alvo_uf["vagas_semipresencial"] = (
+                            alvo_uf.get("vagas_semipresencial", 0)
+                            + d["vagas_semipresencial"])
         top_todas_ies = ies_do_curso(instituicoes, c["slug"], limite=None)
         top_ies = top_todas_ies[:10]
 
@@ -755,13 +798,17 @@ def main():
     anos_br = sorted(serie_brasil)
     grafico_modalidade = ""
     if len(anos_br) >= 2:
+        semi_br = _serie_semi([serie_brasil[a].get("vagas_semipresencial")
+                               for a in anos_br])
         grafico_modalidade = Markup(serie_temporal(
             anos_br,
             [{"nome": "Vagas presenciais",
               "valores": [serie_brasil[a]["vagas_presencial"] for a in anos_br]},
              {"nome": "Vagas a distância",
-              "valores": [serie_brasil[a]["vagas_ead"] for a in anos_br]}],
-            titulo="Capacidade presencial e a distância no Brasil",
+              "valores": [serie_brasil[a]["vagas_ead"] for a in anos_br]}]
+            + ([{"nome": "Vagas semipresenciais", "valores": semi_br}] if semi_br else []),
+            titulo=("Capacidade por modalidade no Brasil" if semi_br
+                    else "Capacidade presencial e a distância no Brasil"),
             descricao=("Duas linhas comparando a evolucao das vagas presenciais e "
                        "a distância, somando todos os cursos do catálogo.")))
 
@@ -932,13 +979,18 @@ def main():
         grafico_serie_uf = grafico_rede_uf = ""
         anos_uf = sorted(serie_uf)
         if len(serie_uf) >= 2:
+            semi_uf = _serie_semi([serie_uf[a].get("vagas_semipresencial")
+                                   for a in anos_uf])
             grafico_serie_uf = Markup(serie_temporal(
                 anos_uf,
                 [{"nome": "Vagas presenciais",
                   "valores": [serie_uf[a].get("vagas_presencial") for a in anos_uf]},
                  {"nome": "Vagas a distância",
-                  "valores": [serie_uf[a].get("vagas_ead") for a in anos_uf]}],
-                titulo=f"Capacidade presencial e a distância em {NOME_UF[sigla]}",
+                  "valores": [serie_uf[a].get("vagas_ead") for a in anos_uf]}]
+                + ([{"nome": "Vagas semipresenciais", "valores": semi_uf}]
+                   if semi_uf else []),
+                titulo=(f"Capacidade por modalidade em {NOME_UF[sigla]}" if semi_uf
+                        else f"Capacidade presencial e a distância em {NOME_UF[sigla]}"),
                 descricao=("Vagas de todos os cursos do catálogo no estado, "
                            "por edição do Censo.")))
             if exata:
@@ -1068,7 +1120,10 @@ def main():
                  {"nome": "Matrículas presenciais",
                   "valores": [serie_ies[a].get("matriculas") for a in anos_ies]},
                  {"nome": "Matrículas a distância",
-                  "valores": [serie_ies[a].get("matriculas_ead") for a in anos_ies]}],
+                  "valores": [serie_ies[a].get("matriculas_ead") for a in anos_ies]}]
+                + ([{"nome": "Matrículas semipresenciais", "valores": semi_ies}]
+                   if (semi_ies := _serie_semi([serie_ies[a].get("matriculas_semipresencial")
+                                                for a in anos_ies])) else []),
                 titulo=f"Capacidade e matrículas de {ies['nome']}",
                 descricao="Por edição do Censo da Educação Superior."))
             grafico_cursos_ies = Markup(serie_temporal(
