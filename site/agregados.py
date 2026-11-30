@@ -24,7 +24,9 @@ class Acumulador:
     """Somatórios por UF e por município, alimentados curso a curso."""
 
     SOMAVEIS = ("vagas_total", "vagas_presencial", "vagas_ead", "matriculas",
-                "matriculas_ead", "ingressos", "concluintes")
+                "matriculas_ead", "ingressos", "concluintes",
+                # Censo 2025 em diante; somam 0 nas edições sem a categoria.
+                "vagas_semipresencial", "matriculas_semipresencial")
 
     def __init__(self):
         self.ufs = {}

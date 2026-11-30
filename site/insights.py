@@ -82,7 +82,7 @@ def do_curso(nome, total, ufs, serie=None, top_ies=None):
             verbo = "avançou" if var_ead > 0 else "recuou"
             frases.append(_frase(
                 f"A capacidade a distância {verbo} {_pct(abs(var_ead))} de "
-                f"{primeiro} para {ultimo}."))
+                f"{primeiro} para {ultimo}." + _ressalva_modalidade(primeiro, ultimo)))
         elif not ead_antes and ead_depois >= 1000:
             # Partir do zero não tem variação percentual — tem uma data de início.
             # Dizer "cresceu 28.600%" seria pior que não dizer nada; dizer que não
@@ -155,6 +155,20 @@ def do_curso(nome, total, ufs, serie=None, top_ies=None):
     return frases
 
 
+# A partir do Censo 2025 o INEP classifica o formato de oferta pelo Decreto
+# 12.456/2025, com a categoria nova "semipresencial". Comparar vagas presenciais
+# ou a distância de antes e depois mistura mudança de oferta com mudança de
+# classificação; a frase precisa dizer isso.
+ANO_SEMIPRESENCIAL = 2025
+
+
+def _ressalva_modalidade(ano_ini, ano_fim):
+    if int(ano_ini) < ANO_SEMIPRESENCIAL <= int(ano_fim):
+        return (f" Parte da diferença vem da classificação: em {ANO_SEMIPRESENCIAL} "
+                f"o Censo passou a separar a oferta semipresencial.")
+    return ""
+
+
 def do_brasil(painel, serie_brasil, fluxo_brasil):
     """Leituras do painel executivo nacional."""
     frases = []
@@ -171,8 +185,15 @@ def do_brasil(painel, serie_brasil, fluxo_brasil):
                 f"({_pct(abs(var_ead))} de {'alta' if var_ead > 0 else 'queda'}), "
                 f"enquanto a presencial foi de {_milhar(a['vagas_presencial'])} para "
                 f"{_milhar(b['vagas_presencial'])} "
-                f"({_pct(abs(var_pres))} de {'alta' if var_pres > 0 else 'queda'}).",
+                f"({_pct(abs(var_pres))} de {'alta' if var_pres > 0 else 'queda'})."
+                + _ressalva_modalidade(anos[0], anos[-1]),
                 "atencao"))
+        if b.get("vagas_semipresencial"):
+            frases.append(_frase(
+                f"Em {anos[-1]}, {_milhar(b['vagas_semipresencial'])} vagas são "
+                f"semipresenciais ({_pct(100 * b['vagas_semipresencial'] / b['vagas_total'])} "
+                f"do total), categoria que o Censo não tinha até "
+                f"{ANO_SEMIPRESENCIAL - 1}."))
 
     if fluxo_brasil:
         coortes = sorted(fluxo_brasil)
@@ -574,7 +595,8 @@ def da_instituicao(ies, serie=None):
             frases.append(_frase(
                 f"A instituição não registrava matrícula a distância em {anos[0]} e "
                 f"registra {_milhar(ead1)} em {anos[-1]}"
-                + (f", contra {_milhar(pres1)} presenciais" if pres1 else "") + ".",
+                + (f", contra {_milhar(pres1)} presenciais" if pres1 else "") + "."
+                + _ressalva_modalidade(anos[0], anos[-1]),
                 "atencao"))
         elif ead1 and pres1 and ead1 > pres1:
             frases.append(_frase(

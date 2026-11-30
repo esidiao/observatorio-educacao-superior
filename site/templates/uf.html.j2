@@ -70,9 +70,13 @@
   {{ kpi(fmt1(d.IAF), 'IAF ↑ (0–100)',
         ('ENADE ' ~ meta.ciclo_enade) if d.IAF is not none else 'sem ciclo ENADE',
         'bom' if d.IAF is not none and d.IAF >= 45 else ('critico' if d.IAF is not none and d.IAF < 30 else '')) }}
-  {{ kpi(milhar(d.vagas_total), 'Vagas totais', 'presencial + EaD') }}
+  {{ kpi(milhar(d.vagas_total), 'Vagas totais',
+        'presencial + EaD + semipresencial' if d.vagas_semipresencial is not none else 'presencial + EaD') }}
   {{ kpi(milhar(d.vagas_presencial), 'Vagas presenciais', (d.n_cursos_presencial|string) ~ ' cursos') }}
   {{ kpi(milhar(d.vagas_ead), 'Vagas EaD', 'sede da mantenedora') }}
+  {% if d.vagas_semipresencial is not none %}
+  {{ kpi(milhar(d.vagas_semipresencial), 'Vagas semipresenciais', 'sede da mantenedora') }}
+  {% endif %}
   {{ kpi(d.n_ies, 'Instituições', 'Censo ' ~ meta.versao_censo) }}
   {{ kpi(d.municipios_oferta, 'Municípios c/ oferta', 'só presencial') }}
   {{ kpi(d.municipios_deserto, 'Desertos (de ' ~ d.municipios_total ~ ')', 'sem curso presencial', 'critico') }}

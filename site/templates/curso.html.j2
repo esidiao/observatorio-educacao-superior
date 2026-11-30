@@ -64,6 +64,13 @@
     <div class="kpi-label">Vagas EaD</div>
     <div class="kpi-fonte">na sede da mantenedora</div>
   </div>
+  {% if total.vagas_semipresencial is not none %}
+  <div class="kpi-card">
+    <div class="kpi-valor">{{ "{:,}".format(total.vagas_semipresencial).replace(',','.') }}</div>
+    <div class="kpi-label">Vagas semipresenciais</div>
+    <div class="kpi-fonte">categoria nova no Censo {{ meta.versao_censo }}</div>
+  </div>
+  {% endif %}
   <div class="kpi-card">
     <div class="kpi-valor">{{ total.n_ies }}</div>
     <div class="kpi-label">Instituições</div>
@@ -106,6 +113,7 @@
     só liga anos consecutivos com dado — curso que não existia numa edição tem ponto
     ausente, não zero.
   </p>
+  {{ nota_modalidade(anos_serie) }}
   <p class="figura-nota">
     Três ressalvas de leitura. A diferença de matrículas entre anos
     <strong>não é evasão</strong>: são estoques de anos diferentes, não o

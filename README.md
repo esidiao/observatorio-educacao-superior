@@ -26,6 +26,9 @@ etl/                 Pipeline (Python)
   catalogo.py        Microdados → data/cursos.json (todos os rótulos CINE)
   serie.py           Acumula uma edição do Censo na série histórica por curso
   serie_agregada.py  Idem, por unidade federativa e por instituição
+  censo2025_adaptador.py  Censo 2025+ (sete tabelas) → layout de 2016–2024
+  modalidade.py      Códigos de modalidade, semipresencial e a guarda que aborta
+  leitura.py         Leitura do cadastro de cursos em blocos, com pouca memória
   verificar_novo_censo.py  Pergunta ao INEP se saiu edição mais nova
   populacao_municipal.py   População por município (IBGE, no ano do Censo)
   municipios_ies.py        Instituições e cursos distintos por município
@@ -42,13 +45,13 @@ etl/                 Pipeline (Python)
 data/
   cursos.json        Catálogo gerado (rótulo CINE, área, ciclo ENADE, cobertura)
   cursos/<slug>/     Por curso: bruto, qualidade, cobertura, nacional, serie
-  instituicoes.json  2.561 IES com oferta no catálogo
+  instituicoes.json  2.550 IES com oferta no catálogo
   igc.json           IGC por instituição (fonte e calendário distintos do Censo)
   fluxo.json         Taxas de coorte por UF, 2010–2024
   capes.json         Programas de pós stricto sensu por instituição
-  series/            Série histórica 2016–2024
+  series/            Série histórica 2016–2025
     ufs.json         27 UFs + Brasil, por edição do Censo
-    ies.json         3.368 instituições, por edição do Censo
+    ies.json         3.440 instituições, por edição do Censo
   populacao_municipios.json  População dos municípios (IBGE, ano do Censo)
   municipios_ies.json        Contagem exata de IES e cursos por município
   geo/               Malha do IBGE: fronteiras de UF, centroides municipais
@@ -91,8 +94,30 @@ python etl/qualidade.py --cpc caminho/CPC_2023.xlsx
 python etl/consolidar.py
 ```
 
+#### Censo 2025 em diante (layout novo do INEP)
+
+O INEP trocou, a partir da edição 2025, os dois arquivos acima por sete tabelas
+(`ces2025_microdados_tabela_{curso,ies,aluno,docente,...}.csv`), com colunas
+renomeadas, sem as linhas de polo EaD na tabela de cursos e sem o corpo docente
+no cadastro de IES. O zip também mudou de nome: `microdados_censo_educacao_superior_2025.zip`
+(sem o "da"). Em vez de reescrever o ETL, um adaptador reconstrói os dois
+arquivos de sempre e **aborta** se a tradução não fechar com a fonte:
+
+```bash
+python etl/censo2025_adaptador.py --origem caminho/dados --saida caminho/legado --todos
+# gera caminho/legado/MICRODADOS_CADASTRO_CURSOS_2025.CSV e MICRODADOS_ED_SUP_IES_2025.CSV
+```
+
+Daí em diante o pipeline é o mesmo, com esses dois arquivos — e mais
+`etl/serie.py` e `etl/serie_agregada.py`, que acrescentam 2025 às séries. O
+adaptador lê a `tabela_aluno` (815 MB) em blocos, só com as contagens que o ETL
+usa: ~80 s e ~400 MB de memória. Armadilhas da fonte tratadas e testadas em
+`tests/test_censo2025_adaptador.py`: separador de milhar dentro da célula
+(`"9.731"`), células suprimidas (`-`, ficam vazias, nunca zero) e a modalidade
+nova **3 = semipresencial** (Decreto 12.456/2025; ver `etl/modalidade.py`).
+
 O primeiro passo reescreve `data/cursos.json` com **todos** os rótulos CINE que
-existem no Censo — hoje 353. Os campos de curadoria humana (`cobertura` e um
+existem no Censo — hoje 357 (Censo 2025). Os campos de curadoria humana (`cobertura` e um
 `enade_ano` declarado à mão) são preservados por slug a cada regeração.
 
 ### Portão de qualidade e testes
@@ -102,6 +127,8 @@ python etl/indices.py --autoteste
 python tests/test_validacao.py
 python tests/test_catalogo.py
 python tests/test_seguranca.py
+python tests/test_censo2025_adaptador.py
+python tests/test_vigia_censo.py
 python tests/test_site_gerado.py   # depois de gerar o site
 python tests/test_viewport.py      # idem; exige requirements-dev.txt
 ```
@@ -195,6 +222,19 @@ separado.
 
 Por isso **"municípios com oferta" conta apenas oferta presencial**. Um polo EaD não equivale a
 um campus, e fundir os dois num único número inflaria a leitura de cobertura territorial.
+
+### Semipresencial (Censo 2025 em diante)
+
+A partir de 2025, `TP_MODALIDADE_ENSINO` passou a ser o *formato de oferta* do Decreto
+12.456/2025, com a categoria nova **3 = semipresencial** (em 2016–2024 só existiram 1 e 2,
+conferido edição a edição). O semipresencial tem a mesma estrutura de sede e polo da EaD e
+ganha campos próprios — `vagas_semipresencial`, `n_cursos_semipresencial`,
+`matriculas_semipresencial`. `vagas_total` soma as três modalidades; `pct_ead` continua sendo
+só a EaD. Todo script que separa modalidades aborta se aparecer um código desconhecido.
+
+Antes de 2025 esses campos ficam **ausentes**, não zero. E as vagas presenciais e a distância
+de 2024 e 2025 **não são estritamente comparáveis** — parte de cada uma virou semipresencial —,
+o que o site diz em toda série e leitura automática que atravessa a mudança.
 
 ## Fontes
 
@@ -353,7 +393,7 @@ contrário:
 
 - `estados.html` e `uf/<UF>.html` — o que existe no estado somando os 353 cursos;
 - `municipio/<UF>-<slug>.html` — os 1.119 municípios com oferta presencial;
-- `instituicoes.html` e `instituicao/<código>.html` — as 2.561 IES;
+- `instituicoes.html` e `instituicao/<código>.html` — as 2.550 IES;
 - `rankings.html` — 12 listas, cada uma declarando por qual campo ordena.
 
 Três coisas **não somam** entre cursos e são tratadas à parte: número de IES e de
@@ -502,7 +542,7 @@ O caso da USP torna isso visível: sem IGC publicado, e com 259 programas de pó
 
 A home abre com o sistema de educação superior em números — capacidade, alcance
 territorial, modalidade e trajetória — mais duas séries: presencial contra EaD
-(2016–2024) e evasão contra conclusão por coorte (2010–2024).
+(2016–2025) e evasão contra conclusão por coorte (2010–2024).
 
 O total nacional de fluxo **não é a média das UFs**: é ponderado pelos estudantes
 de cada uma, e por isso vem do arquivo do Brasil publicado pelo INEP, não de um
@@ -640,7 +680,7 @@ slide ou relatório. A barra de exportação some na impressão.
 ## Redes: pública contra privada
 
 `redes.html` transforma em análise o recorte que antes só existia como filtro:
-série de capacidade por rede (2016–2024), retrato atual em onze indicadores,
+série de capacidade por rede (2016–2025), retrato atual em onze indicadores,
 quebra por categoria administrativa e por organização acadêmica, e mapa da
 participação pública por UF.
 
