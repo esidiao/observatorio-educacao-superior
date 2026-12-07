@@ -88,6 +88,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Goiatuba",
+    "slug": "GOIATUBA",
+    "cod_ibge": "5209101",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Itumbiara",
     "slug": "ITUMBIARA",
     "cod_ibge": "5211503",

@@ -53,7 +53,7 @@ REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
 
 COLUNAS = [
-    "NU_ANO_CENSO", "SG_UF", "NO_MUNICIPIO", "CO_IES", "NO_CINE_ROTULO",
+    "NU_ANO_CENSO", "SG_UF", "CO_MUNICIPIO", "CO_IES", "NO_CINE_ROTULO",
     "TP_MODALIDADE_ENSINO", "TP_REDE", "QT_VG_TOTAL", "QT_CURSO",
     "QT_ING", "QT_MAT", "QT_CONC",
 ]
@@ -89,7 +89,7 @@ def agregar(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
         "concluintes": int(presencial["QT_CONC"].sum()),
         "n_ies": len(ies),
         "municipios_oferta": presencial.loc[presencial["ATIVO"],
-                                            "NO_MUNICIPIO"].dropna().nunique(),
+                                            "CO_MUNICIPIO"].dropna().nunique(),
         "vagas_publicas": int(
             capacidade[capacidade["TP_REDE"] == REDE_PUBLICA]["QT_VG_TOTAL"].sum()),
     }
@@ -181,7 +181,7 @@ def main():
                 oferta = pd.concat([presencial, ead_sede, semi_sede])
                 brasil["n_ies"] = int(oferta.loc[oferta["ATIVO"], "CO_IES"].nunique())
                 brasil["municipios_oferta"] = int(
-                    presencial.loc[presencial["ATIVO"], "NO_MUNICIPIO"].dropna().nunique())
+                    presencial.loc[presencial["ATIVO"], "CO_MUNICIPIO"].dropna().nunique())
                 serie[ano] = {"BR": brasil, "ufs": por_uf}
                 escritos += 1
 

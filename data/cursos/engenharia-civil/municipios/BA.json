@@ -240,5 +240,16 @@
     "concluintes": 3,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Queimadas",
+    "slug": "QUEIMADAS",
+    "cod_ibge": "2925808",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

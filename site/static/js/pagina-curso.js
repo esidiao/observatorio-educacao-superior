@@ -4,7 +4,7 @@
  * bloco com type não-executável não depende de 'unsafe-inline' na CSP.
  */
 (function () {
-  var COLUNAS = ['vagas_total', 'vagas_presencial', 'vagas_ead', 'pct_ead',
+  var COLUNAS = ['vagas_total', 'vagas_presencial', 'vagas_ead', 'vagas_semipresencial', 'pct_ead',
                  'municipios_oferta', 'municipios_deserto', 'ead_polos_municipios',
                  'n_ies', 'ICT', 'E', 'IAF', 'vagas_por_100k'];
 

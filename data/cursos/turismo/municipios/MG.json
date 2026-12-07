@@ -53,5 +53,16 @@
     "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Carangola",
+    "slug": "CARANGOLA",
+    "cod_ibge": "3113305",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

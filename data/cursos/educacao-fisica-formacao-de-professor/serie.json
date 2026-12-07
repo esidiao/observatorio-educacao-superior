@@ -25,7 +25,7 @@
     "ingressos": 43144,
     "concluintes": 21116,
     "n_ies": 496,
-    "municipios_oferta": 408,
+    "municipios_oferta": 409,
     "vagas_publicas": 12562
    },
    "ufs": {
@@ -365,7 +365,7 @@
     "ingressos": 34768,
     "concluintes": 21835,
     "n_ies": 512,
-    "municipios_oferta": 412,
+    "municipios_oferta": 413,
     "vagas_publicas": 13454
    },
    "ufs": {
@@ -705,7 +705,7 @@
     "ingressos": 28700,
     "concluintes": 20379,
     "n_ies": 527,
-    "municipios_oferta": 418,
+    "municipios_oferta": 420,
     "vagas_publicas": 13170
    },
    "ufs": {
@@ -1045,7 +1045,7 @@
     "ingressos": 25589,
     "concluintes": 16213,
     "n_ies": 540,
-    "municipios_oferta": 410,
+    "municipios_oferta": 412,
     "vagas_publicas": 12884
    },
    "ufs": {
@@ -1385,7 +1385,7 @@
     "ingressos": 17621,
     "concluintes": 11899,
     "n_ies": 542,
-    "municipios_oferta": 398,
+    "municipios_oferta": 400,
     "vagas_publicas": 13277
    },
    "ufs": {
@@ -1725,7 +1725,7 @@
     "ingressos": 11847,
     "concluintes": 10187,
     "n_ies": 540,
-    "municipios_oferta": 386,
+    "municipios_oferta": 387,
     "vagas_publicas": 12217
    },
    "ufs": {
@@ -2065,7 +2065,7 @@
     "ingressos": 10790,
     "concluintes": 8412,
     "n_ies": 528,
-    "municipios_oferta": 371,
+    "municipios_oferta": 372,
     "vagas_publicas": 10478
    },
    "ufs": {
@@ -2405,7 +2405,7 @@
     "ingressos": 10792,
     "concluintes": 6912,
     "n_ies": 515,
-    "municipios_oferta": 351,
+    "municipios_oferta": 353,
     "vagas_publicas": 10654
    },
    "ufs": {
@@ -2745,7 +2745,7 @@
     "ingressos": 9237,
     "concluintes": 5208,
     "n_ies": 489,
-    "municipios_oferta": 326,
+    "municipios_oferta": 328,
     "vagas_publicas": 14377
    },
    "ufs": {
@@ -3085,7 +3085,7 @@
     "ingressos": 10457,
     "concluintes": 5545,
     "n_ies": 385,
-    "municipios_oferta": 310,
+    "municipios_oferta": 312,
     "vagas_publicas": 7550,
     "vagas_semipresencial": 36693,
     "matriculas_semipresencial": 1182,

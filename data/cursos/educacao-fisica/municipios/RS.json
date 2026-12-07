@@ -229,5 +229,16 @@
     "concluintes": 18,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Gravataí",
+    "slug": "GRAVATAI",
+    "cod_ibge": "4309209",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

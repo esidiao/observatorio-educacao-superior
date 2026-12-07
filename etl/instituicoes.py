@@ -39,7 +39,7 @@ REPO = Path(__file__).parent.parent
 DATA = REPO / "data"
 
 COLUNAS_CURSOS = [
-    "SG_UF", "NO_MUNICIPIO", "CO_IES", "NO_CINE_ROTULO", "TP_MODALIDADE_ENSINO",
+    "SG_UF", "CO_MUNICIPIO", "CO_IES", "NO_CINE_ROTULO", "TP_MODALIDADE_ENSINO",
     "QT_VG_TOTAL", "QT_CURSO", "QT_MAT", "QT_ING", "QT_CONC",
 ]
 COLUNAS_IES = [
@@ -179,8 +179,9 @@ def main():
             "n_cursos_catalogo": len(oferta),
             "ufs": sorted(presencial.loc[presencial["ATIVO"],
                                          "SG_UF"].dropna().unique().tolist()),
+            # Pelo código: pelo nome, homônimos de estados diferentes contavam uma vez.
             "municipios": int(presencial.loc[presencial["ATIVO"],
-                                             "NO_MUNICIPIO"].dropna().nunique()),
+                                             "CO_MUNICIPIO"].dropna().nunique()),
             "oferta": oferta,
         }
 

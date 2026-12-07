@@ -154,6 +154,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Cianorte",
+    "slug": "CIANORTE",
+    "cod_ibge": "4105508",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Guaíra",
     "slug": "GUAIRA",
     "cod_ibge": "4108809",

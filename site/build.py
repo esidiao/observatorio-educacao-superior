@@ -842,7 +842,7 @@ def main():
         "matriculas": agregado["matriculas"],
         "cursos": agregado["n_cursos"],
         "ies": len(instituicoes),
-        "municipios": len(acumulado.municipios),
+        "municipios": sum(1 for m in acumulado.municipios.values() if m["n_cursos"]),
         "pct_ead": pct_ead_br,
         "evasao": fluxo_br[sorted(fluxo_br)[-1]].get("evasao") if fluxo_br else None,
         "conclusao": next(
@@ -1361,6 +1361,8 @@ def main():
               soma(privadas, "vagas_presencial")),
         linha("Vagas a distância", soma(publicas, "vagas_ead"),
               soma(privadas, "vagas_ead")),
+        linha("Vagas semipresenciais", soma(publicas, "vagas_semipresencial"),
+              soma(privadas, "vagas_semipresencial")),
         linha("Docentes", soma(publicas, "docentes"), soma(privadas, "docentes")),
         linha("% Doutores (média entre IES)", media([i.get("pct_doutores") for i in publicas]),
               media([i.get("pct_doutores") for i in privadas]), "%", 1),
@@ -1458,12 +1460,12 @@ def main():
         alvo = por_regiao.setdefault(nome, {
             "nome": nome, "ufs": [],
             "vagas_total": 0, "vagas_presencial": 0, "vagas_ead": 0,
-            "matriculas": 0, "n_ies": 0, "municipios_oferta": 0,
+            "vagas_semipresencial": 0, "matriculas": 0, "n_ies": 0, "municipios_oferta": 0,
             "municipios_total": 0, "populacao": 0,
         })
         alvo["ufs"].append(sigla)
-        for campo in ("vagas_total", "vagas_presencial", "vagas_ead", "matriculas",
-                      "n_ies", "municipios_oferta", "municipios_total", "populacao"):
+        for campo in ("vagas_total", "vagas_presencial", "vagas_ead",
+                      "vagas_semipresencial", "matriculas", "n_ies", "municipios_oferta", "municipios_total", "populacao"):
             alvo[campo] += u.get(campo) or 0
 
     for r in por_regiao.values():
@@ -1549,6 +1551,7 @@ def main():
         {"k": "vagas_total", "rotulo": "Vagas"},
         {"k": "vagas_presencial", "rotulo": "Vagas presenciais"},
         {"k": "vagas_ead", "rotulo": "Vagas EaD"},
+        {"k": "vagas_semipresencial", "rotulo": "Vagas semipresenciais"},
         {"k": "matriculas", "rotulo": "Matrículas presenciais"},
         {"k": "n_ies", "rotulo": "Instituições"},
         {"k": "municipios_oferta", "rotulo": "Municípios com oferta"},
@@ -1592,6 +1595,7 @@ def main():
         {"k": "vagas", "rotulo": "Vagas"},
         {"k": "vagas_presencial", "rotulo": "Vagas presenciais"},
         {"k": "vagas_ead", "rotulo": "Vagas EaD"},
+        {"k": "vagas_semipresencial", "rotulo": "Vagas semipresenciais"},
         {"k": "n_cursos_catalogo", "rotulo": "Cursos acompanhados"},
         {"k": "municipios", "rotulo": "Municípios com oferta"},
         {"k": "docentes", "rotulo": "Docentes"},

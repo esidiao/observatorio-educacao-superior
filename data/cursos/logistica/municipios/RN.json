@@ -11,6 +11,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Natal",
+    "slug": "NATAL",
+    "cod_ibge": "2408102",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "São Gonçalo do Amarante",
     "slug": "SAO_GONCALO_DO_AMARANTE",
     "cod_ibge": "2412005",

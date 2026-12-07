@@ -18,7 +18,7 @@ const GLOSSARIO = [
     oque:'Municípios sem nenhum curso presencial deste curso. Quanto maior, menor o acesso local à formação.',
     escala:'municípios', dir:'menor', fonte:'Censo INEP' },
   { key:'ead_polos_municipios', sigla:'Municípios c/ polo EaD', nome:'Alcance territorial da EaD', cat:'Território',
-    oque:'Municípios da UF que recebem oferta a distância via polo. Mostra a penetração real no território, que a contagem de vagas na sede da mantenedora esconde.',
+    oque:'Municípios da UF que recebem oferta a distância via polo. Mostra a penetração real no território, que a contagem de vagas na sede da mantenedora esconde. De 2025 em diante contam os polos com aluno.',
     escala:'municípios', dir:'contextual', fonte:'Censo INEP' },
   { key:'mun_ead_only', sigla:'Municípios só EaD', nome:'Municípios atendidos apenas por EaD', cat:'Território',
     oque:'Municípios com polo EaD e nenhum curso presencial. Onde a formação existe somente a distância.',
@@ -75,8 +75,8 @@ const GLOSSARIO = [
     escala:'estudantes', dir:'contextual', fonte:'INEP / CPC' },
 
   // ── Capacidade ────────────────────────────────────────────────────────────
-  { key:'vagas_total', sigla:'Vagas totais', nome:'Capacidade total (presencial + EaD)', cat:'Capacidade',
-    oque:'Soma das vagas anuais presenciais e a distância. As vagas EaD são atribuídas à UF-sede da mantenedora, conforme registro do Censo.',
+  { key:'vagas_total', sigla:'Vagas totais', nome:'Capacidade total (presencial + EaD + semipresencial)', cat:'Capacidade',
+    oque:'Soma das vagas anuais presenciais, a distância e, de 2025 em diante, semipresenciais. As vagas EaD e semipresenciais são atribuídas à UF-sede da mantenedora, conforme registro do Censo.',
     escala:'vagas/ano', dir:'contextual', fonte:'Censo INEP' },
   { key:'vagas_presencial', sigla:'Vagas presenciais', nome:'Vagas presenciais', cat:'Capacidade',
     oque:'Vagas anuais em cursos presenciais em funcionamento na UF.',

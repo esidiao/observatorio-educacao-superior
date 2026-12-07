@@ -418,11 +418,33 @@
     "n_ies": 1
   },
   {
+    "nome": "Biguaçu",
+    "slug": "BIGUACU",
+    "cod_ibge": "4202305",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Braço do Norte",
     "slug": "BRACO_DO_NORTE",
     "cod_ibge": "4202800",
     "vagas_total": 0,
     "matriculas": 1,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Guaramirim",
+    "slug": "GUARAMIRIM",
+    "cod_ibge": "4206504",
+    "vagas_total": 0,
+    "matriculas": 0,
     "ingressos": 0,
     "concluintes": 0,
     "n_cursos": 1,

@@ -132,6 +132,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Colíder",
+    "slug": "COLIDER",
+    "cod_ibge": "5103205",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Diamantino",
     "slug": "DIAMANTINO",
     "cod_ibge": "5103502",

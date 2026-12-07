@@ -25,7 +25,7 @@
     "ingressos": 255128,
     "concluintes": 107742,
     "n_ies": 908,
-    "municipios_oferta": 516,
+    "municipios_oferta": 518,
     "vagas_publicas": 23646
    },
    "ufs": {
@@ -365,7 +365,7 @@
     "ingressos": 265492,
     "concluintes": 113713,
     "n_ies": 923,
-    "municipios_oferta": 525,
+    "municipios_oferta": 527,
     "vagas_publicas": 22335
    },
    "ufs": {
@@ -705,7 +705,7 @@
     "ingressos": 252138,
     "concluintes": 126109,
     "n_ies": 1010,
-    "municipios_oferta": 556,
+    "municipios_oferta": 558,
     "vagas_publicas": 22917
    },
    "ufs": {
@@ -1045,7 +1045,7 @@
     "ingressos": 254867,
     "concluintes": 121195,
     "n_ies": 1234,
-    "municipios_oferta": 619,
+    "municipios_oferta": 621,
     "vagas_publicas": 22886
    },
    "ufs": {
@@ -1385,7 +1385,7 @@
     "ingressos": 221611,
     "concluintes": 124438,
     "n_ies": 1252,
-    "municipios_oferta": 634,
+    "municipios_oferta": 636,
     "vagas_publicas": 26822
    },
    "ufs": {
@@ -1725,7 +1725,7 @@
     "ingressos": 195952,
     "concluintes": 115239,
     "n_ies": 1333,
-    "municipios_oferta": 650,
+    "municipios_oferta": 653,
     "vagas_publicas": 22768
    },
    "ufs": {
@@ -2065,7 +2065,7 @@
     "ingressos": 223531,
     "concluintes": 111937,
     "n_ies": 1407,
-    "municipios_oferta": 671,
+    "municipios_oferta": 674,
     "vagas_publicas": 27461
    },
    "ufs": {
@@ -2405,7 +2405,7 @@
     "ingressos": 222969,
     "concluintes": 111525,
     "n_ies": 1434,
-    "municipios_oferta": 679,
+    "municipios_oferta": 682,
     "vagas_publicas": 25715
    },
    "ufs": {
@@ -2745,7 +2745,7 @@
     "ingressos": 225029,
     "concluintes": 98326,
     "n_ies": 1448,
-    "municipios_oferta": 692,
+    "municipios_oferta": 695,
     "vagas_publicas": 25687
    },
    "ufs": {
@@ -3085,7 +3085,7 @@
     "ingressos": 232376,
     "concluintes": 80534,
     "n_ies": 1435,
-    "municipios_oferta": 696,
+    "municipios_oferta": 699,
     "vagas_publicas": 25994,
     "vagas_semipresencial": 0,
     "matriculas_semipresencial": 0,

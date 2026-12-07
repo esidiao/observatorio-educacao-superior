@@ -52,7 +52,8 @@ class Acumulador:
             alvo[campo] += dados.get(campo) or 0
         # Conjuntos, não somas: IES e município se repetem entre cursos.
         alvo["_ies"].update(ies_codigos)
-        alvo["_municipios"].update(m["nome"] for m in municipios)
+        # Município listado só por ter aluno de curso em extinção não é oferta.
+        alvo["_municipios"].update(m["nome"] for m in municipios if m.get("n_cursos"))
         alvo["municipios_total"] = dados.get("municipios_total")
         alvo["populacao"] = dados.get("populacao")
 

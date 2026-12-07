@@ -62,7 +62,7 @@ DATA = REPO / "data"
 DESTINO = DATA / "series"
 
 COLUNAS = [
-    "NU_ANO_CENSO", "SG_UF", "NO_MUNICIPIO", "CO_IES", "NO_CINE_ROTULO",
+    "NU_ANO_CENSO", "SG_UF", "CO_MUNICIPIO", "CO_IES", "NO_CINE_ROTULO",
     "TP_MODALIDADE_ENSINO", "TP_REDE", "QT_VG_TOTAL", "QT_CURSO",
     "QT_ING", "QT_MAT", "QT_CONC",
 ]
@@ -109,8 +109,9 @@ def agregar_territorio(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo
         # município e por turno, e contá-las diria "cursos" para significar
         # "ofertas".
         "n_cursos": int(capacidade.loc[capacidade["ATIVO"], "NO_CINE_ROTULO"].nunique()),
+        # Pelo código: pelo nome, homônimos de estados diferentes contavam uma vez.
         "municipios_oferta": int(presencial.loc[presencial["ATIVO"],
-                                                "NO_MUNICIPIO"].dropna().nunique()),
+                                                "CO_MUNICIPIO"].dropna().nunique()),
         "vagas_publicas": _int(
             capacidade[capacidade["TP_REDE"] == REDE_PUBLICA]["QT_VG_TOTAL"]),
     }, semi_sede, semi_polo, presencial, ead_sede)
@@ -129,8 +130,9 @@ def agregar_instituicao(presencial, ead_sede, ead_polo, semi_sede=None, semi_pol
         "ingressos": _int(presencial["QT_ING"]),
         "concluintes": _int(presencial["QT_CONC"]),
         "n_cursos": int(capacidade.loc[capacidade["ATIVO"], "NO_CINE_ROTULO"].nunique()),
+        # Pelo código: pelo nome, homônimos de estados diferentes contavam uma vez.
         "municipios_oferta": int(presencial.loc[presencial["ATIVO"],
-                                                "NO_MUNICIPIO"].dropna().nunique()),
+                                                "CO_MUNICIPIO"].dropna().nunique()),
     }, semi_sede, semi_polo, presencial, ead_sede)
 
 

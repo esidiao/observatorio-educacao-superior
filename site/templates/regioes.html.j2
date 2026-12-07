@@ -60,7 +60,7 @@
     <thead>
       <tr>
         <th scope="col">Região</th><th scope="col">Vagas</th>
-        <th scope="col">Presenciais</th><th scope="col">EaD</th>
+        <th scope="col">Presenciais</th><th scope="col">EaD</th><th scope="col">Semipresenciais</th>
         <th scope="col">Matrículas</th><th scope="col">IES</th>
         <th scope="col">Municípios atendidos</th><th scope="col">Cobertura</th>
         <th scope="col">Vagas / 100 mil hab.</th><th scope="col">Presenciais / 100 mil hab.</th>
@@ -73,6 +73,7 @@
         <td>{{ milhar(r.vagas_total) }}</td>
         <td>{{ milhar(r.vagas_presencial) }}</td>
         <td>{{ milhar(r.vagas_ead) }}</td>
+        <td>{{ milhar(r.vagas_semipresencial) }}</td>
         <td>{{ milhar(r.matriculas) }}</td>
         <td>{{ milhar(r.n_ies) }}</td>
         <td>{{ milhar(r.municipios_oferta) }} de {{ milhar(r.municipios_total) }}</td>
