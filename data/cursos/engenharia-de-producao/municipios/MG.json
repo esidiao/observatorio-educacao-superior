@@ -7,8 +7,8 @@
     "matriculas": 1525,
     "ingressos": 354,
     "concluintes": 304,
-    "n_cursos": 20,
-    "n_ies": 12
+    "n_cursos": 16,
+    "n_ies": 11
   },
   {
     "nome": "Itabira",
@@ -18,8 +18,8 @@
     "matriculas": 312,
     "ingressos": 92,
     "concluintes": 40,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "João Monlevade",
@@ -348,8 +348,8 @@
     "matriculas": 101,
     "ingressos": 31,
     "concluintes": 21,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Abaeté",
@@ -392,8 +392,8 @@
     "matriculas": 61,
     "ingressos": 21,
     "concluintes": 10,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Vespasiano",

@@ -73,8 +73,8 @@
     "matriculas": 340,
     "ingressos": 114,
     "concluintes": 44,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Primavera do Leste",
@@ -95,8 +95,8 @@
     "matriculas": 300,
     "ingressos": 96,
     "concluintes": 48,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Nova Mutum",

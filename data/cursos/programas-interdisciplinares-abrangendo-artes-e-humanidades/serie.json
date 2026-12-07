@@ -11,7 +11,8 @@
   "municipios_oferta",
   "vagas_publicas",
   "vagas_semipresencial",
-  "matriculas_semipresencial"
+  "matriculas_semipresencial",
+  "vagas_em_extincao"
  ],
  "anos": {
   "2016": {
@@ -936,10 +937,11 @@
     "ingressos": 1086,
     "concluintes": 441,
     "n_ies": 13,
-    "municipios_oferta": 17,
+    "municipios_oferta": 16,
     "vagas_publicas": 2654,
     "vagas_semipresencial": 0,
-    "matriculas_semipresencial": 0
+    "matriculas_semipresencial": 0,
+    "vagas_em_extincao": 0
    },
    "ufs": {
     "BA": {
@@ -954,7 +956,8 @@
      "municipios_oferta": 6,
      "vagas_publicas": 1518,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "CE": {
      "vagas_total": 420,
@@ -968,7 +971,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 420,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "MG": {
      "vagas_total": 789,
@@ -982,7 +986,8 @@
      "municipios_oferta": 2,
      "vagas_publicas": 445,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PB": {
      "vagas_total": 79,
@@ -996,7 +1001,8 @@
      "municipios_oferta": 2,
      "vagas_publicas": 79,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PR": {
      "vagas_total": 144,
@@ -1010,7 +1016,8 @@
      "municipios_oferta": 2,
      "vagas_publicas": 72,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "RS": {
      "vagas_total": 95,
@@ -1021,10 +1028,11 @@
      "ingressos": 7,
      "concluintes": 4,
      "n_ies": 1,
-     "municipios_oferta": 2,
+     "municipios_oferta": 1,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "SP": {
      "vagas_total": 126,
@@ -1038,7 +1046,8 @@
      "municipios_oferta": 2,
      "vagas_publicas": 120,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     }
    }
   }

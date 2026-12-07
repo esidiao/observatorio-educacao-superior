@@ -3,12 +3,12 @@
     "nome": "Cuiabá",
     "slug": "CUIABA",
     "cod_ibge": "5103403",
-    "vagas_total": 494,
+    "vagas_total": 434,
     "matriculas": 424,
     "ingressos": 181,
     "concluintes": 62,
-    "n_cursos": 5,
-    "n_ies": 5
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Várzea Grande",
@@ -51,8 +51,8 @@
     "matriculas": 73,
     "ingressos": 40,
     "concluintes": 15,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Barra do Garças",
@@ -117,7 +117,7 @@
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

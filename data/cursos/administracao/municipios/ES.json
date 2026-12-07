@@ -3,12 +3,12 @@
     "nome": "Vitória",
     "slug": "VITORIA",
     "cod_ibge": "3205309",
-    "vagas_total": 2357,
+    "vagas_total": 2147,
     "matriculas": 1323,
     "ingressos": 532,
     "concluintes": 191,
-    "n_cursos": 8,
-    "n_ies": 7
+    "n_cursos": 7,
+    "n_ies": 6
   },
   {
     "nome": "Vila Velha",
@@ -29,8 +29,8 @@
     "matriculas": 216,
     "ingressos": 86,
     "concluintes": 41,
-    "n_cursos": 5,
-    "n_ies": 5
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Colatina",

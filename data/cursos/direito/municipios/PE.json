@@ -3,12 +3,12 @@
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 7950,
+    "vagas_total": 7800,
     "matriculas": 11723,
     "ingressos": 3865,
     "concluintes": 1454,
-    "n_cursos": 22,
-    "n_ies": 20
+    "n_cursos": 21,
+    "n_ies": 19
   },
   {
     "nome": "Caruaru",
@@ -99,17 +99,6 @@
     "n_ies": 2
   },
   {
-    "nome": "Vitória de Santo Antão",
-    "slug": "VITORIA_DE_SANTO_ANTAO",
-    "cod_ibge": "2616407",
-    "vagas_total": 478,
-    "matriculas": 552,
-    "ingressos": 70,
-    "concluintes": 125,
-    "n_cursos": 4,
-    "n_ies": 4
-  },
-  {
     "nome": "Jaboatão dos Guararapes",
     "slug": "JABOATAO_DOS_GUARARAPES",
     "cod_ibge": "2607901",
@@ -119,6 +108,17 @@
     "concluintes": 54,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Vitória de Santo Antão",
+    "slug": "VITORIA_DE_SANTO_ANTAO",
+    "cod_ibge": "2616407",
+    "vagas_total": 413,
+    "matriculas": 552,
+    "ingressos": 70,
+    "concluintes": 125,
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Carpina",

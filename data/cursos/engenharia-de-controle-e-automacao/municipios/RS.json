@@ -3,12 +3,12 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 281,
+    "vagas_total": 159,
     "matriculas": 300,
     "ingressos": 70,
     "concluintes": 25,
-    "n_cursos": 4,
-    "n_ies": 4
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "São Leopoldo",
@@ -110,28 +110,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Lajeado",
-    "slug": "LAJEADO",
-    "cod_ibge": "4311403",
-    "vagas_total": 2,
-    "matriculas": 10,
-    "ingressos": 2,
-    "concluintes": 10,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Santa Cruz do Sul",
-    "slug": "SANTA_CRUZ_DO_SUL",
-    "cod_ibge": "4316808",
-    "vagas_total": 1,
-    "matriculas": 10,
-    "ingressos": 0,
-    "concluintes": 6,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Canoas",
     "slug": "CANOAS",
     "cod_ibge": "4304606",
@@ -141,5 +119,27 @@
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Lajeado",
+    "slug": "LAJEADO",
+    "cod_ibge": "4311403",
+    "vagas_total": 0,
+    "matriculas": 10,
+    "ingressos": 2,
+    "concluintes": 10,
+    "n_cursos": 0,
+    "n_ies": 0
+  },
+  {
+    "nome": "Santa Cruz do Sul",
+    "slug": "SANTA_CRUZ_DO_SUL",
+    "cod_ibge": "4316808",
+    "vagas_total": 0,
+    "matriculas": 10,
+    "ingressos": 0,
+    "concluintes": 6,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

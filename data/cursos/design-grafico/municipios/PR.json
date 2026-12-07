@@ -1,25 +1,14 @@
 [
   {
-    "nome": "Maringá",
-    "slug": "MARINGA",
-    "cod_ibge": "4115200",
-    "vagas_total": 370,
-    "matriculas": 64,
-    "ingressos": 33,
-    "concluintes": 28,
-    "n_cursos": 2,
-    "n_ies": 1
-  },
-  {
     "nome": "Curitiba",
     "slug": "CURITIBA",
     "cod_ibge": "4106902",
-    "vagas_total": 279,
+    "vagas_total": 277,
     "matriculas": 669,
     "ingressos": 175,
     "concluintes": 115,
-    "n_cursos": 5,
-    "n_ies": 5
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Londrina",
@@ -42,6 +31,17 @@
     "concluintes": 58,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Maringá",
+    "slug": "MARINGA",
+    "cod_ibge": "4115200",
+    "vagas_total": 170,
+    "matriculas": 64,
+    "ingressos": 33,
+    "concluintes": 28,
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Toledo",

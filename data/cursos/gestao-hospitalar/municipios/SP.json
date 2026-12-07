@@ -3,23 +3,12 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 655,
+    "vagas_total": 515,
     "matriculas": 100,
     "ingressos": 45,
     "concluintes": 32,
-    "n_cursos": 10,
-    "n_ies": 10
-  },
-  {
-    "nome": "Jacareí",
-    "slug": "JACAREI",
-    "cod_ibge": "3524402",
-    "vagas_total": 350,
-    "matriculas": 0,
-    "ingressos": 1,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 8,
+    "n_ies": 8
   },
   {
     "nome": "Bauru",

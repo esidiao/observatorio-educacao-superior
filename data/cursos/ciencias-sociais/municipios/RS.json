@@ -1,16 +1,5 @@
 [
   {
-    "nome": "Porto Alegre",
-    "slug": "PORTO_ALEGRE",
-    "cod_ibge": "4314902",
-    "vagas_total": 174,
-    "matriculas": 355,
-    "ingressos": 62,
-    "concluintes": 35,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
     "nome": "Santa Maria",
     "slug": "SANTA_MARIA",
     "cod_ibge": "4316907",
@@ -29,6 +18,17 @@
     "matriculas": 105,
     "ingressos": 60,
     "concluintes": 11,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Porto Alegre",
+    "slug": "PORTO_ALEGRE",
+    "cod_ibge": "4314902",
+    "vagas_total": 113,
+    "matriculas": 355,
+    "ingressos": 62,
+    "concluintes": 35,
     "n_cursos": 1,
     "n_ies": 1
   }

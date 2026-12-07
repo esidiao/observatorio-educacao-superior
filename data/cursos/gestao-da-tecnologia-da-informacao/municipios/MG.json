@@ -36,12 +36,12 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 16,
+    "vagas_total": 14,
     "matriculas": 49,
     "ingressos": 16,
     "concluintes": 24,
-    "n_cursos": 4,
-    "n_ies": 2
+    "n_cursos": 3,
+    "n_ies": 1
   },
   {
     "nome": "Betim",

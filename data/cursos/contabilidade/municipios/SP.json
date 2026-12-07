@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 14414,
+    "vagas_total": 14184,
     "matriculas": 9153,
     "ingressos": 3594,
     "concluintes": 1519,
-    "n_cursos": 73,
+    "n_cursos": 71,
     "n_ies": 37
   },
   {
@@ -18,7 +18,7 @@
     "matriculas": 713,
     "ingressos": 277,
     "concluintes": 161,
-    "n_cursos": 8,
+    "n_cursos": 7,
     "n_ies": 7
   },
   {
@@ -69,12 +69,12 @@
     "nome": "São José dos Campos",
     "slug": "SAO_JOSE_DOS_CAMPOS",
     "cod_ibge": "3549904",
-    "vagas_total": 866,
+    "vagas_total": 649,
     "matriculas": 181,
     "ingressos": 110,
     "concluintes": 25,
-    "n_cursos": 8,
-    "n_ies": 8
+    "n_cursos": 7,
+    "n_ies": 7
   },
   {
     "nome": "Osasco",
@@ -583,17 +583,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Itanhaém",
-    "slug": "ITANHAEM",
-    "cod_ibge": "3522109",
-    "vagas_total": 100,
-    "matriculas": 10,
-    "ingressos": 10,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Monte Aprazível",
     "slug": "MONTE_APRAZIVEL",
     "cod_ibge": "3531407",
@@ -1043,6 +1032,17 @@
     "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Itanhaém",
+    "slug": "ITANHAEM",
+    "cod_ibge": "3522109",
+    "vagas_total": 0,
+    "matriculas": 10,
+    "ingressos": 10,
+    "concluintes": 0,
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Lins",

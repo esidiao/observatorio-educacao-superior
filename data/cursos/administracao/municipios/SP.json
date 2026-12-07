@@ -3,12 +3,12 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 34402,
+    "vagas_total": 34153,
     "matriculas": 26365,
     "ingressos": 9430,
     "concluintes": 4587,
-    "n_cursos": 99,
-    "n_ies": 62
+    "n_cursos": 98,
+    "n_ies": 61
   },
   {
     "nome": "Campinas",
@@ -315,8 +315,8 @@
     "matriculas": 373,
     "ingressos": 220,
     "concluintes": 76,
-    "n_cursos": 4,
-    "n_ies": 4
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Araraquara",
@@ -909,8 +909,8 @@
     "matriculas": 217,
     "ingressos": 97,
     "concluintes": 36,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Leme",
@@ -1045,17 +1045,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Peruíbe",
-    "slug": "PERUIBE",
-    "cod_ibge": "3537602",
-    "vagas_total": 100,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Adamantina",
     "slug": "ADAMANTINA",
     "cod_ibge": "3500105",
@@ -1118,8 +1107,8 @@
     "matriculas": 104,
     "ingressos": 43,
     "concluintes": 15,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Nova Odessa",

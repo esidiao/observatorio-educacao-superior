@@ -3,23 +3,12 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 3765,
+    "vagas_total": 2765,
     "matriculas": 2212,
     "ingressos": 541,
     "concluintes": 274,
-    "n_cursos": 12,
-    "n_ies": 10
-  },
-  {
-    "nome": "Cabo Frio",
-    "slug": "CABO_FRIO",
-    "cod_ibge": "3300704",
-    "vagas_total": 480,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 9,
+    "n_ies": 9
   },
   {
     "nome": "São Gonçalo",

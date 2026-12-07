@@ -7,7 +7,7 @@
     "matriculas": 213,
     "ingressos": 80,
     "concluintes": 40,
-    "n_cursos": 3,
+    "n_cursos": 2,
     "n_ies": 2
   },
   {
@@ -95,7 +95,7 @@
     "matriculas": 2,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

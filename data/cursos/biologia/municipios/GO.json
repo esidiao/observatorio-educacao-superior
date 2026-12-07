@@ -1,16 +1,5 @@
 [
   {
-    "nome": "Trindade",
-    "slug": "TRINDADE",
-    "cod_ibge": "5221403",
-    "vagas_total": 487,
-    "matriculas": 8,
-    "ingressos": 15,
-    "concluintes": 6,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Goiânia",
     "slug": "GOIANIA",
     "cod_ibge": "5208707",
@@ -64,5 +53,16 @@
     "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Trindade",
+    "slug": "TRINDADE",
+    "cod_ibge": "5221403",
+    "vagas_total": 0,
+    "matriculas": 8,
+    "ingressos": 15,
+    "concluintes": 6,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

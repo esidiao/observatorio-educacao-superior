@@ -7,7 +7,7 @@
     "matriculas": 1241,
     "ingressos": 410,
     "concluintes": 159,
-    "n_cursos": 13,
+    "n_cursos": 12,
     "n_ies": 9
   },
   {
@@ -29,7 +29,7 @@
     "matriculas": 364,
     "ingressos": 166,
     "concluintes": 58,
-    "n_cursos": 4,
+    "n_cursos": 3,
     "n_ies": 3
   },
   {
@@ -84,8 +84,8 @@
     "matriculas": 209,
     "ingressos": 103,
     "concluintes": 8,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Passo Fundo",

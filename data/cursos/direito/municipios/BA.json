@@ -194,8 +194,8 @@
     "matriculas": 816,
     "ingressos": 275,
     "concluintes": 86,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Conceição do Coité",
@@ -403,7 +403,7 @@
     "matriculas": 76,
     "ingressos": 0,
     "concluintes": 21,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

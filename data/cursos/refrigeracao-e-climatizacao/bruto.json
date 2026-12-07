@@ -3,18 +3,18 @@
   "ano_populacao": 2025,
   "ufs": {
     "PR": {
-      "vagas_total": 700,
+      "vagas_total": 350,
       "vagas_presencial": 0,
-      "vagas_ead": 350,
+      "vagas_ead": 0,
       "vagas_capital": 0,
-      "pct_ead": 50.0,
+      "pct_ead": 0.0,
       "n_cursos_presencial": 0,
-      "n_cursos_ead": 1,
+      "n_cursos_ead": 0,
       "n_ies": 1,
       "municipios_oferta": 0,
-      "ead_polos_municipios": 1,
-      "ead_polos_registros": 1,
-      "mun_ead_only": 1,
+      "ead_polos_municipios": 0,
+      "ead_polos_registros": 0,
+      "mun_ead_only": 0,
       "ingressos": 0,
       "matriculas": 0,
       "matriculas_ead": 223,
@@ -32,12 +32,15 @@
       "vagas_semipresencial": 350,
       "n_cursos_semipresencial": 1,
       "matriculas_semipresencial": 154,
+      "vagas_em_extincao": 350,
+      "n_cursos_em_extincao": 1,
+      "ead_polos_municipios_em_extincao": 1,
       "municipios_total": 399,
       "municipios_deserto": 399,
       "populacao": 11890517,
       "regiao": "Sul",
       "capital": "Curitiba",
-      "vagas_por_100k": 5.9
+      "vagas_por_100k": 2.9
     },
     "SP": {
       "vagas_total": 338,
@@ -69,6 +72,9 @@
       "vagas_semipresencial": 0,
       "n_cursos_semipresencial": 0,
       "matriculas_semipresencial": 0,
+      "vagas_em_extincao": 0,
+      "n_cursos_em_extincao": 0,
+      "ead_polos_municipios_em_extincao": 0,
       "municipios_total": 645,
       "municipios_deserto": 644,
       "populacao": 46081801,
@@ -79,7 +85,7 @@
   },
   "vagas_por_curso": {
     "1309586": 258,
-    "1455011": 350,
+    "1455011": 0,
     "1698139": 80,
     "1702846": 350
   }

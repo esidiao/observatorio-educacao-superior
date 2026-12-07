@@ -7,7 +7,7 @@
     "matriculas": 1544,
     "ingressos": 262,
     "concluintes": 172,
-    "n_cursos": 16,
+    "n_cursos": 14,
     "n_ies": 10
   },
   {
@@ -183,8 +183,8 @@
     "matriculas": 61,
     "ingressos": 2,
     "concluintes": 32,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Valença",
@@ -205,7 +205,7 @@
     "matriculas": 3,
     "ingressos": 0,
     "concluintes": 3,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

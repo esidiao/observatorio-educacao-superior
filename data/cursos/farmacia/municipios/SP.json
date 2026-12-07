@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 11023,
+    "vagas_total": 10793,
     "matriculas": 11830,
     "ingressos": 4019,
     "concluintes": 2174,
-    "n_cursos": 40,
+    "n_cursos": 38,
     "n_ies": 19
   },
   {
@@ -62,8 +62,8 @@
     "matriculas": 893,
     "ingressos": 237,
     "concluintes": 131,
-    "n_cursos": 6,
-    "n_ies": 5
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Santos",
@@ -249,8 +249,8 @@
     "matriculas": 384,
     "ingressos": 109,
     "concluintes": 40,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Caraguatatuba",

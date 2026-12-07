@@ -89,7 +89,7 @@
       }
     },
     "BA": {
-      "vagas_avaliadas": 6564,
+      "vagas_avaliadas": 6447,
       "concluintes_avaliados": 553,
       "n_cursos_avaliados": 32,
       "ENADE": 2.42,
@@ -275,7 +275,7 @@
       }
     },
     "MG": {
-      "vagas_avaliadas": 6504,
+      "vagas_avaliadas": 5855,
       "concluintes_avaliados": 1951,
       "n_cursos_avaliados": 67,
       "ENADE": 2.8,
@@ -316,7 +316,7 @@
       }
     },
     "MS": {
-      "vagas_avaliadas": 3423,
+      "vagas_avaliadas": 409,
       "concluintes_avaliados": 90,
       "n_cursos_avaliados": 5,
       "ENADE": 2.14,
@@ -444,7 +444,7 @@
       }
     },
     "PE": {
-      "vagas_avaliadas": 6691,
+      "vagas_avaliadas": 4570,
       "concluintes_avaliados": 497,
       "n_cursos_avaliados": 16,
       "ENADE": 2.64,
@@ -514,7 +514,7 @@
       }
     },
     "PR": {
-      "vagas_avaliadas": 10816,
+      "vagas_avaliadas": 2918,
       "concluintes_avaliados": 1968,
       "n_cursos_avaliados": 40,
       "ENADE": 2.47,
@@ -555,7 +555,7 @@
       }
     },
     "RJ": {
-      "vagas_avaliadas": 37640,
+      "vagas_avaliadas": 12251,
       "concluintes_avaliados": 1453,
       "n_cursos_avaliados": 45,
       "ENADE": 2.64,
@@ -596,7 +596,7 @@
       }
     },
     "RN": {
-      "vagas_avaliadas": 218,
+      "vagas_avaliadas": 177,
       "concluintes_avaliados": 102,
       "n_cursos_avaliados": 6,
       "ENADE": 2.81,
@@ -666,7 +666,7 @@
       }
     },
     "RS": {
-      "vagas_avaliadas": 4792,
+      "vagas_avaliadas": 4650,
       "concluintes_avaliados": 1032,
       "n_cursos_avaliados": 46,
       "ENADE": 2.64,
@@ -707,7 +707,7 @@
       }
     },
     "SC": {
-      "vagas_avaliadas": 3858,
+      "vagas_avaliadas": 2842,
       "concluintes_avaliados": 805,
       "n_cursos_avaliados": 38,
       "ENADE": 2.58,
@@ -777,7 +777,7 @@
       }
     },
     "SP": {
-      "vagas_avaliadas": 22684,
+      "vagas_avaliadas": 14303,
       "concluintes_avaliados": 3888,
       "n_cursos_avaliados": 124,
       "ENADE": 2.17,

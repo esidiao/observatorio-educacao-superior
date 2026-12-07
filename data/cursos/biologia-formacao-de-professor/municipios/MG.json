@@ -14,12 +14,12 @@
     "nome": "Uberaba",
     "slug": "UBERABA",
     "cod_ibge": "3170107",
-    "vagas_total": 192,
+    "vagas_total": 181,
     "matriculas": 246,
     "ingressos": 86,
     "concluintes": 41,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Uberlândia",
@@ -47,12 +47,12 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 151,
+    "vagas_total": 139,
     "matriculas": 773,
     "ingressos": 45,
     "concluintes": 129,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Machado",

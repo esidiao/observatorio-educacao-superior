@@ -14,12 +14,12 @@
     "nome": "Porto Velho",
     "slug": "PORTO_VELHO",
     "cod_ibge": "1100205",
-    "vagas_total": 641,
+    "vagas_total": 591,
     "matriculas": 555,
     "ingressos": 186,
     "concluintes": 64,
-    "n_cursos": 7,
-    "n_ies": 7
+    "n_cursos": 6,
+    "n_ies": 6
   },
   {
     "nome": "Ji-Paraná",

@@ -1,16 +1,5 @@
 [
   {
-    "nome": "São Luís",
-    "slug": "SAO_LUIS",
-    "cod_ibge": "2111300",
-    "vagas_total": 290,
-    "matriculas": 218,
-    "ingressos": 87,
-    "concluintes": 36,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
     "nome": "Balsas",
     "slug": "BALSAS",
     "cod_ibge": "2101400",
@@ -18,6 +7,17 @@
     "matriculas": 17,
     "ingressos": 0,
     "concluintes": 7,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "São Luís",
+    "slug": "SAO_LUIS",
+    "cod_ibge": "2111300",
+    "vagas_total": 90,
+    "matriculas": 218,
+    "ingressos": 87,
+    "concluintes": 36,
     "n_cursos": 1,
     "n_ies": 1
   }

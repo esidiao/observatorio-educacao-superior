@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 40621,
+    "vagas_total": 40461,
     "matriculas": 53845,
     "ingressos": 17695,
     "concluintes": 7296,
-    "n_cursos": 86,
+    "n_cursos": 85,
     "n_ies": 47
   },
   {
@@ -341,17 +341,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Itapetininga",
-    "slug": "ITAPETININGA",
-    "cod_ibge": "3522307",
-    "vagas_total": 500,
-    "matriculas": 572,
-    "ingressos": 248,
-    "concluintes": 60,
-    "n_cursos": 4,
-    "n_ies": 4
-  },
-  {
     "nome": "Americana",
     "slug": "AMERICANA",
     "cod_ibge": "3501608",
@@ -491,6 +480,17 @@
     "matriculas": 504,
     "ingressos": 207,
     "concluintes": 70,
+    "n_cursos": 3,
+    "n_ies": 3
+  },
+  {
+    "nome": "Itapetininga",
+    "slug": "ITAPETININGA",
+    "cod_ibge": "3522307",
+    "vagas_total": 335,
+    "matriculas": 572,
+    "ingressos": 248,
+    "concluintes": 60,
     "n_cursos": 3,
     "n_ies": 3
   },

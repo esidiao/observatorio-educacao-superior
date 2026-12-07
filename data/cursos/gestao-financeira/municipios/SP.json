@@ -3,12 +3,12 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 6347,
+    "vagas_total": 6245,
     "matriculas": 1890,
     "ingressos": 1109,
     "concluintes": 651,
-    "n_cursos": 39,
-    "n_ies": 25
+    "n_cursos": 35,
+    "n_ies": 24
   },
   {
     "nome": "Carapicuíba",
@@ -40,8 +40,8 @@
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Mogi das Cruzes",

@@ -7,7 +7,7 @@
     "matriculas": 4858,
     "ingressos": 1511,
     "concluintes": 863,
-    "n_cursos": 25,
+    "n_cursos": 24,
     "n_ies": 23
   },
   {
@@ -18,7 +18,7 @@
     "matriculas": 1173,
     "ingressos": 450,
     "concluintes": 313,
-    "n_cursos": 8,
+    "n_cursos": 7,
     "n_ies": 6
   },
   {
@@ -86,17 +86,6 @@
     "concluintes": 142,
     "n_cursos": 7,
     "n_ies": 6
-  },
-  {
-    "nome": "Pato Branco",
-    "slug": "PATO_BRANCO",
-    "cod_ibge": "4118501",
-    "vagas_total": 437,
-    "matriculas": 235,
-    "ingressos": 76,
-    "concluintes": 46,
-    "n_cursos": 3,
-    "n_ies": 3
   },
   {
     "nome": "Cornélio Procópio",
@@ -205,6 +194,17 @@
     "matriculas": 200,
     "ingressos": 34,
     "concluintes": 66,
+    "n_cursos": 2,
+    "n_ies": 2
+  },
+  {
+    "nome": "Pato Branco",
+    "slug": "PATO_BRANCO",
+    "cod_ibge": "4118501",
+    "vagas_total": 217,
+    "matriculas": 235,
+    "ingressos": 76,
+    "concluintes": 46,
     "n_cursos": 2,
     "n_ies": 2
   },

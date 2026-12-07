@@ -36,12 +36,12 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 153,
+    "vagas_total": 152,
     "matriculas": 154,
     "ingressos": 41,
     "concluintes": 11,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Capão do Leão",

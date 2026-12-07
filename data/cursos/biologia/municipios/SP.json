@@ -3,12 +3,12 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 2529,
+    "vagas_total": 2179,
     "matriculas": 2497,
     "ingressos": 1059,
     "concluintes": 465,
-    "n_cursos": 18,
-    "n_ies": 12
+    "n_cursos": 15,
+    "n_ies": 10
   },
   {
     "nome": "Santo André",
@@ -172,7 +172,7 @@
     "matriculas": 123,
     "ingressos": 38,
     "concluintes": 60,
-    "n_cursos": 4,
+    "n_cursos": 3,
     "n_ies": 3
   },
   {

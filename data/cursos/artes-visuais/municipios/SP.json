@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 688,
+    "vagas_total": 687,
     "matriculas": 1112,
     "ingressos": 386,
     "concluintes": 161,
-    "n_cursos": 8,
+    "n_cursos": 5,
     "n_ies": 5
   },
   {

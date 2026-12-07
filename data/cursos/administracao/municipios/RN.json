@@ -3,11 +3,11 @@
     "nome": "Natal",
     "slug": "NATAL",
     "cod_ibge": "2408102",
-    "vagas_total": 4113,
+    "vagas_total": 4106,
     "matriculas": 1636,
     "ingressos": 494,
     "concluintes": 296,
-    "n_cursos": 12,
+    "n_cursos": 10,
     "n_ies": 8
   },
   {

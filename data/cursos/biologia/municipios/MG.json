@@ -3,12 +3,12 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 162,
+    "vagas_total": 150,
     "matriculas": 681,
     "ingressos": 102,
     "concluintes": 162,
-    "n_cursos": 5,
-    "n_ies": 5
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Montes Claros",

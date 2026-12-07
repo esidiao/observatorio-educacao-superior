@@ -7,7 +7,7 @@
     "matriculas": 1021,
     "ingressos": 247,
     "concluintes": 118,
-    "n_cursos": 10,
+    "n_cursos": 9,
     "n_ies": 9
   },
   {
@@ -31,17 +31,6 @@
     "concluintes": 29,
     "n_cursos": 2,
     "n_ies": 2
-  },
-  {
-    "nome": "Bento Gonçalves",
-    "slug": "BENTO_GONCALVES",
-    "cod_ibge": "4302105",
-    "vagas_total": 243,
-    "matriculas": 144,
-    "ingressos": 44,
-    "concluintes": 22,
-    "n_cursos": 4,
-    "n_ies": 4
   },
   {
     "nome": "Novo Hamburgo",
@@ -97,6 +86,17 @@
     "concluintes": 22,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Bento Gonçalves",
+    "slug": "BENTO_GONCALVES",
+    "cod_ibge": "4302105",
+    "vagas_total": 173,
+    "matriculas": 144,
+    "ingressos": 44,
+    "concluintes": 22,
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Santa Cruz do Sul",
@@ -185,17 +185,6 @@
     "concluintes": 16,
     "n_cursos": 2,
     "n_ies": 2
-  },
-  {
-    "nome": "Osório",
-    "slug": "OSORIO",
-    "cod_ibge": "4313508",
-    "vagas_total": 101,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
   },
   {
     "nome": "Garibaldi",
@@ -447,8 +436,8 @@
     "matriculas": 2,
     "ingressos": 0,
     "concluintes": 2,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Santiago",
@@ -469,7 +458,7 @@
     "matriculas": 5,
     "ingressos": 0,
     "concluintes": 3,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

@@ -1,16 +1,5 @@
 [
   {
-    "nome": "São Luís",
-    "slug": "SAO_LUIS",
-    "cod_ibge": "2111300",
-    "vagas_total": 540,
-    "matriculas": 354,
-    "ingressos": 75,
-    "concluintes": 58,
-    "n_cursos": 3,
-    "n_ies": 3
-  },
-  {
     "nome": "Imperatriz",
     "slug": "IMPERATRIZ",
     "cod_ibge": "2105302",
@@ -20,5 +9,16 @@
     "concluintes": 40,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "São Luís",
+    "slug": "SAO_LUIS",
+    "cod_ibge": "2111300",
+    "vagas_total": 140,
+    "matriculas": 354,
+    "ingressos": 75,
+    "concluintes": 58,
+    "n_cursos": 2,
+    "n_ies": 2
   }
 ]

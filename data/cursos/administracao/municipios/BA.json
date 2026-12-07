@@ -29,8 +29,8 @@
     "matriculas": 1268,
     "ingressos": 426,
     "concluintes": 95,
-    "n_cursos": 6,
-    "n_ies": 6
+    "n_cursos": 5,
+    "n_ies": 5
   },
   {
     "nome": "Valença",
@@ -146,11 +146,11 @@
     "nome": "Lauro de Freitas",
     "slug": "LAURO_DE_FREITAS",
     "cod_ibge": "2919207",
-    "vagas_total": 170,
+    "vagas_total": 164,
     "matriculas": 342,
     "ingressos": 166,
     "concluintes": 18,
-    "n_cursos": 5,
+    "n_cursos": 2,
     "n_ies": 2
   },
   {
@@ -293,8 +293,8 @@
     "matriculas": 22,
     "ingressos": 8,
     "concluintes": 8,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Irará",
@@ -326,8 +326,8 @@
     "matriculas": 84,
     "ingressos": 15,
     "concluintes": 29,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Ipiaú",

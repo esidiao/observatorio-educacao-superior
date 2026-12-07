@@ -3,12 +3,12 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 1410,
+    "vagas_total": 940,
     "matriculas": 382,
     "ingressos": 170,
     "concluintes": 141,
-    "n_cursos": 14,
-    "n_ies": 9
+    "n_cursos": 12,
+    "n_ies": 8
   },
   {
     "nome": "Taboão da Serra",

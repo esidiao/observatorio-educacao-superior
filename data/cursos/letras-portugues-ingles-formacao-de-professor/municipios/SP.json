@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 1025,
+    "vagas_total": 795,
     "matriculas": 868,
     "ingressos": 325,
     "concluintes": 235,
-    "n_cursos": 11,
+    "n_cursos": 10,
     "n_ies": 10
   },
   {
@@ -31,17 +31,6 @@
     "concluintes": 19,
     "n_cursos": 3,
     "n_ies": 3
-  },
-  {
-    "nome": "Presidente Prudente",
-    "slug": "PRESIDENTE_PRUDENTE",
-    "cod_ibge": "3541406",
-    "vagas_total": 160,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
   },
   {
     "nome": "Franca",

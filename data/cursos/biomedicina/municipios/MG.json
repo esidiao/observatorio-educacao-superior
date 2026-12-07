@@ -44,17 +44,6 @@
     "n_ies": 3
   },
   {
-    "nome": "Nova Lima",
-    "slug": "NOVA_LIMA",
-    "cod_ibge": "3144805",
-    "vagas_total": 400,
-    "matriculas": 55,
-    "ingressos": 3,
-    "concluintes": 19,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Barbacena",
     "slug": "BARBACENA",
     "cod_ibge": "3105608",
@@ -405,5 +394,16 @@
     "concluintes": 30,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Nova Lima",
+    "slug": "NOVA_LIMA",
+    "cod_ibge": "3144805",
+    "vagas_total": 0,
+    "matriculas": 55,
+    "ingressos": 3,
+    "concluintes": 19,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

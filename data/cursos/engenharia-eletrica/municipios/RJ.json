@@ -7,8 +7,8 @@
     "matriculas": 2699,
     "ingressos": 617,
     "concluintes": 309,
-    "n_cursos": 16,
-    "n_ies": 12
+    "n_cursos": 15,
+    "n_ies": 11
   },
   {
     "nome": "Campos dos Goytacazes",
@@ -47,12 +47,12 @@
     "nome": "Volta Redonda",
     "slug": "VOLTA_REDONDA",
     "cod_ibge": "3306305",
-    "vagas_total": 241,
+    "vagas_total": 221,
     "matriculas": 200,
     "ingressos": 76,
     "concluintes": 22,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Petrópolis",

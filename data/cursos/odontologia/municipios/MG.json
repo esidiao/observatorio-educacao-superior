@@ -3,12 +3,12 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 4260,
+    "vagas_total": 4140,
     "matriculas": 5028,
     "ingressos": 1453,
     "concluintes": 788,
-    "n_cursos": 18,
-    "n_ies": 15
+    "n_cursos": 16,
+    "n_ies": 14
   },
   {
     "nome": "Juiz de Fora",

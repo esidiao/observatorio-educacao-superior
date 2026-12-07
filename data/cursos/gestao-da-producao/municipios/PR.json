@@ -22,17 +22,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Curitiba",
-    "slug": "CURITIBA",
-    "cod_ibge": "4106902",
-    "vagas_total": 50,
-    "matriculas": 18,
-    "ingressos": 0,
-    "concluintes": 7,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Loanda",
     "slug": "LOANDA",
     "cod_ibge": "4113502",
@@ -42,5 +31,16 @@
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Curitiba",
+    "slug": "CURITIBA",
+    "cod_ibge": "4106902",
+    "vagas_total": 0,
+    "matriculas": 18,
+    "ingressos": 0,
+    "concluintes": 7,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

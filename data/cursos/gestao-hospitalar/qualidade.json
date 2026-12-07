@@ -2,7 +2,7 @@
   "ciclo_enade": 2023,
   "ufs": {
     "AL": {
-      "vagas_avaliadas": 294,
+      "vagas_avaliadas": 0,
       "concluintes_avaliados": 89,
       "n_cursos_avaliados": 1,
       "ENADE": 1.65,
@@ -31,7 +31,7 @@
       }
     },
     "BA": {
-      "vagas_avaliadas": 30,
+      "vagas_avaliadas": 0,
       "concluintes_avaliados": 13,
       "n_cursos_avaliados": 1,
       "ENADE": 2.79,
@@ -60,7 +60,7 @@
       }
     },
     "CE": {
-      "vagas_avaliadas": 155,
+      "vagas_avaliadas": 0,
       "concluintes_avaliados": 11,
       "n_cursos_avaliados": 2,
       "ENADE": 1.86,
@@ -101,7 +101,7 @@
       }
     },
     "DF": {
-      "vagas_avaliadas": 1083,
+      "vagas_avaliadas": 150,
       "concluintes_avaliados": 21,
       "n_cursos_avaliados": 2,
       "ENADE": 1.93,
@@ -171,7 +171,7 @@
       }
     },
     "GO": {
-      "vagas_avaliadas": 517,
+      "vagas_avaliadas": 5,
       "concluintes_avaliados": 14,
       "n_cursos_avaliados": 3,
       "ENADE": 2.66,
@@ -241,7 +241,7 @@
       }
     },
     "MG": {
-      "vagas_avaliadas": 1109,
+      "vagas_avaliadas": 437,
       "concluintes_avaliados": 24,
       "n_cursos_avaliados": 5,
       "ENADE": 2.22,
@@ -282,7 +282,7 @@
       }
     },
     "MS": {
-      "vagas_avaliadas": 1003,
+      "vagas_avaliadas": 0,
       "concluintes_avaliados": 11,
       "n_cursos_avaliados": 1,
       "ENADE": 1.96,
@@ -311,7 +311,7 @@
       }
     },
     "MT": {
-      "vagas_avaliadas": 260,
+      "vagas_avaliadas": 0,
       "concluintes_avaliados": 0,
       "n_cursos_avaliados": 1,
       "ENADE": null,
@@ -340,7 +340,7 @@
       }
     },
     "PA": {
-      "vagas_avaliadas": 8959,
+      "vagas_avaliadas": 100,
       "concluintes_avaliados": 37,
       "n_cursos_avaliados": 3,
       "ENADE": 2.92,
@@ -381,7 +381,7 @@
       }
     },
     "PE": {
-      "vagas_avaliadas": 13531,
+      "vagas_avaliadas": 0,
       "concluintes_avaliados": 51,
       "n_cursos_avaliados": 4,
       "ENADE": 1.72,
@@ -410,7 +410,7 @@
       }
     },
     "PR": {
-      "vagas_avaliadas": 13633,
+      "vagas_avaliadas": 649,
       "concluintes_avaliados": 861,
       "n_cursos_avaliados": 13,
       "ENADE": 1.75,
@@ -451,7 +451,7 @@
       }
     },
     "RJ": {
-      "vagas_avaliadas": 15516,
+      "vagas_avaliadas": 0,
       "concluintes_avaliados": 158,
       "n_cursos_avaliados": 4,
       "ENADE": 2.15,
@@ -480,7 +480,7 @@
       }
     },
     "RN": {
-      "vagas_avaliadas": 119,
+      "vagas_avaliadas": 98,
       "concluintes_avaliados": 67,
       "n_cursos_avaliados": 2,
       "ENADE": 3.73,
@@ -550,7 +550,7 @@
       }
     },
     "RS": {
-      "vagas_avaliadas": 586,
+      "vagas_avaliadas": 50,
       "concluintes_avaliados": 25,
       "n_cursos_avaliados": 7,
       "ENADE": 3.23,
@@ -591,7 +591,7 @@
       }
     },
     "SC": {
-      "vagas_avaliadas": 12673,
+      "vagas_avaliadas": 115,
       "concluintes_avaliados": 220,
       "n_cursos_avaliados": 3,
       "ENADE": 2.42,
@@ -632,7 +632,7 @@
       }
     },
     "SP": {
-      "vagas_avaliadas": 112836,
+      "vagas_avaliadas": 186,
       "concluintes_avaliados": 563,
       "n_cursos_avaliados": 29,
       "ENADE": 1.97,

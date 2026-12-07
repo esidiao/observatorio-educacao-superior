@@ -7,7 +7,7 @@
     "matriculas": 15566,
     "ingressos": 7160,
     "concluintes": 2228,
-    "n_cursos": 52,
+    "n_cursos": 51,
     "n_ies": 25
   },
   {
@@ -414,8 +414,8 @@
     "matriculas": 292,
     "ingressos": 118,
     "concluintes": 38,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Itapeva",

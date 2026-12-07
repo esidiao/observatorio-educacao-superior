@@ -3,12 +3,12 @@
     "nome": "Goiânia",
     "slug": "GOIANIA",
     "cod_ibge": "5208707",
-    "vagas_total": 860,
+    "vagas_total": 745,
     "matriculas": 868,
     "ingressos": 215,
     "concluintes": 173,
-    "n_cursos": 8,
-    "n_ies": 7
+    "n_cursos": 7,
+    "n_ies": 6
   },
   {
     "nome": "Anápolis",

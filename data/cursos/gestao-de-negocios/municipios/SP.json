@@ -7,8 +7,8 @@
     "matriculas": 1322,
     "ingressos": 663,
     "concluintes": 364,
-    "n_cursos": 20,
-    "n_ies": 18
+    "n_cursos": 19,
+    "n_ies": 17
   },
   {
     "nome": "Piracicaba",
@@ -217,17 +217,6 @@
     "ingressos": 127,
     "concluintes": 0,
     "n_cursos": 2,
-    "n_ies": 1
-  },
-  {
-    "nome": "Santana de Parnaíba",
-    "slug": "SANTANA_DE_PARNAIBA",
-    "cod_ibge": "3547304",
-    "vagas_total": 117,
-    "matriculas": 0,
-    "ingressos": 4,
-    "concluintes": 0,
-    "n_cursos": 1,
     "n_ies": 1
   },
   {

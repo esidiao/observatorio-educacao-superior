@@ -7,8 +7,8 @@
     "matriculas": 865,
     "ingressos": 273,
     "concluintes": 147,
-    "n_cursos": 7,
-    "n_ies": 7
+    "n_cursos": 6,
+    "n_ies": 6
   },
   {
     "nome": "Itabuna",
@@ -29,8 +29,8 @@
     "matriculas": 78,
     "ingressos": 33,
     "concluintes": 16,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Porto Seguro",

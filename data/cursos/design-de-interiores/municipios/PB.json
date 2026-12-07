@@ -3,12 +3,12 @@
     "nome": "João Pessoa",
     "slug": "JOAO_PESSOA",
     "cod_ibge": "2507507",
-    "vagas_total": 191,
+    "vagas_total": 190,
     "matriculas": 219,
     "ingressos": 68,
     "concluintes": 91,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Campina Grande",

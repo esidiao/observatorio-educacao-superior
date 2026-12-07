@@ -14,12 +14,12 @@
     "nome": "Maringá",
     "slug": "MARINGA",
     "cod_ibge": "4115200",
-    "vagas_total": 474,
+    "vagas_total": 234,
     "matriculas": 451,
     "ingressos": 143,
     "concluintes": 62,
-    "n_cursos": 3,
-    "n_ies": 2
+    "n_cursos": 2,
+    "n_ies": 1
   },
   {
     "nome": "Cornélio Procópio",

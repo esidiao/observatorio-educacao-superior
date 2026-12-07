@@ -14,12 +14,12 @@
     "nome": "Campinas",
     "slug": "CAMPINAS",
     "cod_ibge": "3509502",
-    "vagas_total": 526,
+    "vagas_total": 401,
     "matriculas": 81,
     "ingressos": 21,
     "concluintes": 33,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Itu",
@@ -152,17 +152,6 @@
     "concluintes": 48,
     "n_cursos": 2,
     "n_ies": 2
-  },
-  {
-    "nome": "Registro",
-    "slug": "REGISTRO",
-    "cod_ibge": "3542602",
-    "vagas_total": 65,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
   },
   {
     "nome": "Avaré",

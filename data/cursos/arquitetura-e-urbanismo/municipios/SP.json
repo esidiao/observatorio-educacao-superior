@@ -7,8 +7,8 @@
     "matriculas": 11379,
     "ingressos": 3047,
     "concluintes": 1712,
-    "n_cursos": 42,
-    "n_ies": 24
+    "n_cursos": 40,
+    "n_ies": 23
   },
   {
     "nome": "Campinas",
@@ -95,8 +95,8 @@
     "matriculas": 792,
     "ingressos": 229,
     "concluintes": 111,
-    "n_cursos": 5,
-    "n_ies": 5
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "São José dos Campos",
@@ -227,8 +227,8 @@
     "matriculas": 383,
     "ingressos": 142,
     "concluintes": 40,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Franca",

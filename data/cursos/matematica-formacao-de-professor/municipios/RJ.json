@@ -3,12 +3,12 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 1256,
+    "vagas_total": 1246,
     "matriculas": 791,
     "ingressos": 186,
     "concluintes": 77,
-    "n_cursos": 6,
-    "n_ies": 6
+    "n_cursos": 5,
+    "n_ies": 5
   },
   {
     "nome": "Campos dos Goytacazes",

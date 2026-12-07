@@ -55,17 +55,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Itajaí",
-    "slug": "ITAJAI",
-    "cod_ibge": "4208203",
-    "vagas_total": 5,
-    "matriculas": 29,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Florianópolis",
     "slug": "FLORIANOPOLIS",
     "cod_ibge": "4205407",
@@ -86,6 +75,17 @@
     "concluintes": 24,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Itajaí",
+    "slug": "ITAJAI",
+    "cod_ibge": "4208203",
+    "vagas_total": 0,
+    "matriculas": 29,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Rio do Sul",

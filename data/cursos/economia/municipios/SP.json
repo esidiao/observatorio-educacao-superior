@@ -62,7 +62,7 @@
     "matriculas": 433,
     "ingressos": 119,
     "concluintes": 92,
-    "n_cursos": 4,
+    "n_cursos": 3,
     "n_ies": 3
   },
   {
@@ -75,17 +75,6 @@
     "concluintes": 66,
     "n_cursos": 2,
     "n_ies": 2
-  },
-  {
-    "nome": "Guarulhos",
-    "slug": "GUARULHOS",
-    "cod_ibge": "3518800",
-    "vagas_total": 200,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
   },
   {
     "nome": "Santos",

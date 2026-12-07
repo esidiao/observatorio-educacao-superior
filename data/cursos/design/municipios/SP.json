@@ -88,28 +88,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Limeira",
-    "slug": "LIMEIRA",
-    "cod_ibge": "3526902",
-    "vagas_total": 101,
-    "matriculas": 68,
-    "ingressos": 20,
-    "concluintes": 23,
-    "n_cursos": 2,
-    "n_ies": 1
-  },
-  {
-    "nome": "Adamantina",
-    "slug": "ADAMANTINA",
-    "cod_ibge": "3500105",
-    "vagas_total": 80,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Presidente Prudente",
     "slug": "PRESIDENTE_PRUDENTE",
     "cod_ibge": "3541406",
@@ -128,6 +106,17 @@
     "matriculas": 165,
     "ingressos": 34,
     "concluintes": 45,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Limeira",
+    "slug": "LIMEIRA",
+    "cod_ibge": "3526902",
+    "vagas_total": 51,
+    "matriculas": 68,
+    "ingressos": 20,
+    "concluintes": 23,
     "n_cursos": 1,
     "n_ies": 1
   },

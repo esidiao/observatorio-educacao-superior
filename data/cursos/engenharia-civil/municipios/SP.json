@@ -7,7 +7,7 @@
     "matriculas": 7272,
     "ingressos": 2232,
     "concluintes": 1235,
-    "n_cursos": 46,
+    "n_cursos": 45,
     "n_ies": 23
   },
   {
@@ -260,8 +260,8 @@
     "matriculas": 145,
     "ingressos": 32,
     "concluintes": 30,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Bauru",
@@ -293,8 +293,8 @@
     "matriculas": 227,
     "ingressos": 73,
     "concluintes": 43,
-    "n_cursos": 4,
-    "n_ies": 4
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Fernandópolis",
@@ -887,7 +887,7 @@
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

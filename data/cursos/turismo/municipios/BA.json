@@ -36,11 +36,11 @@
     "nome": "Lauro de Freitas",
     "slug": "LAURO_DE_FREITAS",
     "cod_ibge": "2919207",
-    "vagas_total": 2,
+    "vagas_total": 0,
     "matriculas": 4,
     "ingressos": 2,
     "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

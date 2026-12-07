@@ -110,17 +110,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Diamantina",
-    "slug": "DIAMANTINA",
-    "cod_ibge": "3121605",
-    "vagas_total": 76,
-    "matriculas": 0,
-    "ingressos": 30,
-    "concluintes": 0,
-    "n_cursos": 0,
-    "n_ies": 1
-  },
-  {
     "nome": "Patos de Minas",
     "slug": "PATOS_DE_MINAS",
     "cod_ibge": "3148004",

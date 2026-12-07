@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 6132,
+    "vagas_total": 6001,
     "matriculas": 5593,
     "ingressos": 1951,
     "concluintes": 1072,
-    "n_cursos": 32,
+    "n_cursos": 31,
     "n_ies": 18
   },
   {
@@ -44,17 +44,6 @@
     "n_ies": 3
   },
   {
-    "nome": "Sorocaba",
-    "slug": "SOROCABA",
-    "cod_ibge": "3552205",
-    "vagas_total": 302,
-    "matriculas": 185,
-    "ingressos": 52,
-    "concluintes": 40,
-    "n_cursos": 3,
-    "n_ies": 3
-  },
-  {
     "nome": "São José do Rio Preto",
     "slug": "SAO_JOSE_DO_RIO_PRETO",
     "cod_ibge": "3549805",
@@ -75,6 +64,17 @@
     "concluintes": 25,
     "n_cursos": 2,
     "n_ies": 1
+  },
+  {
+    "nome": "Sorocaba",
+    "slug": "SOROCABA",
+    "cod_ibge": "3552205",
+    "vagas_total": 242,
+    "matriculas": 185,
+    "ingressos": 52,
+    "concluintes": 40,
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Ribeirão Preto",
