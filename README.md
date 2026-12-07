@@ -232,9 +232,17 @@ ganha campos próprios — `vagas_semipresencial`, `n_cursos_semipresencial`,
 `matriculas_semipresencial`. `vagas_total` soma as três modalidades; `pct_ead` continua sendo
 só a EaD. Todo script que separa modalidades aborta se aparecer um código desconhecido.
 
-Antes de 2025 esses campos ficam **ausentes**, não zero. E as vagas presenciais e a distância
-de 2024 e 2025 **não são estritamente comparáveis** — parte de cada uma virou semipresencial —,
-o que o site diz em toda série e leitura automática que atravessa a mudança.
+### Situação do curso (Censo 2025 em diante)
+
+`TP_SITUACAO`: 1 = em atividade, 2 = extinto, 3 = em extinção. **Capacidade** (vagas, cursos,
+instituições com vaga, concentração, municípios com oferta, polos) conta só o que está em
+atividade; o restante sai em `vagas_em_extincao`, `n_cursos_em_extincao` e
+`ead_polos_municipios_em_extincao`. **Pessoas** (matrículas, ingressantes, concluintes, perfil)
+não se filtram. É a mesma regra dos observatórios por curso da família.
+
+Antes de 2025 esses campos ficam **ausentes**, não zero. E as vagas de 2024 e 2025 **não são
+estritamente comparáveis**, nem por modalidade nem no total, o que o site diz em toda série e
+leitura automática que atravessa a mudança.
 
 ## Fontes
 

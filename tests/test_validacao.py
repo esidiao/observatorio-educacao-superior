@@ -34,9 +34,11 @@ ANCORAS_POR_EDICAO = {
         "medicina": {"vagas_ead": 0, "ufs": 27},
     },
     "2025": {
-        # 129.259 presencial + 314.778 EaD + 45.764 semipresencial — o mesmo
-        # total publicado pelo observatório de Farmácia para o Censo 2025.
-        "farmacia": {"vagas_total": 489801, "vagas_semipresencial": 45764, "ufs": 27},
+        # Em atividade: 129.029 presencial + 45.764 semipresencial e ZERO a
+        # distância; 315.008 vagas em cursos extintos ou em extinção. Os mesmos
+        # números do observatório de Farmácia (PR #20 daquele repositório).
+        "farmacia": {"vagas_total": 174793, "vagas_semipresencial": 45764,
+                     "vagas_ead": 0, "vagas_em_extincao": 315008, "ufs": 27},
         "medicina": {"vagas_ead": 0, "vagas_semipresencial": 0, "ufs": 27},
     },
 }
@@ -171,7 +173,8 @@ def test_ancoras():
         if "ufs" in esperado:
             checar(len(ufs) == esperado["ufs"],
                    f"âncora {slug}: {len(ufs)} UFs (esperado {esperado['ufs']})")
-        for campo in ("vagas_total", "vagas_ead", "vagas_semipresencial"):
+        for campo in ("vagas_total", "vagas_ead", "vagas_semipresencial",
+                      "vagas_em_extincao"):
             if campo not in esperado:
                 continue
             obtido = sum(u.get(campo) or 0 for u in ufs.values())

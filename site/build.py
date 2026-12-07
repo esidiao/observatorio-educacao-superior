@@ -66,6 +66,7 @@ SOMAVEIS = [
     "populacao", "vagas_avaliadas", "n_cursos_avaliados", "concluintes_avaliados",
     # Censo 2025 em diante; em edições anteriores ficam None (ausentes, não zero).
     "vagas_semipresencial", "n_cursos_semipresencial", "matriculas_semipresencial",
+    "vagas_em_extincao", "n_cursos_em_extincao", "ead_polos_municipios_em_extincao",
 ]
 
 # Ano em que o Censo passou a classificar oferta semipresencial (Decreto
@@ -73,10 +74,11 @@ SOMAVEIS = [
 ANO_SEMIPRESENCIAL = 2025
 NOTA_MODALIDADE = (
     "A partir do Censo {ano} o INEP classifica o formato de oferta pelo Decreto "
-    "12.456/2025, com uma categoria nova: semipresencial. Parte do que era "
-    "presencial ou a distância até {anterior} passou a semipresencial, então as "
-    "vagas presenciais e a distância de {anterior} e {ano} não são estritamente "
-    "comparáveis. O total de vagas soma as três modalidades e continua comparável.")
+    "12.456/2025, com uma categoria nova, semipresencial, e informa a situação de "
+    "cada curso. Vaga de curso extinto ou em extinção sai da capacidade (aparece "
+    "à parte), e parte do que era presencial ou a distância passou a "
+    "semipresencial. Por isso as vagas de {anterior} e {ano} não são estritamente "
+    "comparáveis, nem por modalidade nem no total.")
 
 
 def nota_modalidade(anos):
@@ -85,7 +87,7 @@ def nota_modalidade(anos):
     if not anos or min(anos) >= ANO_SEMIPRESENCIAL or max(anos) < ANO_SEMIPRESENCIAL:
         return ""
     texto = NOTA_MODALIDADE.format(ano=ANO_SEMIPRESENCIAL, anterior=ANO_SEMIPRESENCIAL - 1)
-    return Markup('<p class="figura-nota"><strong>Mudança de classificação em '
+    return Markup('<p class="figura-nota"><strong>Mudanças no Censo '
                   f'{ANO_SEMIPRESENCIAL}.</strong> ') + texto + Markup("</p>")
 
 

@@ -36,6 +36,9 @@ matriculas_semipresencial) só nos anos que têm a categoria; vagas_total soma a
 três modalidades. Entre 2024 e 2025 a definição de modalidade mudou: vagas_ead
 e vagas_presencial dos dois anos não são estritamente comparáveis.
 
+A partir de 2025, capacidade conta só curso em atividade (ver etl/modalidade.py);
+o que está extinto ou em extinção sai em vagas_em_extincao.
+
 Idempotente por ano: rodar de novo para 2023 substitui 2023 e preserva o resto.
 """
 import argparse
@@ -74,9 +77,11 @@ def _int(serie):
     return int(serie.sum()) if len(serie) else 0
 
 
-def _semi(dados, semi_sede, semi_polo):
-    """Acrescenta os campos de semipresencial (só em edições que os têm)."""
+def _semi(dados, semi_sede, semi_polo, presencial, ead_sede):
+    """Acrescenta os campos novos de 2025 (só em edições que os têm)."""
     if semi_sede is not None:
+        dados["vagas_em_extincao"] = sum(
+            _int(t["VG_EXTINCAO"]) for t in (presencial, ead_sede, semi_sede))
         dados["vagas_semipresencial"] = _int(semi_sede["QT_VG_TOTAL"])
         dados["matriculas_semipresencial"] = _int(semi_polo["QT_MAT"])
         dados["vagas_total"] += dados["vagas_semipresencial"]
@@ -103,11 +108,12 @@ def agregar_territorio(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo
         # Rótulo CINE distinto, não linha: a mesma graduação aparece uma vez por
         # município e por turno, e contá-las diria "cursos" para significar
         # "ofertas".
-        "n_cursos": int(capacidade["NO_CINE_ROTULO"].nunique()),
-        "municipios_oferta": int(presencial["NO_MUNICIPIO"].dropna().nunique()),
+        "n_cursos": int(capacidade.loc[capacidade["ATIVO"], "NO_CINE_ROTULO"].nunique()),
+        "municipios_oferta": int(presencial.loc[presencial["ATIVO"],
+                                                "NO_MUNICIPIO"].dropna().nunique()),
         "vagas_publicas": _int(
             capacidade[capacidade["TP_REDE"] == REDE_PUBLICA]["QT_VG_TOTAL"]),
-    }, semi_sede, semi_polo)
+    }, semi_sede, semi_polo, presencial, ead_sede)
 
 
 def agregar_instituicao(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
@@ -122,9 +128,10 @@ def agregar_instituicao(presencial, ead_sede, ead_polo, semi_sede=None, semi_pol
         "matriculas_ead": _int(ead_polo["QT_MAT"]),
         "ingressos": _int(presencial["QT_ING"]),
         "concluintes": _int(presencial["QT_CONC"]),
-        "n_cursos": int(capacidade["NO_CINE_ROTULO"].nunique()),
-        "municipios_oferta": int(presencial["NO_MUNICIPIO"].dropna().nunique()),
-    }, semi_sede, semi_polo)
+        "n_cursos": int(capacidade.loc[capacidade["ATIVO"], "NO_CINE_ROTULO"].nunique()),
+        "municipios_oferta": int(presencial.loc[presencial["ATIVO"],
+                                                "NO_MUNICIPIO"].dropna().nunique()),
+    }, semi_sede, semi_polo, presencial, ead_sede)
 
 
 def ler(caminho_censo, caminho_ies):
@@ -197,6 +204,7 @@ def main():
     print(f"[INFO] {len(df)} linhas · Censo {ano}")
 
     modalidade.conferir(df, ano)
+    modalidade.aplicar_situacao(df, ano)
     presencial, ead_sede, ead_polo = separar(df, uf_da_ies)
     semi_sede, semi_polo = separar_semi(df, uf_da_ies)
     com_semi = semi_sede is not None
@@ -237,7 +245,7 @@ def main():
         # Instituição cadastrada sem nenhuma oferta naquele ano não vira ponto:
         # a série mostraria uma queda a zero que nunca aconteceu.
         if any(linha.get(c) for c in ("vagas_total", "matriculas", "matriculas_ead",
-                                      "matriculas_semipresencial")):
+                                      "matriculas_semipresencial", "vagas_em_extincao")):
             por_ies[str(co)] = linha
     acumular(DESTINO / "ies.json", ano, por_ies, "instituições")
 
