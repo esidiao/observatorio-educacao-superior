@@ -559,5 +559,16 @@
     "concluintes": 16,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Ivatuba",
+    "slug": "IVATUBA",
+    "cod_ibge": "4111605",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

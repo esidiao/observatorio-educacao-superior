@@ -614,5 +614,27 @@
     "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Itaúna",
+    "slug": "ITAUNA",
+    "cod_ibge": "3133808",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Iturama",
+    "slug": "ITURAMA",
+    "cod_ibge": "3134400",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

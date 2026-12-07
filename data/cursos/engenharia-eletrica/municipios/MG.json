@@ -319,6 +319,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Bom Despacho",
+    "slug": "BOM_DESPACHO",
+    "cod_ibge": "3107406",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Governador Valadares",
     "slug": "GOVERNADOR_VALADARES",
     "cod_ibge": "3127701",

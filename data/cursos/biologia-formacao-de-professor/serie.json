@@ -25,7 +25,7 @@
     "ingressos": 17276,
     "concluintes": 9976,
     "n_ies": 367,
-    "municipios_oferta": 399,
+    "municipios_oferta": 402,
     "vagas_publicas": 21853
    },
    "ufs": {
@@ -365,7 +365,7 @@
     "ingressos": 17326,
     "concluintes": 10161,
     "n_ies": 354,
-    "municipios_oferta": 389,
+    "municipios_oferta": 392,
     "vagas_publicas": 23210
    },
    "ufs": {
@@ -705,7 +705,7 @@
     "ingressos": 16369,
     "concluintes": 8889,
     "n_ies": 359,
-    "municipios_oferta": 382,
+    "municipios_oferta": 383,
     "vagas_publicas": 23282
    },
    "ufs": {
@@ -3085,7 +3085,7 @@
     "ingressos": 11497,
     "concluintes": 6379,
     "n_ies": 226,
-    "municipios_oferta": 319,
+    "municipios_oferta": 320,
     "vagas_publicas": 21091,
     "vagas_semipresencial": 28198,
     "matriculas_semipresencial": 345,

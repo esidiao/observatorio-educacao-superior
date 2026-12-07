@@ -825,6 +825,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Adamantina",
+    "slug": "ADAMANTINA",
+    "cod_ibge": "3500105",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Hortolândia",
     "slug": "HORTOLANDIA",
     "cod_ibge": "3519071",

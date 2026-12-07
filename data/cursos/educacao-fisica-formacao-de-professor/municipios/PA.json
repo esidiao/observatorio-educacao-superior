@@ -88,6 +88,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Benevides",
+    "slug": "BENEVIDES",
+    "cod_ibge": "1501501",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Gurupá",
     "slug": "GURUPA",
     "cod_ibge": "1503101",
@@ -95,6 +106,17 @@
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Melgaço",
+    "slug": "MELGACO",
+    "cod_ibge": "1504505",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
   }

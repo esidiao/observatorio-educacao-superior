@@ -143,6 +143,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Posse",
+    "slug": "POSSE",
+    "cod_ibge": "5218300",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Santa Helena de Goiás",
     "slug": "SANTA_HELENA_DE_GOIAS",
     "cod_ibge": "5219308",

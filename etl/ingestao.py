@@ -209,7 +209,9 @@ def agregar_municipios(presencial):
     saida = []
     for nome, sub in presencial.groupby("NO_MUNICIPIO"):
         vagas = int(sub["QT_VG_TOTAL"].sum())
-        if vagas <= 0 and int(sub["QT_MAT"].sum()) <= 0:
+        # Curso em atividade é oferta mesmo sem vaga nem aluno no ano: é o critério
+        # de `municipios_oferta`, e descartá-lo aqui fazia a lista discordar dele.
+        if vagas <= 0 and int(sub["QT_MAT"].sum()) <= 0 and not sub["ATIVO"].any():
             continue
         cods = sub["CO_MUNICIPIO"].dropna().unique().tolist()
         saida.append({

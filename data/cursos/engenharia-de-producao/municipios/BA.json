@@ -121,6 +121,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Guanambi",
+    "slug": "GUANAMBI",
+    "cod_ibge": "2911709",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Teixeira de Freitas",
     "slug": "TEIXEIRA_DE_FREITAS",
     "cod_ibge": "2931350",

@@ -218,5 +218,16 @@
     "concluintes": 53,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Franca",
+    "slug": "FRANCA",
+    "cod_ibge": "3516200",
+    "vagas_total": 0,
+    "matriculas": 0,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]
