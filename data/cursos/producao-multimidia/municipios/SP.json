@@ -3,12 +3,12 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 907,
+    "vagas_total": 687,
     "matriculas": 303,
     "ingressos": 163,
     "concluintes": 104,
-    "n_cursos": 7,
-    "n_ies": 6
+    "n_cursos": 5,
+    "n_ies": 4
   },
   {
     "nome": "Jundiaí",

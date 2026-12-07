@@ -3,12 +3,12 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 12738,
+    "vagas_total": 12726,
     "matriculas": 15656,
     "ingressos": 5282,
     "concluintes": 2288,
-    "n_cursos": 39,
-    "n_ies": 27
+    "n_cursos": 36,
+    "n_ies": 26
   },
   {
     "nome": "Juiz de Fora",
@@ -29,8 +29,8 @@
     "matriculas": 3713,
     "ingressos": 1329,
     "concluintes": 435,
-    "n_cursos": 9,
-    "n_ies": 9
+    "n_cursos": 8,
+    "n_ies": 8
   },
   {
     "nome": "Governador Valadares",
@@ -1001,17 +1001,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Caxambu",
-    "slug": "CAXAMBU",
-    "cod_ibge": "3115508",
-    "vagas_total": 60,
-    "matriculas": 167,
-    "ingressos": 49,
-    "concluintes": 6,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "São Gotardo",
     "slug": "SAO_GOTARDO",
     "cod_ibge": "3162104",
@@ -1087,5 +1076,16 @@
     "concluintes": 23,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Caxambu",
+    "slug": "CAXAMBU",
+    "cod_ibge": "3115508",
+    "vagas_total": 0,
+    "matriculas": 167,
+    "ingressos": 49,
+    "concluintes": 6,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

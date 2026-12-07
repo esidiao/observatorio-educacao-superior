@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 2499,
+    "vagas_total": 2384,
     "matriculas": 992,
     "ingressos": 347,
     "concluintes": 205,
-    "n_cursos": 13,
+    "n_cursos": 12,
     "n_ies": 11
   },
   {
@@ -110,17 +110,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Mogi Mirim",
-    "slug": "MOGI_MIRIM",
-    "cod_ibge": "3530805",
-    "vagas_total": 100,
-    "matriculas": 0,
-    "ingressos": 4,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Pindamonhangaba",
     "slug": "PINDAMONHANGABA",
     "cod_ibge": "3538006",
@@ -209,17 +198,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Barra Bonita",
-    "slug": "BARRA_BONITA",
-    "cod_ibge": "3505302",
-    "vagas_total": 40,
-    "matriculas": 1,
-    "ingressos": 0,
-    "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Lins",
     "slug": "LINS",
     "cod_ibge": "3527108",
@@ -229,5 +207,16 @@
     "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Barra Bonita",
+    "slug": "BARRA_BONITA",
+    "cod_ibge": "3505302",
+    "vagas_total": 0,
+    "matriculas": 1,
+    "ingressos": 0,
+    "concluintes": 1,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

@@ -110,17 +110,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Maringá",
-    "slug": "MARINGA",
-    "cod_ibge": "4115200",
-    "vagas_total": 32,
-    "matriculas": 160,
-    "ingressos": 22,
-    "concluintes": 26,
-    "n_cursos": 4,
-    "n_ies": 3
-  },
-  {
     "nome": "Palmas",
     "slug": "PALMAS",
     "cod_ibge": "4117602",
@@ -130,6 +119,17 @@
     "concluintes": 10,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Maringá",
+    "slug": "MARINGA",
+    "cod_ibge": "4115200",
+    "vagas_total": 22,
+    "matriculas": 160,
+    "ingressos": 22,
+    "concluintes": 26,
+    "n_cursos": 3,
+    "n_ies": 2
   },
   {
     "nome": "Ivaiporã",

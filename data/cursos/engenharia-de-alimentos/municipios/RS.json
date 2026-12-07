@@ -55,17 +55,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Horizontina",
-    "slug": "HORIZONTINA",
-    "cod_ibge": "4309605",
-    "vagas_total": 40,
-    "matriculas": 0,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Passo Fundo",
     "slug": "PASSO_FUNDO",
     "cod_ibge": "4314100",

@@ -3,12 +3,12 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 1856,
+    "vagas_total": 1706,
     "matriculas": 367,
     "ingressos": 175,
     "concluintes": 107,
-    "n_cursos": 10,
-    "n_ies": 8
+    "n_cursos": 9,
+    "n_ies": 7
   },
   {
     "nome": "Carapicuíba",

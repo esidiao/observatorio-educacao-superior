@@ -3,12 +3,12 @@
     "nome": "Salvador",
     "slug": "SALVADOR",
     "cod_ibge": "2927408",
-    "vagas_total": 2070,
+    "vagas_total": 2065,
     "matriculas": 1976,
     "ingressos": 627,
     "concluintes": 231,
-    "n_cursos": 16,
-    "n_ies": 14
+    "n_cursos": 14,
+    "n_ies": 12
   },
   {
     "nome": "Valença",
@@ -249,8 +249,8 @@
     "matriculas": 164,
     "ingressos": 38,
     "concluintes": 19,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Guanambi",
@@ -304,8 +304,8 @@
     "matriculas": 97,
     "ingressos": 26,
     "concluintes": 20,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Paulo Afonso",

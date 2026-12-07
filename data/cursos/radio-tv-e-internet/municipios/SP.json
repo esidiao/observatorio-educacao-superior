@@ -44,17 +44,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Campo Limpo Paulista",
-    "slug": "CAMPO_LIMPO_PAULISTA",
-    "cod_ibge": "3509601",
-    "vagas_total": 50,
-    "matriculas": 1,
-    "ingressos": 0,
-    "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Bauru",
     "slug": "BAURU",
     "cod_ibge": "3506003",
@@ -64,6 +53,17 @@
     "concluintes": 41,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Campo Limpo Paulista",
+    "slug": "CAMPO_LIMPO_PAULISTA",
+    "cod_ibge": "3509601",
+    "vagas_total": 0,
+    "matriculas": 1,
+    "ingressos": 0,
+    "concluintes": 1,
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "São Bernardo do Campo",

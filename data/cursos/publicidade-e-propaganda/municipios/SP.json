@@ -7,7 +7,7 @@
     "matriculas": 15172,
     "ingressos": 5923,
     "concluintes": 2394,
-    "n_cursos": 48,
+    "n_cursos": 47,
     "n_ies": 24
   },
   {
@@ -29,8 +29,8 @@
     "matriculas": 1098,
     "ingressos": 402,
     "concluintes": 128,
-    "n_cursos": 8,
-    "n_ies": 5
+    "n_cursos": 7,
+    "n_ies": 4
   },
   {
     "nome": "Santos",

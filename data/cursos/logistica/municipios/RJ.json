@@ -3,12 +3,12 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 4521,
+    "vagas_total": 4396,
     "matriculas": 373,
     "ingressos": 148,
     "concluintes": 161,
-    "n_cursos": 9,
-    "n_ies": 3
+    "n_cursos": 8,
+    "n_ies": 2
   },
   {
     "nome": "São Gonçalo",

@@ -11,7 +11,8 @@
   "municipios_oferta",
   "vagas_publicas",
   "vagas_semipresencial",
-  "matriculas_semipresencial"
+  "matriculas_semipresencial",
+  "vagas_em_extincao"
  ],
  "anos": {
   "2016": {
@@ -2392,18 +2393,19 @@
   },
   "2025": {
    "BR": {
-    "vagas_total": 88064,
+    "vagas_total": 983,
     "vagas_presencial": 533,
-    "vagas_ead": 87081,
+    "vagas_ead": 0,
     "matriculas": 1549,
     "matriculas_ead": 4429,
     "ingressos": 247,
     "concluintes": 233,
-    "n_ies": 19,
+    "n_ies": 10,
     "municipios_oferta": 8,
-    "vagas_publicas": 951,
+    "vagas_publicas": 503,
     "vagas_semipresencial": 450,
-    "matriculas_semipresencial": 106
+    "matriculas_semipresencial": 106,
+    "vagas_em_extincao": 87081
    },
    "ufs": {
     "AC": {
@@ -2418,7 +2420,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "AL": {
      "vagas_total": 0,
@@ -2432,7 +2435,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "AM": {
      "vagas_total": 0,
@@ -2446,7 +2450,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "AP": {
      "vagas_total": 26,
@@ -2460,7 +2465,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 26,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "BA": {
      "vagas_total": 297,
@@ -2474,7 +2480,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 297,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "CE": {
      "vagas_total": 0,
@@ -2488,21 +2495,23 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "DF": {
-     "vagas_total": 5017,
+     "vagas_total": 50,
      "vagas_presencial": 50,
-     "vagas_ead": 4967,
+     "vagas_ead": 0,
      "matriculas": 132,
      "matriculas_ead": 61,
      "ingressos": 34,
      "concluintes": 25,
-     "n_ies": 2,
+     "n_ies": 1,
      "municipios_oferta": 1,
      "vagas_publicas": 50,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 4967
     },
     "ES": {
      "vagas_total": 0,
@@ -2516,7 +2525,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "GO": {
      "vagas_total": 0,
@@ -2530,21 +2540,23 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "MA": {
-     "vagas_total": 400,
+     "vagas_total": 0,
      "vagas_presencial": 0,
-     "vagas_ead": 400,
+     "vagas_ead": 0,
      "matriculas": 0,
      "matriculas_ead": 584,
      "ingressos": 0,
      "concluintes": 0,
-     "n_ies": 1,
+     "n_ies": 0,
      "municipios_oferta": 0,
-     "vagas_publicas": 400,
+     "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 400
     },
     "MG": {
      "vagas_total": 55,
@@ -2558,21 +2570,23 @@
      "municipios_oferta": 1,
      "vagas_publicas": 55,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "MS": {
-     "vagas_total": 48,
+     "vagas_total": 0,
      "vagas_presencial": 0,
-     "vagas_ead": 48,
+     "vagas_ead": 0,
      "matriculas": 0,
      "matriculas_ead": 160,
      "ingressos": 0,
      "concluintes": 0,
-     "n_ies": 1,
+     "n_ies": 0,
      "municipios_oferta": 0,
-     "vagas_publicas": 48,
+     "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 48
     },
     "MT": {
      "vagas_total": 0,
@@ -2586,7 +2600,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PA": {
      "vagas_total": 0,
@@ -2600,7 +2615,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PB": {
      "vagas_total": 0,
@@ -2614,7 +2630,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PE": {
      "vagas_total": 0,
@@ -2628,7 +2645,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PI": {
      "vagas_total": 0,
@@ -2642,35 +2660,38 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PR": {
-     "vagas_total": 1036,
+     "vagas_total": 35,
      "vagas_presencial": 35,
-     "vagas_ead": 1001,
+     "vagas_ead": 0,
      "matriculas": 24,
      "matriculas_ead": 428,
      "ingressos": 25,
      "concluintes": 0,
-     "n_ies": 3,
+     "n_ies": 1,
      "municipios_oferta": 2,
      "vagas_publicas": 35,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 1001
     },
     "RJ": {
-     "vagas_total": 58956,
+     "vagas_total": 0,
      "vagas_presencial": 0,
-     "vagas_ead": 58956,
+     "vagas_ead": 0,
      "matriculas": 0,
      "matriculas_ead": 442,
      "ingressos": 0,
      "concluintes": 0,
-     "n_ies": 1,
+     "n_ies": 0,
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 58956
     },
     "RN": {
      "vagas_total": 40,
@@ -2684,7 +2705,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 40,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "RO": {
      "vagas_total": 0,
@@ -2698,7 +2720,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "RR": {
      "vagas_total": 0,
@@ -2712,12 +2735,13 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "RS": {
-     "vagas_total": 740,
+     "vagas_total": 260,
      "vagas_presencial": 0,
-     "vagas_ead": 480,
+     "vagas_ead": 0,
      "matriculas": 0,
      "matriculas_ead": 750,
      "ingressos": 0,
@@ -2726,21 +2750,23 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 260,
-     "matriculas_semipresencial": 96
+     "matriculas_semipresencial": 96,
+     "vagas_em_extincao": 480
     },
     "SC": {
-     "vagas_total": 9762,
+     "vagas_total": 30,
      "vagas_presencial": 30,
-     "vagas_ead": 9732,
+     "vagas_ead": 0,
      "matriculas": 621,
      "matriculas_ead": 98,
      "ingressos": 0,
      "concluintes": 111,
-     "n_ies": 2,
+     "n_ies": 1,
      "municipios_oferta": 1,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 9732
     },
     "SE": {
      "vagas_total": 0,
@@ -2754,21 +2780,23 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "SP": {
-     "vagas_total": 11687,
+     "vagas_total": 190,
      "vagas_presencial": 0,
-     "vagas_ead": 11497,
+     "vagas_ead": 0,
      "matriculas": 0,
      "matriculas_ead": 661,
      "ingressos": 0,
      "concluintes": 0,
-     "n_ies": 3,
+     "n_ies": 1,
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 190,
-     "matriculas_semipresencial": 10
+     "matriculas_semipresencial": 10,
+     "vagas_em_extincao": 11497
     },
     "TO": {
      "vagas_total": 0,
@@ -2782,7 +2810,8 @@
      "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     }
    }
   }

@@ -3,12 +3,12 @@
     "nome": "Belo Horizonte",
     "slug": "BELO_HORIZONTE",
     "cod_ibge": "3106200",
-    "vagas_total": 2429,
+    "vagas_total": 2099,
     "matriculas": 2502,
     "ingressos": 526,
     "concluintes": 354,
-    "n_cursos": 18,
-    "n_ies": 9
+    "n_cursos": 16,
+    "n_ies": 8
   },
   {
     "nome": "Matipó",
@@ -370,7 +370,7 @@
     "matriculas": 2,
     "ingressos": 0,
     "concluintes": 2,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

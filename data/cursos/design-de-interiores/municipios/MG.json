@@ -1,16 +1,5 @@
 [
   {
-    "nome": "Belo Horizonte",
-    "slug": "BELO_HORIZONTE",
-    "cod_ibge": "3106200",
-    "vagas_total": 233,
-    "matriculas": 285,
-    "ingressos": 80,
-    "concluintes": 8,
-    "n_cursos": 3,
-    "n_ies": 3
-  },
-  {
     "nome": "Juiz de Fora",
     "slug": "JUIZ_DE_FORA",
     "cod_ibge": "3136702",
@@ -18,6 +7,17 @@
     "matriculas": 139,
     "ingressos": 54,
     "concluintes": 17,
+    "n_cursos": 2,
+    "n_ies": 2
+  },
+  {
+    "nome": "Belo Horizonte",
+    "slug": "BELO_HORIZONTE",
+    "cod_ibge": "3106200",
+    "vagas_total": 123,
+    "matriculas": 285,
+    "ingressos": 80,
+    "concluintes": 8,
     "n_cursos": 2,
     "n_ies": 2
   },
@@ -51,7 +51,7 @@
     "matriculas": 3,
     "ingressos": 0,
     "concluintes": 3,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

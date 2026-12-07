@@ -18,8 +18,8 @@
     "matriculas": 216,
     "ingressos": 71,
     "concluintes": 45,
-    "n_cursos": 4,
-    "n_ies": 4
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Palmas",
@@ -135,12 +135,12 @@
     "nome": "Ampére",
     "slug": "AMPERE",
     "cod_ibge": "4101002",
-    "vagas_total": 40,
+    "vagas_total": 0,
     "matriculas": 2,
     "ingressos": 0,
     "concluintes": 2,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Ponta Grossa",

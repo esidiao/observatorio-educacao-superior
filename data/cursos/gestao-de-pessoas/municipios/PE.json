@@ -3,12 +3,12 @@
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 1483,
+    "vagas_total": 1213,
     "matriculas": 633,
     "ingressos": 259,
     "concluintes": 149,
-    "n_cursos": 9,
-    "n_ies": 9
+    "n_cursos": 8,
+    "n_ies": 8
   },
   {
     "nome": "Jaboatão dos Guararapes",

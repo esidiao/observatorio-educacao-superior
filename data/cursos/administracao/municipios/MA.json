@@ -3,12 +3,12 @@
     "nome": "São Luís",
     "slug": "SAO_LUIS",
     "cod_ibge": "2111300",
-    "vagas_total": 8687,
+    "vagas_total": 8447,
     "matriculas": 2923,
     "ingressos": 977,
     "concluintes": 388,
-    "n_cursos": 17,
-    "n_ies": 16
+    "n_cursos": 16,
+    "n_ies": 15
   },
   {
     "nome": "Imperatriz",

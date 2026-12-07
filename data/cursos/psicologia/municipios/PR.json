@@ -14,11 +14,11 @@
     "nome": "Maringá",
     "slug": "MARINGA",
     "cod_ibge": "4115200",
-    "vagas_total": 1700,
+    "vagas_total": 1500,
     "matriculas": 2550,
     "ingressos": 857,
     "concluintes": 441,
-    "n_cursos": 8,
+    "n_cursos": 7,
     "n_ies": 7
   },
   {

@@ -55,17 +55,6 @@
     "n_ies": 2
   },
   {
-    "nome": "São Gonçalo",
-    "slug": "SAO_GONCALO",
-    "cod_ibge": "3304904",
-    "vagas_total": 2120,
-    "matriculas": 1971,
-    "ingressos": 805,
-    "concluintes": 266,
-    "n_cursos": 3,
-    "n_ies": 3
-  },
-  {
     "nome": "Cabo Frio",
     "slug": "CABO_FRIO",
     "cod_ibge": "3300704",
@@ -73,6 +62,17 @@
     "matriculas": 1920,
     "ingressos": 761,
     "concluintes": 196,
+    "n_cursos": 2,
+    "n_ies": 2
+  },
+  {
+    "nome": "São Gonçalo",
+    "slug": "SAO_GONCALO",
+    "cod_ibge": "3304904",
+    "vagas_total": 1812,
+    "matriculas": 1971,
+    "ingressos": 805,
+    "concluintes": 266,
     "n_cursos": 2,
     "n_ies": 2
   },

@@ -29,8 +29,8 @@
     "matriculas": 575,
     "ingressos": 149,
     "concluintes": 100,
-    "n_cursos": 5,
-    "n_ies": 5
+    "n_cursos": 4,
+    "n_ies": 4
   },
   {
     "nome": "Três Rios",
@@ -51,8 +51,8 @@
     "matriculas": 316,
     "ingressos": 103,
     "concluintes": 24,
-    "n_cursos": 4,
-    "n_ies": 4
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "Macaé",

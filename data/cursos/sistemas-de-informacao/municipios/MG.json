@@ -7,7 +7,7 @@
     "matriculas": 3082,
     "ingressos": 1039,
     "concluintes": 517,
-    "n_cursos": 25,
+    "n_cursos": 23,
     "n_ies": 9
   },
   {
@@ -18,8 +18,8 @@
     "matriculas": 1952,
     "ingressos": 612,
     "concluintes": 169,
-    "n_cursos": 11,
-    "n_ies": 9
+    "n_cursos": 10,
+    "n_ies": 8
   },
   {
     "nome": "Juiz de Fora",
@@ -62,8 +62,8 @@
     "matriculas": 403,
     "ingressos": 113,
     "concluintes": 74,
-    "n_cursos": 5,
-    "n_ies": 3
+    "n_cursos": 4,
+    "n_ies": 2
   },
   {
     "nome": "Betim",

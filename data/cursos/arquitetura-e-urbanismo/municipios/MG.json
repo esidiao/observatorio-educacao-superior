@@ -7,7 +7,7 @@
     "matriculas": 2747,
     "ingressos": 658,
     "concluintes": 439,
-    "n_cursos": 18,
+    "n_cursos": 17,
     "n_ies": 11
   },
   {
@@ -73,8 +73,8 @@
     "matriculas": 233,
     "ingressos": 42,
     "concluintes": 29,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Itabira",
@@ -381,8 +381,8 @@
     "matriculas": 108,
     "ingressos": 36,
     "concluintes": 14,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Sete Lagoas",

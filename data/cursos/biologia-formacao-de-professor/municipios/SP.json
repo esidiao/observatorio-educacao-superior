@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 621,
+    "vagas_total": 506,
     "matriculas": 399,
     "ingressos": 112,
     "concluintes": 110,
-    "n_cursos": 12,
+    "n_cursos": 11,
     "n_ies": 9
   },
   {
@@ -108,17 +108,6 @@
     "concluintes": 0,
     "n_cursos": 2,
     "n_ies": 2
-  },
-  {
-    "nome": "Registro",
-    "slug": "REGISTRO",
-    "cod_ibge": "3542602",
-    "vagas_total": 92,
-    "matriculas": 1,
-    "ingressos": 0,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
   },
   {
     "nome": "Piracicaba",
@@ -361,6 +350,17 @@
     "concluintes": 9,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Registro",
+    "slug": "REGISTRO",
+    "cod_ibge": "3542602",
+    "vagas_total": 0,
+    "matriculas": 1,
+    "ingressos": 0,
+    "concluintes": 0,
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Rio Claro",

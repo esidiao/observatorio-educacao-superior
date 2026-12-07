@@ -11,7 +11,8 @@
   "municipios_oferta",
   "vagas_publicas",
   "vagas_semipresencial",
-  "matriculas_semipresencial"
+  "matriculas_semipresencial",
+  "vagas_em_extincao"
  ],
  "anos": {
   "2016": {
@@ -1535,11 +1536,12 @@
     "matriculas_ead": 0,
     "ingressos": 2411,
     "concluintes": 0,
-    "n_ies": 20,
-    "municipios_oferta": 26,
+    "n_ies": 16,
+    "municipios_oferta": 22,
     "vagas_publicas": 3526,
     "vagas_semipresencial": 0,
-    "matriculas_semipresencial": 0
+    "matriculas_semipresencial": 0,
+    "vagas_em_extincao": 0
    },
    "ufs": {
     "AC": {
@@ -1554,7 +1556,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 95,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "BA": {
      "vagas_total": 172,
@@ -1568,7 +1571,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 172,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "CE": {
      "vagas_total": 80,
@@ -1582,7 +1586,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 80,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "DF": {
      "vagas_total": 461,
@@ -1596,7 +1601,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 461,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "ES": {
      "vagas_total": 0,
@@ -1607,10 +1613,11 @@
      "ingressos": 0,
      "concluintes": 0,
      "n_ies": 0,
-     "municipios_oferta": 1,
+     "municipios_oferta": 0,
      "vagas_publicas": 0,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "GO": {
      "vagas_total": 274,
@@ -1624,7 +1631,8 @@
      "municipios_oferta": 2,
      "vagas_publicas": 274,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "MG": {
      "vagas_total": 920,
@@ -1638,7 +1646,8 @@
      "municipios_oferta": 5,
      "vagas_publicas": 920,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "MS": {
      "vagas_total": 208,
@@ -1652,7 +1661,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 208,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "PR": {
      "vagas_total": 171,
@@ -1663,10 +1673,11 @@
      "ingressos": 128,
      "concluintes": 0,
      "n_ies": 1,
-     "municipios_oferta": 2,
+     "municipios_oferta": 1,
      "vagas_publicas": 171,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "RJ": {
      "vagas_total": 120,
@@ -1677,10 +1688,11 @@
      "ingressos": 104,
      "concluintes": 0,
      "n_ies": 1,
-     "municipios_oferta": 2,
+     "municipios_oferta": 1,
      "vagas_publicas": 120,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "SC": {
      "vagas_total": 265,
@@ -1694,7 +1706,8 @@
      "municipios_oferta": 1,
      "vagas_publicas": 265,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     },
     "SP": {
      "vagas_total": 760,
@@ -1705,10 +1718,11 @@
      "ingressos": 542,
      "concluintes": 0,
      "n_ies": 2,
-     "municipios_oferta": 8,
+     "municipios_oferta": 7,
      "vagas_publicas": 760,
      "vagas_semipresencial": 0,
-     "matriculas_semipresencial": 0
+     "matriculas_semipresencial": 0,
+     "vagas_em_extincao": 0
     }
    }
   }

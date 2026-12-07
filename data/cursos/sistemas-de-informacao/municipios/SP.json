@@ -7,7 +7,7 @@
     "matriculas": 24308,
     "ingressos": 12085,
     "concluintes": 5504,
-    "n_cursos": 117,
+    "n_cursos": 116,
     "n_ies": 43
   },
   {
@@ -396,17 +396,6 @@
     "n_ies": 2
   },
   {
-    "nome": "Itatiba",
-    "slug": "ITATIBA",
-    "cod_ibge": "3523404",
-    "vagas_total": 195,
-    "matriculas": 12,
-    "ingressos": 16,
-    "concluintes": 4,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
     "nome": "São Vicente",
     "slug": "SAO_VICENTE",
     "cod_ibge": "3551009",
@@ -755,6 +744,17 @@
     "matriculas": 216,
     "ingressos": 79,
     "concluintes": 46,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Itatiba",
+    "slug": "ITATIBA",
+    "cod_ibge": "3523404",
+    "vagas_total": 80,
+    "matriculas": 12,
+    "ingressos": 16,
+    "concluintes": 4,
     "n_cursos": 1,
     "n_ies": 1
   },

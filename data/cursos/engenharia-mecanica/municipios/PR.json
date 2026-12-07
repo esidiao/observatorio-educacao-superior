@@ -3,12 +3,12 @@
     "nome": "Curitiba",
     "slug": "CURITIBA",
     "cod_ibge": "4106902",
-    "vagas_total": 1548,
+    "vagas_total": 1428,
     "matriculas": 3302,
     "ingressos": 917,
     "concluintes": 424,
-    "n_cursos": 14,
-    "n_ies": 13
+    "n_cursos": 13,
+    "n_ies": 12
   },
   {
     "nome": "Maringá",
@@ -29,7 +29,7 @@
     "matriculas": 553,
     "ingressos": 156,
     "concluintes": 59,
-    "n_cursos": 4,
+    "n_cursos": 3,
     "n_ies": 3
   },
   {

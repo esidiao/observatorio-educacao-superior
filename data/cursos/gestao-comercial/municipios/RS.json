@@ -55,17 +55,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Cachoeirinha",
-    "slug": "CACHOEIRINHA",
-    "cod_ibge": "4303103",
-    "vagas_total": 100,
-    "matriculas": 1,
-    "ingressos": 0,
-    "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
@@ -110,14 +99,25 @@
     "n_ies": 1
   },
   {
-    "nome": "Tapejara",
-    "slug": "TAPEJARA",
-    "cod_ibge": "4320909",
-    "vagas_total": 10,
+    "nome": "Cachoeirinha",
+    "slug": "CACHOEIRINHA",
+    "cod_ibge": "4303103",
+    "vagas_total": 0,
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
+  },
+  {
+    "nome": "Tapejara",
+    "slug": "TAPEJARA",
+    "cod_ibge": "4320909",
+    "vagas_total": 0,
+    "matriculas": 1,
+    "ingressos": 0,
+    "concluintes": 1,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

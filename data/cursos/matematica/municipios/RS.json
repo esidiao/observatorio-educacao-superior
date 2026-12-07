@@ -3,12 +3,12 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 198,
+    "vagas_total": 136,
     "matriculas": 111,
     "ingressos": 54,
     "concluintes": 8,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Santa Maria",

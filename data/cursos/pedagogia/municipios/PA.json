@@ -3,12 +3,12 @@
     "nome": "Belém",
     "slug": "BELEM",
     "cod_ibge": "1501402",
-    "vagas_total": 2794,
+    "vagas_total": 2554,
     "matriculas": 2132,
     "ingressos": 546,
     "concluintes": 392,
-    "n_cursos": 12,
-    "n_ies": 10
+    "n_cursos": 10,
+    "n_ies": 9
   },
   {
     "nome": "Ananindeua",

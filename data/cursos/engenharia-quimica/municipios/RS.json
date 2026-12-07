@@ -190,11 +190,11 @@
     "nome": "Santa Cruz do Sul",
     "slug": "SANTA_CRUZ_DO_SUL",
     "cod_ibge": "4316808",
-    "vagas_total": 2,
+    "vagas_total": 0,
     "matriculas": 7,
     "ingressos": 1,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

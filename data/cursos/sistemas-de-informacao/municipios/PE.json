@@ -3,12 +3,12 @@
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 6044,
+    "vagas_total": 5894,
     "matriculas": 6920,
     "ingressos": 3118,
     "concluintes": 1250,
-    "n_cursos": 23,
-    "n_ies": 17
+    "n_cursos": 22,
+    "n_ies": 16
   },
   {
     "nome": "Caruaru",
@@ -51,7 +51,7 @@
     "matriculas": 334,
     "ingressos": 132,
     "concluintes": 51,
-    "n_cursos": 3,
+    "n_cursos": 2,
     "n_ies": 2
   },
   {

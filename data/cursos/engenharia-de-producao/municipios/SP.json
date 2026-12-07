@@ -7,7 +7,7 @@
     "matriculas": 3583,
     "ingressos": 1143,
     "concluintes": 660,
-    "n_cursos": 45,
+    "n_cursos": 44,
     "n_ies": 26
   },
   {
@@ -381,8 +381,8 @@
     "matriculas": 24,
     "ingressos": 25,
     "concluintes": 0,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Jaguariúna",
@@ -623,8 +623,8 @@
     "matriculas": 130,
     "ingressos": 25,
     "concluintes": 23,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Campo Limpo Paulista",
@@ -656,17 +656,6 @@
     "matriculas": 25,
     "ingressos": 21,
     "concluintes": 3,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
-    "nome": "Jaboticabal",
-    "slug": "JABOTICABAL",
-    "cod_ibge": "3524303",
-    "vagas_total": 50,
-    "matriculas": 19,
-    "ingressos": 0,
-    "concluintes": 19,
     "n_cursos": 1,
     "n_ies": 1
   },
@@ -735,6 +724,17 @@
     "concluintes": 5,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Jaboticabal",
+    "slug": "JABOTICABAL",
+    "cod_ibge": "3524303",
+    "vagas_total": 0,
+    "matriculas": 19,
+    "ingressos": 0,
+    "concluintes": 19,
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Rio Claro",

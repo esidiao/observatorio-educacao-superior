@@ -25,12 +25,12 @@
     "nome": "Porto Alegre",
     "slug": "PORTO_ALEGRE",
     "cod_ibge": "4314902",
-    "vagas_total": 115,
+    "vagas_total": 55,
     "matriculas": 200,
     "ingressos": 52,
     "concluintes": 36,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Caxias do Sul",
@@ -62,8 +62,8 @@
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "São Leopoldo",
@@ -73,7 +73,7 @@
     "matriculas": 17,
     "ingressos": 0,
     "concluintes": 5,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

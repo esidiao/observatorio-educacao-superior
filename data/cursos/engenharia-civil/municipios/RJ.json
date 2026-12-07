@@ -3,12 +3,12 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 16566,
+    "vagas_total": 15565,
     "matriculas": 3609,
     "ingressos": 881,
     "concluintes": 461,
-    "n_cursos": 24,
-    "n_ies": 16
+    "n_cursos": 22,
+    "n_ies": 15
   },
   {
     "nome": "Niterói",
@@ -51,8 +51,8 @@
     "matriculas": 241,
     "ingressos": 105,
     "concluintes": 14,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Volta Redonda",
@@ -62,8 +62,8 @@
     "matriculas": 179,
     "ingressos": 30,
     "concluintes": 57,
-    "n_cursos": 3,
-    "n_ies": 3
+    "n_cursos": 2,
+    "n_ies": 2
   },
   {
     "nome": "Três Rios",
@@ -132,17 +132,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Duque de Caxias",
-    "slug": "DUQUE_DE_CAXIAS",
-    "cod_ibge": "3301702",
-    "vagas_total": 300,
-    "matriculas": 3,
-    "ingressos": 0,
-    "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Petrópolis",
     "slug": "PETROPOLIS",
     "cod_ibge": "3303906",
@@ -207,6 +196,17 @@
     "concluintes": 1,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Duque de Caxias",
+    "slug": "DUQUE_DE_CAXIAS",
+    "cod_ibge": "3301702",
+    "vagas_total": 0,
+    "matriculas": 3,
+    "ingressos": 0,
+    "concluintes": 1,
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "São Gonçalo",

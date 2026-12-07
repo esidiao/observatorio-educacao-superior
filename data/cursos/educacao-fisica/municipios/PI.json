@@ -3,12 +3,12 @@
     "nome": "Teresina",
     "slug": "TERESINA",
     "cod_ibge": "2211001",
-    "vagas_total": 1553,
+    "vagas_total": 1523,
     "matriculas": 1003,
     "ingressos": 290,
     "concluintes": 126,
-    "n_cursos": 6,
-    "n_ies": 6
+    "n_cursos": 5,
+    "n_ies": 5
   },
   {
     "nome": "Parnaíba",

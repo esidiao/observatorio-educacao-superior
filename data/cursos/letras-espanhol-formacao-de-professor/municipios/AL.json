@@ -14,11 +14,11 @@
     "nome": "São Miguel dos Campos",
     "slug": "SAO_MIGUEL_DOS_CAMPOS",
     "cod_ibge": "2708600",
-    "vagas_total": 15,
+    "vagas_total": 0,
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

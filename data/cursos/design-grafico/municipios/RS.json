@@ -55,17 +55,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Pelotas",
-    "slug": "PELOTAS",
-    "cod_ibge": "4314407",
-    "vagas_total": 60,
-    "matriculas": 153,
-    "ingressos": 0,
-    "concluintes": 47,
-    "n_cursos": 2,
-    "n_ies": 1
-  },
-  {
     "nome": "Santa Cruz do Sul",
     "slug": "SANTA_CRUZ_DO_SUL",
     "cod_ibge": "4316808",
@@ -86,5 +75,16 @@
     "concluintes": 34,
     "n_cursos": 3,
     "n_ies": 1
+  },
+  {
+    "nome": "Pelotas",
+    "slug": "PELOTAS",
+    "cod_ibge": "4314407",
+    "vagas_total": 0,
+    "matriculas": 153,
+    "ingressos": 0,
+    "concluintes": 47,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

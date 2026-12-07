@@ -348,8 +348,8 @@
     "matriculas": 1,
     "ingressos": 5,
     "concluintes": 1,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Divinópolis",
@@ -447,8 +447,8 @@
     "matriculas": 85,
     "ingressos": 41,
     "concluintes": 13,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Machado",

@@ -3,11 +3,11 @@
     "nome": "São Paulo",
     "slug": "SAO_PAULO",
     "cod_ibge": "3550308",
-    "vagas_total": 17656,
+    "vagas_total": 17195,
     "matriculas": 9174,
     "ingressos": 3734,
     "concluintes": 1595,
-    "n_cursos": 66,
+    "n_cursos": 63,
     "n_ies": 46
   },
   {
@@ -119,17 +119,6 @@
     "concluintes": 51,
     "n_cursos": 4,
     "n_ies": 4
-  },
-  {
-    "nome": "Americana",
-    "slug": "AMERICANA",
-    "cod_ibge": "3501608",
-    "vagas_total": 535,
-    "matriculas": 78,
-    "ingressos": 48,
-    "concluintes": 18,
-    "n_cursos": 2,
-    "n_ies": 2
   },
   {
     "nome": "Osasco",
@@ -330,6 +319,17 @@
     "n_ies": 2
   },
   {
+    "nome": "Americana",
+    "slug": "AMERICANA",
+    "cod_ibge": "3501608",
+    "vagas_total": 310,
+    "matriculas": 78,
+    "ingressos": 48,
+    "concluintes": 18,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Itatiba",
     "slug": "ITATIBA",
     "cod_ibge": "3523404",
@@ -502,17 +502,6 @@
     "matriculas": 101,
     "ingressos": 50,
     "concluintes": 21,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
-    "nome": "Presidente Epitácio",
-    "slug": "PRESIDENTE_EPITACIO",
-    "cod_ibge": "3541307",
-    "vagas_total": 210,
-    "matriculas": 130,
-    "ingressos": 48,
-    "concluintes": 24,
     "n_cursos": 2,
     "n_ies": 2
   },
@@ -1177,6 +1166,17 @@
     "n_ies": 1
   },
   {
+    "nome": "Presidente Epitácio",
+    "slug": "PRESIDENTE_EPITACIO",
+    "cod_ibge": "3541307",
+    "vagas_total": 50,
+    "matriculas": 130,
+    "ingressos": 48,
+    "concluintes": 24,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
     "nome": "Presidente Venceslau",
     "slug": "PRESIDENTE_VENCESLAU",
     "cod_ibge": "3541505",
@@ -1272,7 +1272,7 @@
     "matriculas": 2,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

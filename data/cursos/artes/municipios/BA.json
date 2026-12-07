@@ -25,12 +25,12 @@
     "nome": "Itabuna",
     "slug": "ITABUNA",
     "cod_ibge": "2914802",
-    "vagas_total": 1,
+    "vagas_total": 0,
     "matriculas": 8,
     "ingressos": 1,
     "concluintes": 2,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Teixeira de Freitas",
@@ -40,7 +40,7 @@
     "matriculas": 5,
     "ingressos": 0,
     "concluintes": 3,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

@@ -3,12 +3,12 @@
     "nome": "Recife",
     "slug": "RECIFE",
     "cod_ibge": "2611606",
-    "vagas_total": 2761,
+    "vagas_total": 761,
     "matriculas": 467,
     "ingressos": 206,
     "concluintes": 117,
-    "n_cursos": 7,
-    "n_ies": 6
+    "n_cursos": 6,
+    "n_ies": 5
   },
   {
     "nome": "Cabo de Santo Agostinho",

@@ -22,17 +22,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Sorriso",
-    "slug": "SORRISO",
-    "cod_ibge": "5107925",
-    "vagas_total": 251,
-    "matriculas": 50,
-    "ingressos": 12,
-    "concluintes": 25,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
     "nome": "Várzea Grande",
     "slug": "VARZEA_GRANDE",
     "cod_ibge": "5108402",
@@ -64,6 +53,17 @@
     "concluintes": 32,
     "n_cursos": 2,
     "n_ies": 2
+  },
+  {
+    "nome": "Sorriso",
+    "slug": "SORRISO",
+    "cod_ibge": "5107925",
+    "vagas_total": 151,
+    "matriculas": 50,
+    "ingressos": 12,
+    "concluintes": 25,
+    "n_cursos": 1,
+    "n_ies": 1
   },
   {
     "nome": "Guarantã do Norte",

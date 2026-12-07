@@ -1,16 +1,5 @@
 [
   {
-    "nome": "Recife",
-    "slug": "RECIFE",
-    "cod_ibge": "2611606",
-    "vagas_total": 150,
-    "matriculas": 59,
-    "ingressos": 26,
-    "concluintes": 0,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Belo Jardim",
     "slug": "BELO_JARDIM",
     "cod_ibge": "2601706",
@@ -42,5 +31,16 @@
     "concluintes": 0,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Recife",
+    "slug": "RECIFE",
+    "cod_ibge": "2611606",
+    "vagas_total": 0,
+    "matriculas": 59,
+    "ingressos": 26,
+    "concluintes": 0,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

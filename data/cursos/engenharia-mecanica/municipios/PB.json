@@ -14,11 +14,11 @@
     "nome": "Campina Grande",
     "slug": "CAMPINA_GRANDE",
     "cod_ibge": "2504009",
-    "vagas_total": 310,
+    "vagas_total": 110,
     "matriculas": 258,
     "ingressos": 83,
     "concluintes": 18,
-    "n_cursos": 2,
-    "n_ies": 2
+    "n_cursos": 1,
+    "n_ies": 1
   }
 ]

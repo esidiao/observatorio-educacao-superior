@@ -33,17 +33,6 @@
     "n_ies": 2
   },
   {
-    "nome": "Cachoeirinha",
-    "slug": "CACHOEIRINHA",
-    "cod_ibge": "4303103",
-    "vagas_total": 100,
-    "matriculas": 2,
-    "ingressos": 0,
-    "concluintes": 2,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Canoas",
     "slug": "CANOAS",
     "cod_ibge": "4304606",
@@ -66,6 +55,17 @@
     "n_ies": 2
   },
   {
+    "nome": "Cachoeirinha",
+    "slug": "CACHOEIRINHA",
+    "cod_ibge": "4303103",
+    "vagas_total": 0,
+    "matriculas": 2,
+    "ingressos": 0,
+    "concluintes": 2,
+    "n_cursos": 0,
+    "n_ies": 0
+  },
+  {
     "nome": "Lajeado",
     "slug": "LAJEADO",
     "cod_ibge": "4311403",
@@ -73,7 +73,7 @@
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

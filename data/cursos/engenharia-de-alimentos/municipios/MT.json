@@ -22,17 +22,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Várzea Grande",
-    "slug": "VARZEA_GRANDE",
-    "cod_ibge": "5108402",
-    "vagas_total": 50,
-    "matriculas": 1,
-    "ingressos": 0,
-    "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Barra do Bugres",
     "slug": "BARRA_DO_BUGRES",
     "cod_ibge": "5101704",
@@ -75,5 +64,16 @@
     "concluintes": 2,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Várzea Grande",
+    "slug": "VARZEA_GRANDE",
+    "cod_ibge": "5108402",
+    "vagas_total": 0,
+    "matriculas": 1,
+    "ingressos": 0,
+    "concluintes": 1,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]

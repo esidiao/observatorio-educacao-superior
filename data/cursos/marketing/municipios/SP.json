@@ -7,8 +7,8 @@
     "matriculas": 4746,
     "ingressos": 2295,
     "concluintes": 1252,
-    "n_cursos": 55,
-    "n_ies": 29
+    "n_cursos": 52,
+    "n_ies": 28
   },
   {
     "nome": "Carapicuíba",
@@ -22,17 +22,6 @@
     "n_ies": 1
   },
   {
-    "nome": "Guarulhos",
-    "slug": "GUARULHOS",
-    "cod_ibge": "3518800",
-    "vagas_total": 653,
-    "matriculas": 255,
-    "ingressos": 158,
-    "concluintes": 71,
-    "n_cursos": 4,
-    "n_ies": 4
-  },
-  {
     "nome": "Mogi das Cruzes",
     "slug": "MOGI_DAS_CRUZES",
     "cod_ibge": "3530607",
@@ -42,6 +31,17 @@
     "concluintes": 98,
     "n_cursos": 3,
     "n_ies": 2
+  },
+  {
+    "nome": "Guarulhos",
+    "slug": "GUARULHOS",
+    "cod_ibge": "3518800",
+    "vagas_total": 513,
+    "matriculas": 255,
+    "ingressos": 158,
+    "concluintes": 71,
+    "n_cursos": 3,
+    "n_ies": 3
   },
   {
     "nome": "São José do Rio Preto",
@@ -161,17 +161,6 @@
     "matriculas": 90,
     "ingressos": 51,
     "concluintes": 23,
-    "n_cursos": 2,
-    "n_ies": 2
-  },
-  {
-    "nome": "Santo André",
-    "slug": "SANTO_ANDRE",
-    "cod_ibge": "3547809",
-    "vagas_total": 161,
-    "matriculas": 24,
-    "ingressos": 14,
-    "concluintes": 8,
     "n_cursos": 2,
     "n_ies": 2
   },
@@ -315,6 +304,17 @@
     "matriculas": 46,
     "ingressos": 48,
     "concluintes": 19,
+    "n_cursos": 1,
+    "n_ies": 1
+  },
+  {
+    "nome": "Santo André",
+    "slug": "SANTO_ANDRE",
+    "cod_ibge": "3547809",
+    "vagas_total": 51,
+    "matriculas": 24,
+    "ingressos": 14,
+    "concluintes": 8,
     "n_cursos": 1,
     "n_ies": 1
   },

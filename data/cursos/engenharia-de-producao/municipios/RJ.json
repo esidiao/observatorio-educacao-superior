@@ -3,12 +3,12 @@
     "nome": "Rio de Janeiro",
     "slug": "RIO_DE_JANEIRO",
     "cod_ibge": "3304557",
-    "vagas_total": 12488,
+    "vagas_total": 11488,
     "matriculas": 3635,
     "ingressos": 895,
     "concluintes": 518,
-    "n_cursos": 28,
-    "n_ies": 18
+    "n_cursos": 26,
+    "n_ies": 17
   },
   {
     "nome": "Niterói",
@@ -157,12 +157,12 @@
     "nome": "Barra Mansa",
     "slug": "BARRA_MANSA",
     "cod_ibge": "3300407",
-    "vagas_total": 1,
+    "vagas_total": 0,
     "matriculas": 1,
     "ingressos": 0,
     "concluintes": 1,
-    "n_cursos": 1,
-    "n_ies": 1
+    "n_cursos": 0,
+    "n_ies": 0
   },
   {
     "nome": "Itaperuna",

@@ -1,16 +1,5 @@
 [
   {
-    "nome": "Belo Horizonte",
-    "slug": "BELO_HORIZONTE",
-    "cod_ibge": "3106200",
-    "vagas_total": 315,
-    "matriculas": 15,
-    "ingressos": 0,
-    "concluintes": 2,
-    "n_cursos": 1,
-    "n_ies": 1
-  },
-  {
     "nome": "Santa Rita do Sapucaí",
     "slug": "SANTA_RITA_DO_SAPUCAI",
     "cod_ibge": "3159605",
@@ -31,5 +20,16 @@
     "concluintes": 27,
     "n_cursos": 1,
     "n_ies": 1
+  },
+  {
+    "nome": "Belo Horizonte",
+    "slug": "BELO_HORIZONTE",
+    "cod_ibge": "3106200",
+    "vagas_total": 0,
+    "matriculas": 15,
+    "ingressos": 0,
+    "concluintes": 2,
+    "n_cursos": 0,
+    "n_ies": 0
   }
 ]
