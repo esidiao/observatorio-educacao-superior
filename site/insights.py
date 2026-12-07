@@ -74,6 +74,7 @@ def do_curso(nome, total, ufs, serie=None, top_ies=None):
                 frase += (f" No mesmo período as matrículas presenciais {verbo_m} "
                           f"{_pct(abs(var_mat))} — capacidade e ocupação andaram em "
                           f"sentidos opostos.")
+            frase += _ressalva_modalidade(primeiro, ultimo)
             frases.append(_frase(frase, "atencao" if var_vagas > 15 else "neutro"))
 
         ead_antes, ead_depois = a.get("vagas_ead") or 0, b.get("vagas_ead") or 0
@@ -94,6 +95,14 @@ def do_curso(nome, total, ufs, serie=None, top_ies=None):
                 f"Não havia oferta a distância de {nome} em {primeiro}"
                 + (f"; ela aparece em {estreia} " if estreia else "; ")
                 + f"e chega a {_milhar(ead_depois)} vagas em {ultimo}.", "atencao"))
+
+    # ── Cursos em extinção ───────────────────────────────────────────────────
+    extincao = total.get("vagas_em_extincao")
+    if extincao:
+        frases.append(_frase(
+            f"Há {_milhar(extincao)} vagas declaradas em cursos de {nome} extintos ou "
+            f"em extinção. Elas não entram nas vagas deste painel; os estudantes "
+            f"matriculados nesses cursos continuam contados.", "atencao"))
 
     # ── Modalidade ───────────────────────────────────────────────────────────
     pct_ead = total.get("pct_ead")
@@ -156,16 +165,18 @@ def do_curso(nome, total, ufs, serie=None, top_ies=None):
 
 
 # A partir do Censo 2025 o INEP classifica o formato de oferta pelo Decreto
-# 12.456/2025, com a categoria nova "semipresencial". Comparar vagas presenciais
-# ou a distância de antes e depois mistura mudança de oferta com mudança de
-# classificação; a frase precisa dizer isso.
+# 12.456/2025, com a categoria nova "semipresencial", e informa a situação do
+# curso: vaga de curso extinto ou em extinção sai da capacidade. Comparar vagas
+# de antes e depois mistura mudança de oferta com mudança de critério; a frase
+# precisa dizer isso.
 ANO_SEMIPRESENCIAL = 2025
 
 
 def _ressalva_modalidade(ano_ini, ano_fim):
     if int(ano_ini) < ANO_SEMIPRESENCIAL <= int(ano_fim):
-        return (f" Parte da diferença vem da classificação: em {ANO_SEMIPRESENCIAL} "
-                f"o Censo passou a separar a oferta semipresencial.")
+        return (f" Parte da diferença é de critério: em {ANO_SEMIPRESENCIAL} o Censo "
+                f"passou a separar o semipresencial, e vaga de curso em extinção "
+                f"saiu da conta.")
     return ""
 
 

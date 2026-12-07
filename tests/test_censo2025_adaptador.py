@@ -238,6 +238,30 @@ def test_turno_integral_volta_para_o_diurno_legado():
            "diurno legado deveria incluir o integral (diurno + noturno = total, como em 2024)")
 
 
+def test_curso_em_extincao_sai_da_capacidade_e_mantem_as_pessoas():
+    import modalidade
+    df = pd.DataFrame({"TP_MODALIDADE_ENSINO": ["1", "2", "2"],
+                       "TP_SITUACAO": ["1", "3", "2"],
+                       "QT_VG_TOTAL": [100, 500, 40], "QT_CURSO": [1, 1, 1],
+                       "QT_MAT": [80, 300, 7]})
+    modalidade.aplicar_situacao(df, 2025)
+    checar(int(df["QT_VG_TOTAL"].sum()) == 100, "vaga de curso extinto contou como capacidade")
+    checar(int(df["VG_EXTINCAO"].sum()) == 540, "vagas em extinção não ficaram registradas")
+    checar(int(df["QT_CURSO"].sum()) == 1 and int(df["CURSOS_EXTINCAO"].sum()) == 2,
+           "cursos em extinção mal contados")
+    checar(int(df["QT_MAT"].sum()) == 387, "matrícula não se filtra por situação")
+    antigo = pd.DataFrame({"TP_MODALIDADE_ENSINO": ["1"], "QT_VG_TOTAL": [9]})
+    modalidade.aplicar_situacao(antigo, 2024)
+    checar(bool(antigo["ATIVO"].all()) and int(antigo["QT_VG_TOTAL"].sum()) == 9,
+           "antes de 2025 não há situação: tudo conta")
+    try:
+        modalidade.aplicar_situacao(pd.DataFrame({"TP_MODALIDADE_ENSINO": ["1"],
+                                                  "QT_VG_TOTAL": [1]}), 2025)
+        checar(False, "2025 sem TP_SITUACAO deveria abortar")
+    except SystemExit:
+        pass
+
+
 def main():
     for t in (test_contagem_trata_milhar_supressao_e_formato_novo,
               test_camadas_do_layout_legado,
@@ -249,7 +273,8 @@ def main():
               test_polos_remontam_geografia_pelo_codigo_do_municipio,
               test_docentes_vem_da_tabela_docente_com_milhar_e_supressao,
               test_gravar_so_publica_depois_de_conferir,
-              test_turno_integral_volta_para_o_diurno_legado):
+              test_turno_integral_volta_para_o_diurno_legado,
+              test_curso_em_extincao_sai_da_capacidade_e_mantem_as_pessoas):
         antes = len(falhas)
         t()
         print(f"  [{'OK' if len(falhas) == antes else 'FALHOU'}] {t.__name__}")

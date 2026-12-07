@@ -65,6 +65,8 @@ def main():
     # Só a oferta presencial conta aqui; ainda assim, modalidade desconhecida
     # aborta — semipresencial não é presencial, e não pode entrar por engano.
     modalidade.conferir(df, ano)
+    # Curso extinto ou em extinção não é oferta; os alunos dele continuam contando.
+    modalidade.aplicar_situacao(df, ano)
 
     presencial = df[df["TP_MODALIDADE_ENSINO"] == MOD_PRESENCIAL]
     presencial = presencial[presencial["CO_MUNICIPIO"].notna()]
@@ -76,9 +78,9 @@ def main():
         municipios[codigo] = {
             "nome": sub["NO_MUNICIPIO"].iloc[0],
             "uf": sub["SG_UF"].iloc[0],
-            "n_ies": int(sub["CO_IES"].nunique()),
-            "n_cursos_distintos": int(sub["NO_CINE_ROTULO"].nunique()),
-            "n_ofertas": int(len(sub)),
+            "n_ies": int(sub.loc[sub["ATIVO"], "CO_IES"].nunique()),
+            "n_cursos_distintos": int(sub.loc[sub["ATIVO"], "NO_CINE_ROTULO"].nunique()),
+            "n_ofertas": int(sub["ATIVO"].sum()),
             "matriculas": int(sub["QT_MAT"].sum()),
             "vagas": int(sub["QT_VG_TOTAL"].sum()),
         }

@@ -109,6 +109,8 @@ def main():
         if col.startswith("QT_"):
             cursos[col] = _int(cursos[col])
 
+    modalidade.aplicar_situacao(cursos, ano)
+
     # Só interessa o que está no catálogo — o Censo tem rótulos que não viraram curso.
     cursos = cursos[cursos["NO_CINE_ROTULO"].isin(slug_do_rotulo)]
     print(f"[INFO] {len(cursos)} linhas de curso no catálogo.")
@@ -166,15 +168,19 @@ def main():
             "vagas_presencial": int(presencial["QT_VG_TOTAL"].sum()),
             "vagas_ead": int(ead["QT_VG_TOTAL"].sum()),
             # vagas = presencial + EaD + semipresencial (a partir de 2025).
-            **({"vagas_semipresencial": int(semi["QT_VG_TOTAL"].sum())}
+            **({"vagas_semipresencial": int(semi["QT_VG_TOTAL"].sum()),
+                # Vagas de curso extinto ou em extinção: fora de "vagas".
+                "vagas_em_extincao": int(sub["VG_EXTINCAO"].sum())}
                if com_semi else {}),
             "matriculas": matriculas,
             "ingressos": int(sub["QT_ING"].sum()),
             "concluintes": int(sub["QT_CONC"].sum()),
             "n_cursos": int(sub["QT_CURSO"].sum()),
             "n_cursos_catalogo": len(oferta),
-            "ufs": sorted(presencial["SG_UF"].dropna().unique().tolist()),
-            "municipios": int(presencial["NO_MUNICIPIO"].dropna().nunique()),
+            "ufs": sorted(presencial.loc[presencial["ATIVO"],
+                                         "SG_UF"].dropna().unique().tolist()),
+            "municipios": int(presencial.loc[presencial["ATIVO"],
+                                             "NO_MUNICIPIO"].dropna().nunique()),
             "oferta": oferta,
         }
 

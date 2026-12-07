@@ -27,6 +27,12 @@ matriculas_semipresencial). vagas_total soma as três modalidades; pct_ead
 continua sendo só a EaD. Antes de 2025 os campos de semipresencial não existem
 (ausentes, não zero).
 
+Situação do curso (2025 em diante; ver etl/modalidade.py): capacidade — vagas,
+cursos, instituições, concentração, municípios com oferta, polos — conta só o
+que está EM ATIVIDADE; o que está extinto ou em extinção sai em
+vagas_em_extincao, n_cursos_em_extincao e ead_polos_municipios_em_extincao.
+Matrículas, ingressantes, concluintes e perfil não se filtram por situação.
+
 Censo 2025 em diante: o INEP mudou o layout; rode antes
 etl/censo2025_adaptador.py, que reconstrói os dois arquivos que este script lê.
 """
@@ -105,12 +111,18 @@ def agregar_uf(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
     vagas_total = vagas_presencial + vagas_ead + vagas_semi
     vagas_capital = int(presencial[presencial["IN_CAPITAL"] == "1"]["QT_VG_TOTAL"].sum())
 
-    # Território presencial: só a oferta presencial ancora um município de fato.
-    muns_presencial = presencial["NO_MUNICIPIO"].dropna().unique().tolist()
+    # Território presencial: só a oferta presencial ancora um município de fato —
+    # e só a que está em atividade.
+    muns_presencial = presencial.loc[presencial["ATIVO"],
+                                     "NO_MUNICIPIO"].dropna().unique().tolist()
     mun_oferta = len(muns_presencial)
 
-    # Alcance da EaD: municípios da UF que recebem polo.
-    muns_polo = ead_polo["NO_MUNICIPIO"].dropna().unique().tolist()
+    # Alcance da EaD: municípios da UF que recebem polo de curso em atividade. A
+    # rede dos cursos em extinção continua atendendo quem já está matriculado,
+    # mas é outra população e sai contada à parte.
+    polo_ativo = ead_polo[ead_polo["ATIVO"]]
+    muns_polo_extincao = ead_polo.loc[~ead_polo["ATIVO"], "NO_MUNICIPIO"].dropna()
+    muns_polo = polo_ativo["NO_MUNICIPIO"].dropna().unique().tolist()
     muns_polo_norm = {normalizar_nome(m) for m in muns_polo}
     muns_pres_norm = {normalizar_nome(m) for m in muns_presencial}
 
@@ -159,7 +171,7 @@ def agregar_uf(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
         "n_ies": len(vagas_por_ies),
         "municipios_oferta": mun_oferta,
         "ead_polos_municipios": len(muns_polo_norm),
-        "ead_polos_registros": int(len(ead_polo)),
+        "ead_polos_registros": int(len(polo_ativo)),
         "mun_ead_only": len(muns_polo_norm - muns_pres_norm),
         "ingressos": ingressos,
         "matriculas": matriculas_presencial,
@@ -183,6 +195,12 @@ def agregar_uf(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
         dados["vagas_semipresencial"] = vagas_semi
         dados["n_cursos_semipresencial"] = int(semi_sede["QT_CURSO"].sum())
         dados["matriculas_semipresencial"] = int(semi_polo["QT_MAT"].sum())
+        # Situação do curso: mesma edição (2025) que trouxe o semipresencial.
+        todas = (presencial, ead_sede, semi_sede)
+        dados["vagas_em_extincao"] = int(sum(t["VG_EXTINCAO"].sum() for t in todas))
+        dados["n_cursos_em_extincao"] = int(sum(t["CURSOS_EXTINCAO"].sum() for t in todas))
+        dados["ead_polos_municipios_em_extincao"] = len(
+            {normalizar_nome(m) for m in muns_polo_extincao.unique().tolist()})
     return dados
 
 
@@ -203,7 +221,7 @@ def agregar_municipios(presencial):
             "ingressos": int(sub["QT_ING"].sum()),
             "concluintes": int(sub["QT_CONC"].sum()),
             "n_cursos": int(sub["QT_CURSO"].sum()),
-            "n_ies": sub["CO_IES"].nunique(),
+            "n_ies": sub.loc[sub["ATIVO"], "CO_IES"].nunique(),
         })
     return sorted(saida, key=lambda m: -m["vagas_total"])
 
@@ -294,6 +312,7 @@ def main():
     ano_censo = str(df["NU_ANO_CENSO"].iloc[0])
     print(f"[INFO] {len(df)} linhas · Censo {ano_censo}")
     modalidade.conferir(df, ano_censo)
+    modalidade.aplicar_situacao(df, ano_censo)
     _, ano_pop = populacao_uf(ano_censo)
 
     # Agrupa uma vez só: com centenas de cursos no catálogo, refiltrar o dataframe

@@ -71,6 +71,13 @@
     <div class="kpi-fonte">categoria nova no Censo {{ meta.versao_censo }}</div>
   </div>
   {% endif %}
+  {% if total.vagas_em_extincao %}
+  <div class="kpi-card">
+    <div class="kpi-valor">{{ "{:,}".format(total.vagas_em_extincao).replace(',','.') }}</div>
+    <div class="kpi-label">Vagas em cursos extintos ou em extinção</div>
+    <div class="kpi-fonte">fora das demais contagens de vagas</div>
+  </div>
+  {% endif %}
   <div class="kpi-card">
     <div class="kpi-valor">{{ total.n_ies }}</div>
     <div class="kpi-label">Instituições</div>

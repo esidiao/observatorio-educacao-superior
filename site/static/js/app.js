@@ -51,6 +51,7 @@ const INDICADOR_META = {
   vagas_presencial:     { label: 'Vagas presenciais',   dec: 0, min: null, max: null, maiorMelhor: null },
   vagas_ead:            { label: 'Vagas EaD',           dec: 0, min: null, max: null, maiorMelhor: null },
   vagas_semipresencial: { label: 'Vagas semipresenciais', dec: 0, min: null, max: null, maiorMelhor: null },
+  vagas_em_extincao:    { label: 'Vagas em extinção',   dec: 0, min: null, max: null, maiorMelhor: null },
   vagas_capital:        { label: 'Vagas na capital',    dec: 0, min: null, max: null, maiorMelhor: null },
   pct_ead:              { label: '% EaD',               dec: 1, min: 0, max: 100, maiorMelhor: null },
   vagas_por_100k:       { label: 'Vagas / 100 mil hab.',dec: 1, min: null, max: null, maiorMelhor: null },
@@ -64,6 +65,8 @@ const INDICADOR_META = {
   n_cursos_presencial:  { label: 'Cursos presenciais',  dec: 0, min: null, max: null, maiorMelhor: null },
   n_cursos_ead:         { label: 'Cursos EaD',          dec: 0, min: null, max: null, maiorMelhor: null },
   n_cursos_semipresencial: { label: 'Cursos semipresenciais', dec: 0, min: null, max: null, maiorMelhor: null },
+  n_cursos_em_extincao: { label: 'Cursos em extinção',  dec: 0, min: null, max: null, maiorMelhor: null },
+  ead_polos_municipios_em_extincao: { label: 'Municípios c/ polo em extinção', dec: 0, min: null, max: null, maiorMelhor: null },
 
   // Acesso & equidade
   pct_mulheres:         { label: '% Mulheres',          dec: 1, min: 0, max: 100, maiorMelhor: null },

@@ -23,8 +23,17 @@ from pandas.api.types import union_categoricals
 BLOCO = 200_000
 
 
-def ler_censo(caminho, colunas):
-    """Lê `colunas` do CSV legado: QT_* como inteiro (vazio → 0), resto como category."""
+def ler_censo(caminho, colunas, opcionais=("TP_SITUACAO",)):
+    """Lê `colunas` do CSV legado: QT_* como inteiro (vazio → 0), resto como category.
+
+    `opcionais` entram quando existem no arquivo — TP_SITUACAO só existe a partir
+    de 2025 (ver etl/modalidade.py).
+    """
+    cabecalho = pd.read_csv(caminho, sep=";", encoding="latin-1", nrows=0).columns
+    faltam = [c for c in colunas if c not in cabecalho]
+    if faltam:
+        raise ValueError(f"{caminho}: colunas ausentes {faltam}")
+    colunas = list(colunas) + [c for c in opcionais if c in cabecalho and c not in colunas]
     qts = [c for c in colunas if c.startswith("QT_")]
     textos = [c for c in colunas if c not in qts]
     partes = []
@@ -49,4 +58,4 @@ def ler_censo(caminho, colunas):
                                                     sort_categories=True), copy=False)
         else:
             saida[c] = pd.concat([p[c] for p in partes], ignore_index=True)
-    return pd.DataFrame(saida)[colunas if set(colunas) == set(saida) else list(saida)]
+    return pd.DataFrame(saida)[colunas]

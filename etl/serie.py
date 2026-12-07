@@ -24,6 +24,11 @@ categoria; vagas_total soma as três modalidades. A definição de modalidade
 mudou em 2025, então vagas_ead e vagas_presencial de 2024 e 2025 não são
 estritamente comparáveis — parte do que era uma coisa virou semipresencial.
 
+A partir de 2025, capacidade conta só curso em atividade (ver etl/modalidade.py)
+e o que está extinto ou em extinção sai em vagas_em_extincao. Antes disso o
+Censo não informava a situação, então nem vagas_total é estritamente comparável
+entre 2024 e 2025.
+
 Rótulos CINE podem mudar entre edições. Um curso que não existe num ano fica
 ausente daquele ponto da série, nunca zerado: zero significaria "existia e não
 tinha vaga", e a diferença importa.
@@ -61,7 +66,7 @@ CAMPOS = ["vagas_total", "vagas_presencial", "vagas_ead", "matriculas",
           "matriculas_ead", "ingressos", "concluintes", "n_ies",
           "municipios_oferta", "vagas_publicas"]
 # Só nos anos em que a categoria existe (ausente antes, nunca zero).
-CAMPOS_SEMI = ["vagas_semipresencial", "matriculas_semipresencial"]
+CAMPOS_SEMI = ["vagas_semipresencial", "matriculas_semipresencial", "vagas_em_extincao"]
 
 
 def agregar(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
@@ -83,13 +88,16 @@ def agregar(presencial, ead_sede, ead_polo, semi_sede=None, semi_polo=None):
         "ingressos": int(presencial["QT_ING"].sum()),
         "concluintes": int(presencial["QT_CONC"].sum()),
         "n_ies": len(ies),
-        "municipios_oferta": presencial["NO_MUNICIPIO"].dropna().nunique(),
+        "municipios_oferta": presencial.loc[presencial["ATIVO"],
+                                            "NO_MUNICIPIO"].dropna().nunique(),
         "vagas_publicas": int(
             capacidade[capacidade["TP_REDE"] == REDE_PUBLICA]["QT_VG_TOTAL"].sum()),
     }
     if com_semi:
         dados["vagas_semipresencial"] = vagas_semi
         dados["matriculas_semipresencial"] = int(semi_polo["QT_MAT"].sum())
+        dados["vagas_em_extincao"] = int(sum(
+            t["VG_EXTINCAO"].sum() for t in (presencial, ead_sede, semi_sede)))
     return dados
 
 
@@ -123,6 +131,7 @@ def main():
     ano = str(df["NU_ANO_CENSO"].iloc[0])
     print(f"[INFO] {len(df)} linhas · Censo {ano}")
     modalidade.conferir(df, ano)
+    modalidade.aplicar_situacao(df, ano)
     com_semi = modalidade.tem_semipresencial(ano)
     campos = CAMPOS + (CAMPOS_SEMI if com_semi else [])
 
@@ -169,10 +178,10 @@ def main():
                 brasil = {c: sum(u[c] for u in por_uf.values()) for c in campos}
                 # n_ies e municipios_oferta somados por UF contam duas vezes quem
                 # atua em mais de uma; recalculados no universo inteiro.
-                brasil["n_ies"] = int(pd.concat(
-                    [presencial, ead_sede, semi_sede])["CO_IES"].nunique())
+                oferta = pd.concat([presencial, ead_sede, semi_sede])
+                brasil["n_ies"] = int(oferta.loc[oferta["ATIVO"], "CO_IES"].nunique())
                 brasil["municipios_oferta"] = int(
-                    presencial["NO_MUNICIPIO"].dropna().nunique())
+                    presencial.loc[presencial["ATIVO"], "NO_MUNICIPIO"].dropna().nunique())
                 serie[ano] = {"BR": brasil, "ufs": por_uf}
                 escritos += 1
 
